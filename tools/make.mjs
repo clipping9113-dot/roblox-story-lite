@@ -1,5 +1,5 @@
 // make.mjs — the whole video in one command: voice -> check -> picture -> sound -> final mp4 + contact sheet.
-//   node tools/make.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +12%] [--res 1080] [--draft]
+//   node tools/make.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +15%] [--pitch +30Hz] [--speed 1.4] [--res 1080] [--draft]
 // --draft renders at 540 wide (4x faster) to check timing before the full render.
 import { spawnSync } from 'node:child_process';
 import { resolve, join, dirname, basename } from 'node:path';
@@ -9,7 +9,7 @@ const SKILL = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const [, , dirArg, ...rest] = process.argv; if (!dirArg) { console.log('node tools/make.mjs <story-dir> [--provider free|elevenlabs] [--draft]'); process.exit(1); }
 const DIR = resolve(dirArg), OUT = join(DIR, 'out'), draft = rest.includes('--draft');
 const run = (cmd, args, label) => { console.log(`\n== ${label}`); const r = spawnSync(cmd, args, { stdio: 'inherit', cwd: SKILL }); if (r.status !== 0) { console.error(`FAILED at: ${label}`); process.exit(1); } };
-const pass = rest.filter((a) => /^--(provider|voice|rate|pitch|pause)/.test(a));
+const pass = rest.filter((a) => /^--(provider|voice|rate|pitch|speed|pause)/.test(a));
 run('node', ['tools/check.mjs', DIR], 'check the story');
 run('node', ['tools/voice.mjs', DIR, ...pass], 'voice');
 run('node', ['tools/render.mjs', DIR, 'sheet'], 'contact sheet (one frame per shot)');

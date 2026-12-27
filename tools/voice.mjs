@@ -1,7 +1,7 @@
 // voice.mjs — the narration + exact word times for a story.
 //   node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice <id>] [--rate +15%] [--pause 0.12]
 // Writes <story-dir>/voice/voice.wav and voice/words.json  { duration, lines:[{t,e}], words:[{w,t,e,line}] }
-// free       = Microsoft Edge neural voices (no account, no key). Default: en-US-AndrewMultilingualNeural, +12% speed.
+// free       = Microsoft Edge neural voices (no account, no key). Default (the channel's voice): en-US-AndrewMultilingualNeural, rate +15%, pitch +30Hz, then sped up 1.4x with the pitch kept.
 // elevenlabs = ElevenLabs (paid plans and the free tier). Needs ELEVENLABS_API_KEY in .env (story folder, skill folder or home).
 // Lines that did not change are reused from voice/cache, so re-runs are free.
 import { spawnSync } from 'node:child_process';
@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const SKILL = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const [, , dirArg, ...rest] = process.argv;
-if (!dirArg) { console.log('node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +12%]'); process.exit(1); }
+if (!dirArg) { console.log('node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +15%] [--pitch +30Hz] [--speed 1.4]'); process.exit(1); }
 const opt = Object.fromEntries(rest.map((a) => { const s = a.replace(/^--/, ''), i = s.indexOf('='); return i < 0 ? [s, '1'] : [s.slice(0, i), s.slice(i + 1)]; }));
 const DIR = resolve(dirArg), VD = join(DIR, 'voice'), CACHE = join(VD, 'cache'); mkdirSync(CACHE, { recursive: true });
 const story = JSON.parse(readFileSync(join(DIR, 'story.json'), 'utf8'));
@@ -24,8 +24,10 @@ const V = story.voice || {};
 const provider = 'free'; // lite: free Microsoft voice only (the full skill adds ElevenLabs)
 const FREE_DEFAULT = 'en-US-AndrewMultilingualNeural';
 const voiceId = opt.voice || (provider === 'free' ? (V.free || FREE_DEFAULT) : (V.elevenlabs || 'pNInz6obpgDQGcFmaJgB'));
-const rate = opt.rate || V.rate || (provider === 'free' ? '+12%' : null);
-const pitch = opt.pitch || V.pitch || '+0Hz';
+const rate = opt.rate || V.rate || (provider === 'free' ? '+15%' : null);
+const pitch = opt.pitch || V.pitch || '+30Hz';
+const speed = +(opt.speed || V.speed || 1.4); // tempo change after the voice is made; pitch stays the same
+if (!(speed >= 0.5 && speed <= 2)) { console.error('--speed must be between 0.5 and 2'); process.exit(1); }
 const pause = +(opt.pause || V.pause || 0.12);
 const ff = (args) => { const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]); if (r.status) throw new Error('ffmpeg: ' + r.stderr); };
 const probeDur = (f) => +spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).stdout.toString().trim();
@@ -74,7 +76,7 @@ function estimate(text, wav, dur) { // no word times from the voice: spread the 
 const lines = story.lines || []; const pieces = [], WORDS = [], LINES = []; let T = 0.15;
 const sil = join(CACHE, 'sil.wav'); ff(['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1', sil]);
 for (let li = 0; li < lines.length; li++) {
-  const text = spoken(lines[li].say), key = createHash('sha1').update([provider, voiceId, rate, pitch, V.model || '', text].join('|')).digest('hex').slice(0, 16);
+  const text = spoken(lines[li].say), key = createHash('sha1').update([provider, voiceId, rate, pitch, speed, V.model || '', text].join('|')).digest('hex').slice(0, 16);
   const wav = join(CACHE, key + '.wav'), meta = join(CACHE, key + '.json');
   if (!existsSync(wav) || !existsSync(meta)) {
     process.stdout.write(`voicing ${li + 1}/${lines.length}: ${text.slice(0, 60)}\n`);
@@ -82,8 +84,8 @@ for (let li = 0; li < lines.length; li++) {
     const raw = join(CACHE, key + '.' + r.ext); writeFileSync(raw, r.audio);
     // trim leading/trailing silence, keep the word times consistent
     const lead = r.words.length ? Math.max(0, r.words[0].t - 0.04) : 0;
-    ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse', '-ar', '44100', '-ac', '1', wav]);
-    writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: w.t - lead, e: w.e - lead }))));
+    ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse' + (speed !== 1 ? `,atempo=${speed}` : ''), '-ar', '44100', '-ac', '1', wav]);
+    writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: (w.t - lead) / speed, e: (w.e - lead) / speed }))));
   }
   // "chorus": true → a crowd says it: the narrator's take plus 4 free voices, slightly offset, mixed together
   let lineWav = wav;
@@ -120,4 +122,4 @@ const total = probeDur(join(VD, 'voice.wav'));
 writeFileSync(join(VD, 'words.json'), JSON.stringify({ provider, voice: voiceId, duration: +total.toFixed(3), lines: LINES, words: WORDS }, null, 0));
 const wpm = WORDS.length / (total / 60);
 console.log(`voice -> ${join(VD, 'voice.wav')} (${total.toFixed(1)} s, ${Math.round(wpm)} words/min, ${provider}: ${voiceId})`);
-if (wpm < 170) console.log('PACE: slow for this format (aim 180-230 words/min). Raise --rate (free) or shorten the lines.');
+if (wpm < 170 * speed) console.log('PACE: slow for this format (aim 280-330 words/min). Raise --speed or shorten the lines.');
