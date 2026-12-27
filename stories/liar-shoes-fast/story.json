@@ -601,8 +601,8 @@
       {
        "thing": "door",
        "at": [
-        3.4,
-        -1.5
+        2.5,
+        -3.2
        ]
       }
      ],
@@ -809,7 +809,10 @@
      ],
      "on": "won",
      "face": "proud",
-     "hold": "trophy"
+     "hold": {
+      "thing": "trophy",
+      "scale": 0.5
+     }
     }
    ]
   },
@@ -824,7 +827,10 @@
      "place": "flood1",
      "face": "worried",
      "do": "look",
-     "frame": 0.8
+     "frame": 0.8,
+     "fx": [
+      "rain"
+     ]
     },
     {
      "cam": "close",
@@ -833,7 +839,10 @@
      ],
      "on": "flooded",
      "face": "scared",
-     "do": "scared"
+     "do": "scared",
+     "fx": [
+      "rain"
+     ]
     }
    ]
   },
@@ -1233,9 +1242,7 @@
        1.7,
        -0.8
       ]
-     },
-     "label": "SIZE 50",
-     "labelColor": "#ffd21f"
+     }
     },
     {
      "cam": "wide",
@@ -1276,9 +1283,7 @@
        1.7,
        -0.8
       ]
-     },
-     "label": "SIZE 300",
-     "labelColor": "#ff4040"
+     }
     }
    ]
   },
@@ -1326,10 +1331,16 @@
      }
     },
     {
-     "cam": "insert",
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
      "on": "cats",
-     "thing": {
-      "thing": "cat"
+     "face": "happy",
+     "hold": {
+      "thing": "cat",
+      "scale": 0.5,
+      "color": "#f6f3ee"
      }
     },
     {
@@ -1409,7 +1420,7 @@
      "do": "cheer",
      "acts": {
       "sis": "cheer",
-      "cousin": "wave",
+      "cousin": "clap",
       "teacher": "clap",
       "mayor": "wave"
      },
@@ -1457,7 +1468,8 @@
      "who": [
       "mayor"
      ],
-     "face": "smile"
+     "face": "smile",
+     "frame": 1.6
     },
     {
      "cam": "wide",
@@ -1501,17 +1513,35 @@
      "face": "smile"
     },
     {
-     "cam": "two",
+     "cam": "wide",
      "who": [
       "me",
       "sis"
      ],
      "on": "carry",
      "face": "happy",
-     "do": "hug",
+     "faces": {
+      "sis": "happy"
+     },
+     "do": "cheer",
      "acts": {
       "sis": "cheer"
-     }
+     },
+     "turn": {
+      "me": 18,
+      "sis": 10
+     },
+     "pos": {
+      "me": [
+       -1.5,
+       -5
+      ],
+      "sis": [
+       1.7,
+       -0.8
+      ]
+     },
+     "frame": 0.95
     }
    ]
   },
