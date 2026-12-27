@@ -1,8 +1,9 @@
 // voice.mjs — the narration + exact word times for a story.
 //   node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice <id>] [--rate +15%] [--pause 0.12]
 // Writes <story-dir>/voice/voice.wav and voice/words.json  { duration, lines:[{t,e}], words:[{w,t,e,line}] }
-// free       = Microsoft Edge neural voices (no account, no key). Default: en-US-AndrewMultilingualNeural, rate +12%.
-//              "In this town" stories only: rate +15%, pitch +30Hz, then sped up 1.4x with the pitch kept (tools/town.mjs).
+// Default voice: Kokoro af_heart at speed 1.15 (offline, Apache-2.0; tools/kokoro_voice.py). Any Kokoro id (af_*, am_*, bf_*, bm_*) works.
+// Microsoft Edge neural voices (no account, no key) are used for ids like en-US-AndrewMultilingualNeural, rate +12%.
+//              "In this town" stories only: en-US-AndrewMultilingualNeural, rate +15%, pitch +30Hz, then sped up 1.4x with the pitch kept (tools/town.mjs).
 // elevenlabs = ElevenLabs (paid plans and the free tier). Needs ELEVENLABS_API_KEY in .env (story folder, skill folder or home).
 // Lines that did not change are reused from voice/cache, so re-runs are free.
 import { spawnSync } from 'node:child_process';
@@ -24,11 +25,13 @@ function loadEnv() { for (const f of [join(DIR, '.env'), join(SKILL, '.env'), jo
 loadEnv();
 const V = story.voice || {}, TOWN = isTown(story);
 const provider = 'free'; // lite: free Microsoft voice only (the full skill adds ElevenLabs)
-const FREE_DEFAULT = 'en-US-AndrewMultilingualNeural';
+const FREE_DEFAULT = TOWN ? 'en-US-AndrewMultilingualNeural' : 'af_heart';
 const voiceId = opt.voice || (provider === 'free' ? (V.free || FREE_DEFAULT) : (V.elevenlabs || 'pNInz6obpgDQGcFmaJgB'));
+const KOKORO = /^[ab][fm]_/.test(voiceId);
 const rate = opt.rate || V.rate || (provider === 'free' ? (TOWN ? '+15%' : '+12%') : null);
 const pitch = opt.pitch || V.pitch || (TOWN ? '+30Hz' : '+0Hz');
-const speed = +(opt.speed || V.speed || (TOWN ? 1.4 : 1)); // tempo change after the voice is made; pitch stays the same
+const speed = +(opt.speed || V.speed || (KOKORO ? 1.15 : TOWN ? 1.4 : 1)); // pitch stays the same
+const tempo = KOKORO ? 1 : speed; // Kokoro speaks at the speed itself; Edge voices are sped up afterwards
 if (!(speed >= 0.5 && speed <= 2)) { console.error('--speed must be between 0.5 and 2'); process.exit(1); }
 const pause = +(opt.pause || V.pause || 0.12);
 const ff = (args) => { const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]); if (r.status) throw new Error('ffmpeg: ' + r.stderr); };
@@ -44,6 +47,13 @@ async function edgeLine(text, vid = voiceId, rt = rate) { // via the edge-tts Py
   if (r.error) throw new Error('uv is not installed. Install it once: curl -LsSf https://astral.sh/uv/install.sh | sh  (Windows: powershell -c \"irm https://astral.sh/uv/install.ps1 | iex\")');
   if (r.status !== 0) throw new Error('free voice failed: ' + (r.stderr || '').slice(-300));
   return { audio: readFileSync(mp3), ext: 'mp3', words: JSON.parse(readFileSync(js, 'utf8')) };
+}
+function kokoroLine(text) { // offline; no word times, so the words are spread over the sound (estimate)
+  const wav = join(CACHE, 'kokoro.tmp.wav');
+  const r = spawnSync('uv', ['run', '-q', '--with', 'kokoro-onnx', '--with', 'soundfile', 'python', join(SKILL, 'tools', 'kokoro_voice.py'), voiceId, String(speed), wav], { input: text, encoding: 'utf8' });
+  if (r.error) throw new Error('uv is not installed. See https://docs.astral.sh/uv/');
+  if (r.status !== 0) throw new Error('Kokoro voice failed: ' + (r.stderr || '').slice(-300));
+  return { audio: readFileSync(wav), ext: 'kokoro.wav', words: [] };
 }
 async function elevenLine(text) {
   const key = process.env.ELEVENLABS_API_KEY; if (!key) throw new Error('No ELEVENLABS_API_KEY. Put ELEVENLABS_API_KEY=... in a .env file in the skill folder (never paste it in chat), or use --provider free.');
@@ -82,12 +92,12 @@ for (let li = 0; li < lines.length; li++) {
   const wav = join(CACHE, key + '.wav'), meta = join(CACHE, key + '.json');
   if (!existsSync(wav) || !existsSync(meta)) {
     process.stdout.write(`voicing ${li + 1}/${lines.length}: ${text.slice(0, 60)}\n`);
-    let r; for (let k = 0; k < 4; k++) { try { r = provider === 'elevenlabs' ? await elevenLine(text) : await edgeLine(text); break; } catch (e) { if (k === 3 || /API_KEY|401|402/.test(e.message)) { console.error('VOICE FAILED:', e.message); process.exit(1); } await new Promise((ok) => setTimeout(ok, 1500)); } }
+    let r; for (let k = 0; k < 4; k++) { try { r = provider === 'elevenlabs' ? await elevenLine(text) : KOKORO ? kokoroLine(text) : await edgeLine(text); break; } catch (e) { if (k === 3 || /API_KEY|401|402/.test(e.message)) { console.error('VOICE FAILED:', e.message); process.exit(1); } await new Promise((ok) => setTimeout(ok, 1500)); } }
     const raw = join(CACHE, key + '.' + r.ext); writeFileSync(raw, r.audio);
     // trim leading/trailing silence, keep the word times consistent
     const lead = r.words.length ? Math.max(0, r.words[0].t - 0.04) : 0;
-    ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse' + (speed !== 1 ? `,atempo=${speed}` : ''), '-ar', '44100', '-ac', '1', wav]);
-    writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: (w.t - lead) / speed, e: (w.e - lead) / speed }))));
+    ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse' + (tempo !== 1 ? `,atempo=${tempo}` : ''), '-ar', '44100', '-ac', '1', wav]);
+    writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: (w.t - lead) / tempo, e: (w.e - lead) / tempo }))));
   }
   // "chorus": true → a crowd says it: the narrator's take plus 4 free voices, slightly offset, mixed together
   let lineWav = wav;
@@ -124,4 +134,4 @@ const total = probeDur(join(VD, 'voice.wav'));
 writeFileSync(join(VD, 'words.json'), JSON.stringify({ provider, voice: voiceId, duration: +total.toFixed(3), lines: LINES, words: WORDS }, null, 0));
 const wpm = WORDS.length / (total / 60);
 console.log(`voice -> ${join(VD, 'voice.wav')} (${total.toFixed(1)} s, ${Math.round(wpm)} words/min, ${provider}: ${voiceId})`);
-if (wpm < 170 * speed) console.log(`PACE: slow for this format (aim ${speed > 1.2 ? '280-330' : '180-230'} words/min). Raise --rate or shorten the lines.`);
+if (wpm < (TOWN ? 238 : 150)) console.log(`PACE: slow for this format (aim ${TOWN ? '280-330' : '160-210'} words/min). Raise --rate or shorten the lines.`);

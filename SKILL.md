@@ -43,13 +43,14 @@ Full field list: references/FORMAT.md. Worked example: `stories/thank-you/story.
 
 ## 3. Make it
 ```bash
-node tools/make.mjs stories/<name>                          # free voice (Microsoft Edge neural, no key)
+node tools/make.mjs stories/<name>                          # free voice, picked by the kind of story (no key)
 node tools/make.mjs stories/<name> --draft                  # 540p, 4x faster, to check timing first
 ```
 It runs: check (errors stop it, TIPs don't) → voice + word times → contact sheet → picture → music/SFX mix → `out/<name>.mp4`.
 A 45 s video renders in ~1-2 min on an M1. Run it in the background with a log if your tool time limit is short.
-Free voices: `--voice en-US-AndrewMultilingualNeural` (default, natural young guy), `en-US-BrianMultilingualNeural`,
-`en-US-EmmaMultilingualNeural`, `en-US-AnaNeural` (a kid). `--rate +12%` default; 180-230 words/min is the target.
+**Default voice for everything except "In this town" stories: Heart (Kokoro `af_heart`, American woman, speed 1.15, about 170 words/min; offline, licence allows commercial use).**
+Other free voices: `--voice en-US-AndrewMultilingualNeural` (natural young guy), `en-US-BrianMultilingualNeural`,
+`en-US-EmmaMultilingualNeural`, `en-US-AnaNeural` (a kid). (Microsoft voices: `--rate +12%` default.)
 **"In this town" stories only: the narrator is Andrew at rate +15%, pitch +30Hz, speed 1.4x (about 300 words/min). It is applied by itself when the title or first line starts with "In this town" (`"town": true/false` in story.json overrides). Do not use it for any other video.**
 
 ## 4. Check before you hand it over (never skip)
