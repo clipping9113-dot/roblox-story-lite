@@ -1,5 +1,6 @@
 // check.mjs — catches story.json mistakes before anything is rendered. Errors stop the build; tips don't.
 //   node tools/check.mjs <story-dir>
+import { isTown } from './town.mjs';
 import { readFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 const DIR = resolve(process.argv[2] || '.');
@@ -37,7 +38,7 @@ S.lines?.forEach((L, i) => {
     if (k > 0 && s.on === undefined) tip.push(`${where}: no "on" word; it will cut at an even split of the line`);
   });
 });
-const secs = words / 5, per = secs / Math.max(1, shots);
+const secs = words / (isTown(S) ? 5 : 3.6), per = secs / Math.max(1, shots);
 if (per > 2.2) tip.push(`about ${per.toFixed(1)} s per shot: the hits cut every ~1.4 s. Add shots (an insert of the thing a line names, a reaction close-up).`);
 if (closes / shots < 0.3) tip.push(`only ${Math.round(closes / shots * 100)}% close-ups: hits use ~45% (faces fill the frame).`);
 if (inserts / shots < 0.12) tip.push(`only ${inserts} insert/sign shots: show the nouns (the card, the cake, the sign) on their word.`);

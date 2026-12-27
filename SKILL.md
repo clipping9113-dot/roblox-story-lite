@@ -19,7 +19,7 @@ Also needs `ffmpeg` and `uv` (Mac: `brew install ffmpeg uv`; Windows: `winget in
 uv runs the free voice and the sound mixer; nothing else to install.
 
 ## 1. Write the story (read references/STORY.md first: the shape every hit uses)
-45-60 s ≈ 225-300 words, ~24 lines (the narrator is fast: see the voice settings in step 3). The shape:
+45-60 s ≈ 150-200 words, ~16 lines ("In this town" stories: 225-300 words, ~24 lines, because their narrator is faster). The shape:
 1. **The rule, flat, line 1.** "In this town, every time someone says thank you, you float an inch off the ground."
 2. **How it works**, with a number. "One thank you, you hover. A hundred, you live on the ceiling."
 3. **Three proofs, named people, each a picture.** Mom the nurse hasn't touched the floor in six years. The firefighters sleep on the roof. Grandma is tied to the mailbox.
@@ -49,7 +49,8 @@ node tools/make.mjs stories/<name> --draft                  # 540p, 4x faster, t
 It runs: check (errors stop it, TIPs don't) → voice + word times → contact sheet → picture → music/SFX mix → `out/<name>.mp4`.
 A 45 s video renders in ~1-2 min on an M1. Run it in the background with a log if your tool time limit is short.
 Free voices: `--voice en-US-AndrewMultilingualNeural` (default, natural young guy), `en-US-BrianMultilingualNeural`,
-`en-US-EmmaMultilingualNeural`, `en-US-AnaNeural` (a kid). **The channel's narrator is fixed: Andrew, rate +15%, pitch +30Hz, speed 1.4x (about 300 words/min). These are the defaults; use them for every video unless the person asks for another voice.**
+`en-US-EmmaMultilingualNeural`, `en-US-AnaNeural` (a kid). `--rate +12%` default; 180-230 words/min is the target.
+**"In this town" stories only: the narrator is Andrew at rate +15%, pitch +30Hz, speed 1.4x (about 300 words/min). It is applied by itself when the title or first line starts with "In this town" (`"town": true/false` in story.json overrides). Do not use it for any other video.**
 
 ## 4. Check before you hand it over (never skip)
 `make` prints a QA list (every 0.1 s: a face out of frame, a person less than a third in shot, a head cut at the top, a face sitting

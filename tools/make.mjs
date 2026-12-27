@@ -1,5 +1,5 @@
 // make.mjs — the whole video in one command: voice -> check -> picture -> sound -> final mp4 + contact sheet.
-//   node tools/make.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +15%] [--pitch +30Hz] [--speed 1.4] [--res 1080] [--draft]
+//   node tools/make.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +12%] [--pitch +0Hz] [--speed 1] [--res 1080] [--draft]
 // --draft renders at 540 wide (4x faster) to check timing before the full render.
 import { spawnSync } from 'node:child_process';
 import { resolve, join, dirname, basename } from 'node:path';

@@ -1,7 +1,8 @@
 // voice.mjs — the narration + exact word times for a story.
 //   node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice <id>] [--rate +15%] [--pause 0.12]
 // Writes <story-dir>/voice/voice.wav and voice/words.json  { duration, lines:[{t,e}], words:[{w,t,e,line}] }
-// free       = Microsoft Edge neural voices (no account, no key). Default (the channel's voice): en-US-AndrewMultilingualNeural, rate +15%, pitch +30Hz, then sped up 1.4x with the pitch kept.
+// free       = Microsoft Edge neural voices (no account, no key). Default: en-US-AndrewMultilingualNeural, rate +12%.
+//              "In this town" stories only: rate +15%, pitch +30Hz, then sped up 1.4x with the pitch kept (tools/town.mjs).
 // elevenlabs = ElevenLabs (paid plans and the free tier). Needs ELEVENLABS_API_KEY in .env (story folder, skill folder or home).
 // Lines that did not change are reused from voice/cache, so re-runs are free.
 import { spawnSync } from 'node:child_process';
@@ -10,23 +11,24 @@ import { resolve, join, dirname } from 'node:path';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
+import { isTown } from './town.mjs';
 
 const SKILL = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const [, , dirArg, ...rest] = process.argv;
-if (!dirArg) { console.log('node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +15%] [--pitch +30Hz] [--speed 1.4]'); process.exit(1); }
+if (!dirArg) { console.log('node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice id] [--rate +12%] [--pitch +0Hz] [--speed 1]'); process.exit(1); }
 const opt = Object.fromEntries(rest.map((a) => { const s = a.replace(/^--/, ''), i = s.indexOf('='); return i < 0 ? [s, '1'] : [s.slice(0, i), s.slice(i + 1)]; }));
 const DIR = resolve(dirArg), VD = join(DIR, 'voice'), CACHE = join(VD, 'cache'); mkdirSync(CACHE, { recursive: true });
 const story = JSON.parse(readFileSync(join(DIR, 'story.json'), 'utf8'));
 
 function loadEnv() { for (const f of [join(DIR, '.env'), join(SKILL, '.env'), join(process.cwd(), '.env'), join(homedir(), '.env')]) { if (!existsSync(f)) continue; for (const l of readFileSync(f, 'utf8').split(/\r?\n/)) { const m = l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/); if (m && !process.env[m[1]] && m[2]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, ''); } } }
 loadEnv();
-const V = story.voice || {};
+const V = story.voice || {}, TOWN = isTown(story);
 const provider = 'free'; // lite: free Microsoft voice only (the full skill adds ElevenLabs)
 const FREE_DEFAULT = 'en-US-AndrewMultilingualNeural';
 const voiceId = opt.voice || (provider === 'free' ? (V.free || FREE_DEFAULT) : (V.elevenlabs || 'pNInz6obpgDQGcFmaJgB'));
-const rate = opt.rate || V.rate || (provider === 'free' ? '+15%' : null);
-const pitch = opt.pitch || V.pitch || '+30Hz';
-const speed = +(opt.speed || V.speed || 1.4); // tempo change after the voice is made; pitch stays the same
+const rate = opt.rate || V.rate || (provider === 'free' ? (TOWN ? '+15%' : '+12%') : null);
+const pitch = opt.pitch || V.pitch || (TOWN ? '+30Hz' : '+0Hz');
+const speed = +(opt.speed || V.speed || (TOWN ? 1.4 : 1)); // tempo change after the voice is made; pitch stays the same
 if (!(speed >= 0.5 && speed <= 2)) { console.error('--speed must be between 0.5 and 2'); process.exit(1); }
 const pause = +(opt.pause || V.pause || 0.12);
 const ff = (args) => { const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]); if (r.status) throw new Error('ffmpeg: ' + r.stderr); };
@@ -122,4 +124,4 @@ const total = probeDur(join(VD, 'voice.wav'));
 writeFileSync(join(VD, 'words.json'), JSON.stringify({ provider, voice: voiceId, duration: +total.toFixed(3), lines: LINES, words: WORDS }, null, 0));
 const wpm = WORDS.length / (total / 60);
 console.log(`voice -> ${join(VD, 'voice.wav')} (${total.toFixed(1)} s, ${Math.round(wpm)} words/min, ${provider}: ${voiceId})`);
-if (wpm < 170 * speed) console.log('PACE: slow for this format (aim 280-330 words/min). Raise --speed or shorten the lines.');
+if (wpm < 170 * speed) console.log(`PACE: slow for this format (aim ${speed > 1.2 ? '280-330' : '180-230'} words/min). Raise --rate or shorten the lines.`);

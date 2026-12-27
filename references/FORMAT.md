@@ -4,7 +4,7 @@
 {
  "title": "...", "narrator": "me", "music": "happy | mystery | sad | horror | none",
  "keys": ["words", "to", "colour", "yellow"],
- "voice": { "provider": "free | elevenlabs", "free": "en-US-AndrewMultilingualNeural", "rate": "+15%", "pitch": "+30Hz", "speed": 1.4, "elevenlabs": "<voice id>" },
+ "voice": { "provider": "free | elevenlabs", "free": "en-US-AndrewMultilingualNeural", "elevenlabs": "<voice id>" },   // optional "rate", "pitch", "speed": leave them out, the defaults are right for each kind of story
  "cast": { "<name>": { CHARACTER } },
  "places": { "<name>": { "kind": "<kind>", "time": "day|night|dusk|fog|red", "extras": 6, ... } },
  "props": [ { "place": "street", "thing": "car", "at": [6, -3] } ],
