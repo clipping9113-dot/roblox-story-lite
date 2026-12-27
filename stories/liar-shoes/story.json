@@ -1,0 +1,1051 @@
+{
+ "title": "In this town, every lie makes your shoes bigger",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "lie",
+  "bigger",
+  "trip",
+  "parking",
+  "easy",
+  "40",
+  "free",
+  "pizza",
+  "mailbox",
+  "haircut",
+  "never",
+  "flooded",
+  "giant",
+  "floated",
+  "boats",
+  "4",
+  "sister",
+  "rising",
+  "scared",
+  "terrified",
+  "nope",
+  "big",
+  "extra",
+  "42",
+  "lying",
+  "no"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "sis": {
+   "kind": "baby",
+   "skin": "tan",
+   "shirt": "#ff8ac2",
+   "top": "dress",
+   "pants": "#ff8ac2",
+   "shoes": "#ffffff",
+   "hair": "pigtails",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "hat": "bow",
+   "hatColor": "#ffd34d",
+   "print": "hearts",
+   "printColor": "#ffffff"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "extras": 6
+  },
+  "hallway": {
+   "kind": "hallway"
+  },
+  "class": {
+   "kind": "classroom",
+   "board": "TEST"
+  },
+  "living": {
+   "kind": "living"
+  },
+  "flood1": {
+   "kind": "suburb",
+   "time": "dusk",
+   "extras": 0
+  },
+  "flood2": {
+   "kind": "suburb",
+   "time": "dusk",
+   "extras": 0
+  }
+ },
+ "props": [
+  {
+   "place": "flood1",
+   "thing": "water",
+   "at": [
+    0,
+    -20
+   ],
+   "scale": 60,
+   "y": -5.2
+  },
+  {
+   "place": "flood2",
+   "thing": "water",
+   "at": [
+    0,
+    -20
+   ],
+   "scale": 60,
+   "y": -4.5
+  }
+ ],
+ "lines": [
+  {
+   "say": "In this town, every time you lie, your shoes get one size bigger.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "set": {
+      "mayor": {
+       "shoes": [
+        1.5,
+        4
+       ]
+      }
+     },
+     "place": "street",
+     "face": "grin",
+     "do": "talk",
+     "over": 0.9,
+     "frame": 0.86,
+     "turn": {
+      "mayor": 24
+     }
+    },
+    {
+     "cam": "close",
+     "who": [
+      "mayor"
+     ],
+     "on": "lie",
+     "face": "nervous",
+     "do": "shrug"
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "set": {
+      "mayor": {
+       "shoes": [
+        4,
+        7
+       ]
+      }
+     },
+     "on": "shoes",
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "do": "handsup",
+     "over": 0.5,
+     "frame": 1.12,
+     "turn": {
+      "mayor": 20
+     }
+    }
+   ]
+  },
+  {
+   "say": "One lie, you trip on the stairs. A hundred, you need a parking spot.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "cousin"
+     ],
+     "set": {
+      "cousin": {
+       "shoes": [
+        1,
+        2.6
+       ]
+      }
+     },
+     "place": "hallway",
+     "face": "shock",
+     "do": "scared",
+     "over": 0.3,
+     "frame": 0.66,
+     "turn": {
+      "cousin": 25
+     }
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "cousin"
+     ],
+     "on": "trip",
+     "face": "dead",
+     "do": "fall",
+     "frame": 0.6,
+     "turn": {
+      "cousin": 60
+     },
+     "fx": [
+      "shake"
+     ]
+    },
+    {
+     "cam": "sign",
+     "on": "hundred",
+     "place": "street",
+     "sign": "SHOE\nPARKING",
+     "signStyle": {
+      "bg": "#2f62c7",
+      "ink": "#ffffff"
+     }
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "set": {
+      "mayor": {
+       "shoes": 11
+      }
+     },
+     "on": "parking",
+     "face": "proud",
+     "do": "hips",
+     "instant": true,
+     "frame": 1.35,
+     "turn": {
+      "mayor": 18
+     },
+     "extras": false,
+     "has": [
+      {
+       "thing": "car",
+       "at": [
+        -6,
+        -6
+       ],
+       "color": "#e8462f"
+      },
+      {
+       "thing": "car",
+       "at": [
+        6.5,
+        -7
+       ],
+       "color": "#ffd34d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My teacher said the test was easy.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "teacher"
+     ],
+     "place": "class",
+     "face": "smirk",
+     "hold": {
+      "thing": "note",
+      "text": "EASY!"
+     }
+    },
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "on": "easy",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "say": "She's a size 40 now.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "teacher"
+     ],
+     "set": {
+      "teacher": {
+       "shoes": [
+        1.5,
+        7
+       ]
+      }
+     },
+     "face": "shock",
+     "do": "handsup",
+     "over": 0.7,
+     "frame": 1.0,
+     "turn": {
+      "teacher": 22
+     },
+     "label": "SIZE 40",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "The mayor promised everyone free pizza.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mayor"
+     ],
+     "place": "street",
+     "face": "grin",
+     "hold": "pizza"
+    },
+    {
+     "cam": "two",
+     "who": [
+      "cousin",
+      "me"
+     ],
+     "on": "free",
+     "face": "happy",
+     "do": "cheer",
+     "acts": {
+      "me": "clap"
+     }
+    }
+   ]
+  },
+  {
+   "say": "His left shoe has its own mailbox.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "set": {
+      "mayor": {
+       "shoes": 9
+      }
+     },
+     "face": "sad",
+     "do": "droop",
+     "frame": 1.15,
+     "turn": {
+      "mayor": 14
+     },
+     "has": [
+      {
+       "thing": "mailbox",
+       "at": [
+        3.9,
+        1.5
+       ],
+       "scale": 0.85
+      }
+     ],
+     "instant": true
+    },
+    {
+     "cam": "insert",
+     "on": "mailbox",
+     "thing": {
+      "thing": "mailbox"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Grandma said she loved my haircut.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "grandma",
+      "me"
+     ],
+     "place": "living",
+     "face": {
+      "grandma": "nervous",
+      "me": "happy"
+     },
+     "do": "talk"
+    },
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "on": "haircut",
+     "face": "proud"
+    }
+   ]
+  },
+  {
+   "say": "Now she can't leave the house.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma"
+     ],
+     "set": {
+      "grandma": {
+       "shoes": [
+        2,
+        10
+       ]
+      }
+     },
+     "face": "worried",
+     "do": "shrug",
+     "over": 0.6,
+     "frame": 1.1,
+     "turn": {
+      "grandma": 20
+     }
+    },
+    {
+     "cam": "close",
+     "who": [
+      "grandma"
+     ],
+     "on": "house",
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "Me? I've never told a lie. Not once.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "place": "street",
+     "face": "proud"
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "on": "never",
+     "face": "proud",
+     "do": "hips",
+     "frame": 0.66,
+     "turn": {
+      "me": 20
+     },
+     "label": "SIZE 4",
+     "labelColor": "#ffffff",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then one evening, the river flooded the whole town.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "place": "flood1",
+     "face": "worried",
+     "do": "look",
+     "frame": 0.8
+    },
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "on": "flooded",
+     "face": "scared",
+     "do": "scared"
+    }
+   ]
+  },
+  {
+   "say": "Everyone with giant shoes just floated away, like boats.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma"
+     ],
+     "set": {
+      "mayor": {
+       "shoes": 8,
+       "float": 0.6
+      },
+      "grandma": {
+       "shoes": 8,
+       "float": 0.6
+      },
+      "teacher": {
+       "shoes": 8,
+       "float": 0.6
+      }
+     },
+     "place": "flood2",
+     "face": "shock",
+     "do": "handsup",
+     "instant": true,
+     "frame": 1.05,
+     "turn": {
+      "grandma": 20
+     }
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "mayor",
+      "grandma",
+      "teacher"
+     ],
+     "on": "floated",
+     "face": "happy",
+     "do": "wave",
+     "acts": {
+      "grandma": "wave",
+      "teacher": "cheer"
+     },
+     "turn": {
+      "mayor": 14,
+      "grandma": -14,
+      "teacher": 0
+     },
+     "pos": {
+      "mayor": [
+       -3.6,
+       0
+      ],
+      "grandma": [
+       3.8,
+       -1
+      ],
+      "teacher": [
+       0,
+       -9
+      ]
+     },
+     "frame": 1.25
+    }
+   ]
+  },
+  {
+   "say": "I had size 4. And my little sister.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "place": "flood1",
+     "face": "worried",
+     "do": "droop",
+     "frame": 0.7,
+     "label": "SIZE 4",
+     "labelColor": "#ff4040"
+    },
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "on": "sister",
+     "face": {
+      "me": "worried",
+      "sis": "scared"
+     },
+     "do": "hug",
+     "acts": {
+      "sis": "shiver"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The water kept rising. She looked up at me.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "set": {
+      "sis": {
+       "float": 0.4
+      },
+      "me": {
+       "float": 0
+      }
+     },
+     "place": "flood2",
+     "face": "scared",
+     "do": "handsup",
+     "acts": {
+      "sis": "handsup"
+     },
+     "frame": 0.62,
+     "pos": {
+      "me": [
+       -0.9,
+       0
+      ],
+      "sis": [
+       1.1,
+       0.3
+      ]
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "who": [
+      "sis"
+     ],
+     "on": "looked",
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "Are you scared?",
+   "speaker": "sis",
+   "pause": 0.3,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "sis"
+     ],
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "I was terrified.",
+   "pause": 0.3,
+   "shots": [
+    {
+     "cam": "face",
+     "who": [
+      "me"
+     ],
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "But I smiled, and said, nope. Not even a little.",
+   "pause": 0.45,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "scared"
+      ],
+      [
+       0.45,
+       "smile"
+      ]
+     ]
+    },
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "on": "nope",
+     "face": {
+      "me": "smile",
+      "sis": "shock"
+     },
+     "do": "shrug"
+    }
+   ]
+  },
+  {
+   "say": "Turns out, really big lies count extra.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "set": {
+      "me": {
+       "shoes": [
+        1,
+        13
+       ],
+       "float": [
+        0,
+        0.6
+       ]
+      },
+      "sis": {
+       "float": [
+        0.4,
+        2.0
+       ]
+      }
+     },
+     "faceSeq": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.4,
+       "shock"
+      ]
+     ],
+     "faces": {
+      "sis": "happy"
+     },
+     "do": "handsup",
+     "acts": {
+      "sis": "cheer"
+     },
+     "over": 0.9,
+     "ease": "in",
+     "frame": 1.2,
+     "turn": {
+      "me": 18,
+      "sis": 10
+     },
+     "pos": {
+      "me": [
+       -1.5,
+       -5
+      ],
+      "sis": [
+       1.7,
+       -0.8
+      ]
+     }
+    },
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "on": "extra",
+     "face": "shock",
+     "frame": 1.3
+    }
+   ]
+  },
+  {
+   "say": "We sailed all night, and saved 42 neighbors.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "set": {
+      "me": {
+       "float": 0.6
+      },
+      "sis": {
+       "float": 2.0
+      }
+     },
+     "face": "determined",
+     "faces": {
+      "sis": "happy"
+     },
+     "do": "point",
+     "acts": {
+      "sis": "point"
+     },
+     "turn": {
+      "me": 18,
+      "sis": 10
+     },
+     "pos": {
+      "me": [
+       -1.5,
+       -5
+      ],
+      "sis": [
+       1.7,
+       -0.8
+      ]
+     },
+     "frame": 1.15,
+     "instant": true
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis",
+      "cousin",
+      "teacher",
+      "mayor"
+     ],
+     "set": {
+      "cousin": {
+       "shoes": 1.5,
+       "float": 2.0
+      },
+      "teacher": {
+       "shoes": 7
+      },
+      "mayor": {
+       "shoes": 8
+      }
+     },
+     "on": "saved",
+     "face": "happy",
+     "do": "cheer",
+     "acts": {
+      "sis": "cheer",
+      "cousin": "wave",
+      "teacher": "clap",
+      "mayor": "wave"
+     },
+     "instant": true,
+     "turn": {
+      "me": 18,
+      "sis": 10,
+      "cousin": 10,
+      "teacher": -5,
+      "mayor": 8
+     },
+     "pos": {
+      "me": [
+       -1.5,
+       -5
+      ],
+      "sis": [
+       -3.7,
+       -0.8
+      ],
+      "cousin": [
+       1.7,
+       -0.2
+      ],
+      "teacher": [
+       6,
+       -13
+      ],
+      "mayor": [
+       -7,
+       -13
+      ]
+     },
+     "frame": 1.45,
+     "label": "+42",
+     "labelColor": "#3fe060"
+    }
+   ]
+  },
+  {
+   "say": "In the morning, she asked if I'd been lying.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "set": {
+      "me": {
+       "shoes": 8,
+       "float": 0
+      },
+      "sis": {
+       "float": 0
+      }
+     },
+     "place": "street",
+     "face": {
+      "me": "nervous",
+      "sis": "smirk"
+     },
+     "do": "look",
+     "acts": {
+      "sis": "hips"
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "who": [
+      "sis"
+     ],
+     "on": "lying",
+     "face": "smirk"
+    }
+   ]
+  },
+  {
+   "say": "I said no.",
+   "pause": 1.6,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "set": {
+      "me": {
+       "shoes": [
+        8,
+        17
+       ]
+      }
+     },
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.65,
+       "shock"
+      ],
+      [
+       1.5,
+       "bored"
+      ]
+     ],
+     "do": "shrug",
+     "over": 0.45,
+     "after": 0.55,
+     "frame": 1.5,
+     "turn": {
+      "me": 18
+     },
+     "label": "+1 SIZE",
+     "labelColor": "#ffd21f",
+     "extras": false
+    }
+   ]
+  }
+ ]
+}
