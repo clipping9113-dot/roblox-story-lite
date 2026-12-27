@@ -40,7 +40,20 @@
   "stop",
   "paddled",
   "thank",
-  "grow"
+  "grow",
+  "parking",
+  "rain",
+  "birds",
+  "fast",
+  "race",
+  "fishing",
+  "bus",
+  "cats",
+  "tree",
+  "sink",
+  "carry",
+  "home",
+  "gone"
  ],
  "cast": {
   "me": {
@@ -128,6 +141,22 @@
    "print": "flowers",
    "printColor": "#f3d1f7",
    "cardigan": "#d9a6e8"
+  },
+  "weather": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#ffd34d",
+   "top": "suit",
+   "tie": "#2f62c7",
+   "pants": "#2f62c7",
+   "shoes": "#e8462f",
+   "hair": "swoop",
+   "hairColor": "#1c1210",
+   "persona": "smug",
+   "acc": [
+    "watch"
+   ],
+   "accColor": "#ffcc22"
   },
   "dentist": {
    "kind": "adult",
@@ -426,6 +455,41 @@
    ]
   },
   {
+   "say": "She teaches from the parking lot.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "teacher"
+     ],
+     "set": {
+      "teacher": {
+       "shoes": 7
+      }
+     },
+     "place": "street",
+     "face": "bored",
+     "do": "point",
+     "instant": true,
+     "frame": 1.1,
+     "turn": {
+      "teacher": 20
+     },
+     "extras": false,
+     "has": [
+      {
+       "thing": "car",
+       "at": [
+        -6,
+        -6
+       ],
+       "color": "#2f9be0"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "say": "The mayor promised everyone free pizza.",
    "shots": [
     {
@@ -611,6 +675,62 @@
    ]
   },
   {
+   "say": "The weatherman promised it would never rain again.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "weather"
+     ],
+     "place": "street",
+     "face": "grin",
+     "do": "point"
+    },
+    {
+     "cam": "close",
+     "who": [
+      "weather"
+     ],
+     "on": "never",
+     "face": "smirk"
+    }
+   ]
+  },
+  {
+   "say": "His shoes are so big, birds live in them.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "weather"
+     ],
+     "set": {
+      "weather": {
+       "shoes": [
+        3,
+        10
+       ]
+      }
+     },
+     "face": "nervous",
+     "do": "shrug",
+     "over": 0.4,
+     "frame": 1.15,
+     "turn": {
+      "weather": 18
+     },
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "birds",
+     "thing": {
+      "thing": "bird"
+     }
+    }
+   ]
+  },
+  {
    "say": "Me? I've never told a lie. Not once.",
    "shots": [
     {
@@ -667,7 +787,34 @@
    ]
   },
   {
-   "say": "Then one evening, the river flooded the whole town.",
+   "say": "But small shoes are fast shoes. I won every race.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "place": "street",
+     "face": "determined",
+     "do": "run",
+     "frame": 0.7,
+     "turn": {
+      "me": 25
+     }
+    },
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "on": "won",
+     "face": "proud",
+     "hold": "trophy"
+    }
+   ]
+  },
+  {
+   "say": "Then one evening, it rained. The river flooded the whole town.",
    "shots": [
     {
      "cam": "wide",
@@ -755,6 +902,44 @@
       ]
      },
      "frame": 1.25
+    }
+   ]
+  },
+  {
+   "say": "My teacher was waving. Grandma was fishing.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "teacher"
+     ],
+     "face": "happy",
+     "do": "wave",
+     "frame": 1.0,
+     "turn": {
+      "teacher": 16
+     },
+     "pos": {
+      "teacher": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "cam": "medium",
+     "who": [
+      "grandma"
+     ],
+     "on": "Grandma",
+     "face": "happy",
+     "hold": "fish",
+     "pos": {
+      "grandma": [
+       0,
+       0
+      ]
+     }
     }
    ]
   },
@@ -1123,6 +1308,40 @@
    ]
   },
   {
+   "say": "We pulled my cousin off a bus. We pulled three cats out of a tree.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "cousin"
+     ],
+     "face": "scared",
+     "do": "scared"
+    },
+    {
+     "cam": "insert",
+     "on": "bus",
+     "thing": {
+      "thing": "bus"
+     }
+    },
+    {
+     "cam": "insert",
+     "on": "cats",
+     "thing": {
+      "thing": "cat"
+     }
+    },
+    {
+     "cam": "insert",
+     "on": "tree",
+     "thing": {
+      "thing": "tree"
+     }
+    }
+   ]
+  },
+  {
    "say": "We sailed all night, and saved 42 neighbors.",
    "shots": [
     {
@@ -1264,13 +1483,45 @@
    ]
   },
   {
-   "say": "In the morning, she asked if I'd ever been scared.",
+   "say": "That's when I figured it out. A lie can sink you, or it can carry somebody home.",
    "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "worried"
+    },
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "on": "lie",
+     "face": "smile"
+    },
     {
      "cam": "two",
      "who": [
       "me",
       "sis"
+     ],
+     "on": "carry",
+     "face": "happy",
+     "do": "hug",
+     "acts": {
+      "sis": "cheer"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In the morning, the water was gone. My shoes were not.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
      ],
      "set": {
       "me": {
@@ -1282,6 +1533,35 @@
       }
      },
      "place": "street",
+     "face": "happy",
+     "do": "wave",
+     "instant": true
+    },
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "on": "shoes",
+     "face": "bored",
+     "do": "hips",
+     "frame": 1.15,
+     "turn": {
+      "me": 18
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "My sister asked if I'd ever been scared.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "sis"
+     ],
      "face": {
       "me": "nervous",
       "sis": "smirk"
@@ -1289,8 +1569,7 @@
      "do": "look",
      "acts": {
       "sis": "hips"
-     },
-     "instant": true
+     }
     },
     {
      "cam": "close",
