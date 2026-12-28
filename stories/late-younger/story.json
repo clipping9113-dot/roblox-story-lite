@@ -197,6 +197,36 @@
    ],
    "accColor": "#ffcc22"
   },
+  "baker": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [
+    "moustache"
+   ],
+   "accColor": "#1c1210"
+  },
+  "bakerbaby": {
+   "kind": "baby",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [],
+   "accColor": "#1c1210"
+  },
   "driver": {
    "kind": "adult",
    "skin": "light",
@@ -499,6 +529,58 @@
      "cam": "insert",
      "on": "bus",
      "thing": "bus"
+    }
+   ]
+  },
+  {
+   "say": "The baker was late with his cookies every day for a month. Now his mom cuts them up for him.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "baker"
+     ],
+     "face": "nervous",
+     "place": "street",
+     "hold": "cookies",
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "now",
+     "who": [
+      "baker"
+     ],
+     "face": "cry",
+     "do": "cry",
+     "poof": true,
+     "set": {
+      "baker": {
+       "look": "bakerbaby"
+      }
+     },
+     "frame": 1.1,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "cuts",
+     "thing": "cookies",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "His feet don't reach the pedals.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "driver"
+     ],
+     "face": "nervous",
+     "place": "street",
+     "extras": false
     }
    ]
   },
@@ -888,6 +970,41 @@
    ]
   },
   {
+   "say": "He took off his glasses. He could read every clock in the house. And that's when he found out.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "gramps"
+     ],
+     "face": "happy"
+    },
+    {
+     "cam": "insert",
+     "on": "clock",
+     "thing": "clock"
+    },
+    {
+     "cam": "close",
+     "on": "found",
+     "who": [
+      "gramps"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "confused"
+      ],
+      [
+       0.4,
+       "shock"
+      ]
+     ],
+     "gesture": false
+    }
+   ]
+  },
+  {
    "say": "He was furious. He had never been late in his life.",
    "shots": [
     {
@@ -1031,7 +1148,53 @@
    ]
   },
   {
-   "say": "So we missed everything. Together.",
+   "say": "So we missed the bus. We missed dinner. We missed the dentist, twice, on purpose.",
+   "shots": [
+    {
+     "cam": "insert",
+     "place": "street",
+     "thing": "bus"
+    },
+    {
+     "cam": "wide",
+     "on": "dinner",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "laugh",
+      "me": "laugh"
+     },
+     "do": "hips",
+     "acts": {
+      "me": "cheer"
+     },
+     "pos": {
+      "gramps": [
+       -1.5,
+       0
+      ],
+      "me": [
+       1.5,
+       0.3
+      ]
+     },
+     "frame": 0.72,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "dentist",
+     "who": [
+      "gramps"
+     ],
+     "face": "smirk"
+    }
+   ]
+  },
+  {
+   "say": "We missed everything. Together.",
    "shots": [
     {
      "cam": "wide",
@@ -1044,6 +1207,7 @@
       "me": "laugh"
      },
      "do": "dance",
+     "place": "park",
      "acts": {
       "me": "dance"
      },

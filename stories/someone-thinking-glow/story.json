@@ -180,6 +180,24 @@
    "hairColor": "#b5502a",
    "persona": "sweet",
    "glasses": true
+  },
+  "coach": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d8342c",
+   "top": "jersey",
+   "number": "1",
+   "pants": "#22252e",
+   "shoes": "#ffffff",
+   "hair": "short",
+   "hairColor": "#d9a441",
+   "persona": "smug",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#c9ccd3",
+   "hat": "cap",
+   "hatColor": "#d8342c"
   }
  },
  "places": {
@@ -418,6 +436,86 @@
    ]
   },
   {
+   "say": "My coach glows every Monday. That's running day. Nobody is sending love.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "coach"
+     ],
+     "face": "grin",
+     "do": "hips",
+     "place": "street",
+     "set": {
+      "coach": {
+       "glow": 1
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "running",
+     "who": [
+      "cousin"
+     ],
+     "face": "scared",
+     "set": {
+      "cousin": {
+       "glow": 0
+      }
+     }
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "coach"
+     ],
+     "face": "evil"
+    }
+   ]
+  },
+  {
+   "say": "The mayor pays people to think about him. He's about as bright as a toaster.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "talk",
+     "place": "street",
+     "set": {
+      "mayor": {
+       "glow": 0
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "wide",
+     "on": "bright",
+     "who": [
+      "mayor"
+     ],
+     "face": "nervous",
+     "do": "flex",
+     "set": {
+      "mayor": {
+       "glow": [
+        0,
+        0.22
+       ]
+      }
+     },
+     "over": 0.6,
+     "frame": 0.75
+    }
+   ]
+  },
+  {
    "say": "Me? I've never glowed. Not even a flicker.",
    "shots": [
     {
@@ -443,6 +541,37 @@
    ]
   },
   {
+   "say": "One night I stood in the street, and thought about myself really hard. It doesn't count. I checked.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "fists",
+     "frame": 0.72
+    },
+    {
+     "cam": "close",
+     "on": "myself",
+     "who": [
+      "me"
+     ],
+     "face": "mad"
+    },
+    {
+     "cam": "medium",
+     "on": "count",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "droop"
+    }
+   ]
+  },
+  {
    "say": "I'm the quiet kid. My teacher marked me absent. I was sitting right in front of her.",
    "shots": [
     {
@@ -458,6 +587,12 @@
        "glow": 0
       },
       "cousin": {
+       "glow": 0
+      },
+      "mayor": {
+       "glow": 0
+      },
+      "coach": {
        "glow": 0
       }
      },
@@ -739,6 +874,34 @@
       "lily": "shiver",
       "max": "cry"
      }
+    }
+   ]
+  },
+  {
+   "say": "My sister said, are you scared? I said no. I was so scared.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "sis",
+      "me"
+     ],
+     "face": {
+      "sis": "cry",
+      "me": "nervous"
+     },
+     "do": "shiver",
+     "acts": {
+      "me": "no"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "so",
+     "who": [
+      "me"
+     ],
+     "face": "scared"
     }
    ]
   },

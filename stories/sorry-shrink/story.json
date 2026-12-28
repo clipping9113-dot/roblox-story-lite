@@ -419,6 +419,83 @@
    ]
   },
   {
+   "say": "My teacher said sorry to every kid in class. Now she stands on books to reach the bottom of the board.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "teacher"
+     ],
+     "face": "nervous",
+     "do": "wring",
+     "place": "cls"
+    },
+    {
+     "cam": "wide",
+     "on": "stands",
+     "who": [
+      "teacher"
+     ],
+     "face": "worried",
+     "do": "pointup",
+     "set": {
+      "teacher": {
+       "size": 0.5,
+       "float": 1.3
+      }
+     },
+     "instant": true,
+     "at": [
+      0,
+      0
+     ],
+     "frame": 0.8,
+     "has": [
+      {
+       "thing": "bookstack",
+       "at": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My cousin says, my bad. That doesn't count. He tried it 400 times.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "cousin"
+     ],
+     "face": "grin",
+     "do": "shrug",
+     "place": "street"
+    },
+    {
+     "cam": "close",
+     "on": "count",
+     "who": [
+      "cousin"
+     ],
+     "face": "confused",
+     "gesture": false
+    },
+    {
+     "cam": "close",
+     "on": "400",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "label": "MY BAD x400",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
    "say": "But if you owe somebody a sorry, and you don't say it? You grow.",
    "shots": [
     {
@@ -681,6 +758,40 @@
       "me"
      ],
      "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "I couldn't fit in school. I couldn't fit in bed. I slept in a field, with my feet in the next town.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "worried",
+     "do": "shrug",
+     "place": "sch",
+     "frame": 0.9
+    },
+    {
+     "cam": "close",
+     "on": "bed",
+     "who": [
+      "me"
+     ],
+     "face": "sad"
+    },
+    {
+     "cam": "wide",
+     "on": "slept",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "do": "sit",
+     "place": "night",
+     "frame": 0.85
     }
    ]
   },
@@ -971,6 +1082,27 @@
    ]
   },
   {
+   "say": "Number one was the school.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "face": "sad",
+     "do": "bow",
+     "place": "sch",
+     "set": {
+      "mayor": {
+       "size": 1.6
+      }
+     },
+     "instant": true,
+     "frame": 0.85
+    }
+   ]
+  },
+  {
    "say": "Now he lives in the mailbox.",
    "pause": 1.5,
    "shots": [
@@ -990,6 +1122,7 @@
       ]
      ],
      "do": "wave",
+     "place": "street",
      "set": {
       "mayor": {
        "size": 0.28,
