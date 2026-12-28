@@ -196,6 +196,9 @@
    "kind": "hall",
    "banner": "TALENT SHOW"
   },
+  "living": {
+   "kind": "living"
+  },
   "bus": {
    "kind": "street",
    "extras": 0
@@ -406,7 +409,6 @@
       }
      },
      "instant": true,
-     "hold": null,
      "frame": 1.25
     },
     {
@@ -476,6 +478,62 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "say": "Grandma says her cookies are the best in the world. We had to take the roof off.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "grandma"
+     ],
+     "face": "proud",
+     "place": "living",
+     "hold": "cookies",
+     "set": {
+      "grandma": {
+       "head": 1.5
+      }
+     },
+     "instant": true,
+     "frame": 1.15
+    },
+    {
+     "cam": "insert",
+     "on": "cookies",
+     "thing": "cookies"
+    },
+    {
+     "cam": "wide",
+     "on": "roof",
+     "who": [
+      "grandma"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "proud"
+      ],
+      [
+       0.4,
+       "shock"
+      ]
+     ],
+     "do": "hips",
+     "place": "street",
+     "set": {
+      "grandma": {
+       "head": [
+        2,
+        4
+       ]
+      }
+     },
+     "over": 0.5,
+     "frame": 0.95,
+     "extras": false
     }
    ]
   },
@@ -675,6 +733,34 @@
    ]
   },
   {
+   "say": "I told her it wasn't true. But her ears were too small to hear me.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "lily"
+     ],
+     "face": {
+      "me": "worried",
+      "lily": "sad"
+     },
+     "do": "talk",
+     "acts": {
+      "lily": "droop"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "ears",
+     "who": [
+      "lily"
+     ],
+     "face": "confused"
+    }
+   ]
+  },
+  {
    "say": "Then came the talent show. She walked on stage, and froze.",
    "shots": [
     {
@@ -862,6 +948,51 @@
       "lily"
      ],
      "face": "shook"
+    }
+   ]
+  },
+  {
+   "say": "The whole room went quiet. Then somebody started clapping. Then everybody.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "lily"
+     ],
+     "face": {
+      "me": "nervous",
+      "lily": "nervous"
+     },
+     "do": "idle",
+     "frame": 0.75
+    },
+    {
+     "cam": "medium",
+     "on": "somebody",
+     "who": [
+      "teacher"
+     ],
+     "face": "happy",
+     "do": "clap"
+    },
+    {
+     "cam": "wide",
+     "on": "everybody",
+     "who": [
+      "grandma"
+     ],
+     "face": "happy",
+     "do": "clap",
+     "set": {
+      "grandma": {
+       "head": 1
+      }
+     },
+     "instant": true,
+     "crowd": 60,
+     "extrasDo": "clap",
+     "frame": 0.95
     }
    ]
   },

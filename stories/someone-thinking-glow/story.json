@@ -1,0 +1,1016 @@
+{
+ "title": "In this town, you glow when someone is thinking about you",
+ "narrator": "me",
+ "music": "mystery",
+ "keys": [
+  "glow",
+  "thinking",
+  "light",
+  "lighthouse",
+  "baker",
+  "cookies",
+  "test",
+  "sunglasses",
+  "mom",
+  "never",
+  "absent",
+  "right",
+  "power",
+  "black",
+  "woods",
+  "nobody",
+  "crying",
+  "dark",
+  "lost",
+  "quiet",
+  "shoes",
+  "grandma",
+  "300",
+  "forest",
+  "home",
+  "always",
+  "bright"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "sis": {
+   "kind": "baby",
+   "skin": "tan",
+   "shirt": "#ff8ac2",
+   "top": "dress",
+   "pants": "#ff8ac2",
+   "shoes": "#ffffff",
+   "hair": "pigtails",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "hat": "bow",
+   "hatColor": "#ffd34d",
+   "print": "hearts",
+   "printColor": "#ffffff"
+  },
+  "baker": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [
+    "moustache"
+   ],
+   "accColor": "#1c1210"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "lily": {
+   "kind": "kid",
+   "skin": "brown",
+   "shirt": "#8a5ad6",
+   "top": "overalls",
+   "bib": "#5a7fd0",
+   "pants": "#5a7fd0",
+   "shoes": "#ffd34d",
+   "hair": "ponytail",
+   "hairColor": "#1c1210",
+   "persona": "sweet",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#ffcc22",
+   "print": "stars",
+   "printColor": "#ffe27a"
+  },
+  "max": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#e8c02f",
+   "top": "jacket",
+   "inner": "#ffffff",
+   "pants": "#2b3550",
+   "shoes": "#e8462f",
+   "hair": "short",
+   "hairColor": "#17100c",
+   "persona": "sweet",
+   "glasses": true
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "time": "night",
+   "extras": 0
+  },
+  "cls": {
+   "kind": "classroom",
+   "board": "TEST"
+  },
+  "shop": {
+   "kind": "street",
+   "time": "night",
+   "extras": 0,
+   "shops": [
+    "BAKERY",
+    "TOYS",
+    "BOOKS"
+   ]
+  },
+  "day": {
+   "kind": "suburb",
+   "extras": 6
+  },
+  "out": {
+   "kind": "suburb",
+   "time": "night",
+   "lights": false,
+   "extras": 0
+  },
+  "forest": {
+   "kind": "forest",
+   "time": "night",
+   "extras": 0
+  },
+  "hallway": {
+   "kind": "hallway"
+  },
+  "bedroom": {
+   "kind": "bedroom",
+   "time": "night"
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, you glow every time someone is thinking about you.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "lily"
+     ],
+     "face": "smile",
+     "do": "openarms",
+     "place": "street",
+     "set": {
+      "lily": {
+       "glow": [
+        0,
+        1
+       ]
+      }
+     },
+     "over": 0.7,
+     "frame": 0.68
+    },
+    {
+     "cam": "close",
+     "on": "someone",
+     "who": [
+      "max"
+     ],
+     "face": "love"
+    },
+    {
+     "cam": "medium",
+     "on": "thinking",
+     "who": [
+      "lily"
+     ],
+     "face": "thrilled",
+     "do": "cheer",
+     "set": {
+      "lily": {
+       "glow": 1.3
+      }
+     },
+     "fx": [
+      "hearts"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One person, you're a night light. A hundred, you're a lighthouse.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "cousin"
+     ],
+     "face": "happy",
+     "do": "wave",
+     "set": {
+      "cousin": {
+       "glow": 0.45
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "wide",
+     "on": "hundred",
+     "who": [
+      "cousin"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "set": {
+      "cousin": {
+       "glow": [
+        0.45,
+        1.6
+       ]
+      }
+     },
+     "over": 0.4,
+     "frame": 0.75
+    }
+   ]
+  },
+  {
+   "say": "The baker glows every morning at five. Everybody's thinking about cookies.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "baker"
+     ],
+     "face": "grin",
+     "place": "shop",
+     "hold": "cookies",
+     "set": {
+      "baker": {
+       "glow": 1.1
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "insert",
+     "on": "cookies",
+     "thing": "cookies"
+    }
+   ]
+  },
+  {
+   "say": "My teacher glows the night before every test. Nobody's thinking anything nice.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "teacher"
+     ],
+     "face": "evil",
+     "do": "rub",
+     "place": "cls",
+     "set": {
+      "teacher": {
+       "glow": 1.1
+      }
+     },
+     "instant": true,
+     "mood": "dark"
+    },
+    {
+     "cam": "sign",
+     "on": "test",
+     "sign": "BIG TEST\nTOMORROW",
+     "signStyle": {
+      "bg": "#ffffff",
+      "ink": "#c8202f"
+     },
+     "mood": "dark"
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "teacher"
+     ],
+     "face": "smirk",
+     "mood": "dark"
+    }
+   ]
+  },
+  {
+   "say": "My cousin glows all day. He says it's a dozen different girls. It's his mom.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "cousin"
+     ],
+     "face": "cool",
+     "do": "hips",
+     "place": "day",
+     "set": {
+      "cousin": {
+       "glow": 1
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "girls",
+     "who": [
+      "cousin"
+     ],
+     "face": "smirk"
+    },
+    {
+     "cam": "close",
+     "on": "mom",
+     "who": [
+      "cousin"
+     ],
+     "face": "nervous",
+     "label": "1 MOM",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "Me? I've never glowed. Not even a flicker.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "place": "street"
+    },
+    {
+     "cam": "wide",
+     "on": "even",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "frame": 0.66,
+     "label": "0 GLOW",
+     "labelColor": "#ff4040"
+    }
+   ]
+  },
+  {
+   "say": "I'm the quiet kid. My teacher marked me absent. I was sitting right in front of her.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "do": "sit",
+     "place": "cls",
+     "set": {
+      "teacher": {
+       "glow": 0
+      },
+      "cousin": {
+       "glow": 0
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "medium",
+     "on": "teacher",
+     "who": [
+      "teacher"
+     ],
+     "face": "bored",
+     "hold": {
+      "thing": "note",
+      "text": "ABSENT"
+     }
+    },
+    {
+     "cam": "two",
+     "on": "sitting",
+     "who": [
+      "teacher",
+      "me"
+     ],
+     "face": {
+      "teacher": "bored",
+      "me": "confused"
+     },
+     "do": "look",
+     "acts": {
+      "me": "wave"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then one night, the power went out. The whole town went black.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "neutral",
+     "do": "look",
+     "place": "street",
+     "frame": 0.72
+    },
+    {
+     "cam": "wide",
+     "on": "black",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ]
+     ],
+     "do": "scared",
+     "place": "out",
+     "whip": false,
+     "frame": 0.72,
+     "fx": [
+      "flash"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And three little kids were still out in the woods. One of them was my sister.",
+   "shots": [
+    {
+     "cam": "group",
+     "who": [
+      "grandma",
+      "mayor",
+      "teacher"
+     ],
+     "face": "scared",
+     "do": "wring",
+     "acts": {
+      "mayor": "headhold",
+      "teacher": "shiver"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "woods",
+     "who": [
+      "sis",
+      "lily",
+      "max"
+     ],
+     "face": "scared",
+     "do": "shiver",
+     "acts": {
+      "lily": "shiver",
+      "max": "shiver"
+     },
+     "place": "forest",
+     "set": {
+      "lily": {
+       "glow": 0
+      }
+     },
+     "instant": true,
+     "frame": 0.7
+    },
+    {
+     "cam": "close",
+     "on": "sister",
+     "who": [
+      "me"
+     ],
+     "face": "shook",
+     "place": "out"
+    }
+   ]
+  },
+  {
+   "say": "Everybody was too scared to go. So I went. Nobody saw me leave.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "mayor",
+      "cousin"
+     ],
+     "face": "scared",
+     "do": "no",
+     "acts": {
+      "cousin": "shiver"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "so",
+     "who": [
+      "me"
+     ],
+     "face": "determined"
+    },
+    {
+     "cam": "wide",
+     "on": "nobody",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "walk",
+     "place": "forest",
+     "frame": 0.8
+    }
+   ]
+  },
+  {
+   "say": "I found them under a big tree, crying.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "sis",
+      "lily",
+      "max"
+     ],
+     "face": "cry",
+     "do": "cry",
+     "acts": {
+      "lily": "cry",
+      "max": "shiver"
+     },
+     "frame": 0.72,
+     "has": [
+      {
+       "thing": "tree",
+       "at": [
+        2.6,
+        -3
+       ]
+      }
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "crying",
+     "who": [
+      "sis"
+     ],
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "But now it was so dark, I couldn't see my own hands. Now we were all lost.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "look",
+     "mood": "dark"
+    },
+    {
+     "cam": "group",
+     "on": "lost",
+     "who": [
+      "me",
+      "sis",
+      "lily",
+      "max"
+     ],
+     "face": "scared",
+     "do": "hug",
+     "acts": {
+      "sis": "shiver",
+      "lily": "shiver",
+      "max": "cry"
+     },
+     "mood": "dark"
+    }
+   ]
+  },
+  {
+   "say": "Back in town, somebody finally asked, wait. Where's the quiet kid?",
+   "shots": [
+    {
+     "cam": "group",
+     "who": [
+      "teacher",
+      "grandma",
+      "cousin"
+     ],
+     "face": {
+      "teacher": "confused",
+      "grandma": "worried",
+      "cousin": "confused"
+     },
+     "do": "look",
+     "place": "out",
+     "acts": {
+      "grandma": "wring"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "wait",
+     "who": [
+      "teacher"
+     ],
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "say": "And I flickered.",
+   "pause": 0.45,
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.6,
+       "shook"
+      ]
+     ],
+     "do": "idle",
+     "place": "forest",
+     "gesture": false,
+     "set": {
+      "me": {
+       "glow": [
+        0,
+        0.5
+       ]
+      }
+     },
+     "over": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Then my grandma asked. Then the mayor. Then every single house.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "grandma"
+     ],
+     "face": "worried",
+     "place": "out"
+    },
+    {
+     "cam": "close",
+     "on": "mayor",
+     "who": [
+      "mayor"
+     ],
+     "face": "worried"
+    },
+    {
+     "cam": "wide",
+     "on": "every",
+     "who": [
+      "grandma"
+     ],
+     "face": "worried",
+     "do": "shout",
+     "crowd": 60,
+     "extrasDo": "look",
+     "extrasFace": "worried",
+     "frame": 0.9
+    }
+   ]
+  },
+  {
+   "say": "300 people, all thinking about me.",
+   "shots": [
+    {
+     "cam": "low",
+     "who": [
+      "me"
+     ],
+     "face": "thrilled",
+     "do": "openarms",
+     "place": "forest",
+     "set": {
+      "me": {
+       "glow": [
+        0.5,
+        1.6
+       ]
+      }
+     },
+     "over": 1.0,
+     "label": "+300",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "I lit up the entire forest.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis",
+      "lily",
+      "max"
+     ],
+     "face": "thrilled",
+     "do": "cheer",
+     "acts": {
+      "sis": "cheer",
+      "lily": "cheer",
+      "max": "wave"
+     },
+     "set": {
+      "me": {
+       "glow": 2.2
+      }
+     },
+     "over": 0.4,
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "And we walked home by my own light.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis",
+      "lily",
+      "max"
+     ],
+     "face": "happy",
+     "do": "walk",
+     "acts": {
+      "sis": "walk",
+      "lily": "walk",
+      "max": "walk"
+     },
+     "frame": 0.8
+    },
+    {
+     "cam": "wide",
+     "on": "home",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "face": "happy",
+     "do": "wave",
+     "acts": {
+      "sis": "wave"
+     },
+     "place": "out",
+     "crowd": 60,
+     "extrasDo": "cheer",
+     "frame": 0.9
+    }
+   ]
+  },
+  {
+   "say": "I told my sister, I can't believe I finally glowed.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "face": {
+      "me": "thrilled",
+      "sis": "smile"
+     },
+     "do": "talk",
+     "place": "bedroom",
+     "set": {
+      "me": {
+       "glow": 1
+      }
+     },
+     "instant": true
+    }
+   ]
+  },
+  {
+   "say": "She said, you glow every night. I think about you when I'm scared.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "sis"
+     ],
+     "face": "smile"
+    },
+    {
+     "cam": "close",
+     "on": "night",
+     "who": [
+      "me"
+     ],
+     "face": "shock"
+    },
+    {
+     "cam": "close",
+     "on": "scared",
+     "who": [
+      "sis"
+     ],
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "say": "You just sleep with the lights on.",
+   "speaker": "sis",
+   "pause": 0.4,
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "sis",
+      "me"
+     ],
+     "face": {
+      "sis": "smirk",
+      "me": "shook"
+     },
+     "do": "shrug",
+     "set": {
+      "me": {
+       "glow": 1.3
+      }
+     }
+    },
+    {
+     "cam": "close",
+     "on": "lights",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shook"
+      ],
+      [
+       0.5,
+       "happy"
+      ]
+     ],
+     "fx": [
+      "hearts"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Now the whole town says hi to me. And I sleep in sunglasses.",
+   "pause": 1.4,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "happy",
+     "do": "wave",
+     "place": "day",
+     "crowd": 40,
+     "extrasDo": "wave",
+     "extras": false,
+     "frame": 0.85,
+     "set": {
+      "me": {
+       "glow": 0.5
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "medium",
+     "on": "sleep",
+     "who": [
+      "me"
+     ],
+     "face": "cool",
+     "do": "sleep",
+     "place": "bedroom",
+     "set": {
+      "me": {
+       "glow": 2
+      }
+     },
+     "instant": true
+    }
+   ]
+  }
+ ]
+}

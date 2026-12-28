@@ -1,0 +1,1039 @@
+{
+ "title": "In this town, every time you're late, you get one year younger",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "late",
+  "year",
+  "younger",
+  "teeth",
+  "teacher",
+  "class",
+  "crib",
+  "6",
+  "bus",
+  "never",
+  "9",
+  "90",
+  "early",
+  "stairs",
+  "watch",
+  "tired",
+  "idea",
+  "1",
+  "breakfast",
+  "doctor",
+  "party",
+  "beard",
+  "running",
+  "furious",
+  "hugged",
+  "how",
+  "everything",
+  "time",
+  "10",
+  "checkers",
+  "kiddo"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "gramps": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "adult",
+   "hair": "bald",
+   "hairColor": "#e4e4e4",
+   "beard": "#f0f0f0",
+   "glasses": true,
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  },
+  "gramps60": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "adult",
+   "hair": "short",
+   "hairColor": "#9a9aa2",
+   "beard": "#9a9aa2",
+   "glasses": true,
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  },
+  "gramps30": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "tall",
+   "hair": "swoop",
+   "hairColor": "#3a2214",
+   "beard": "#3a2214",
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  },
+  "gramps10": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "kid",
+   "hair": "swoop",
+   "hairColor": "#3a2214",
+   "freckles": true,
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "teacherkid": {
+   "kind": "kid",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "mayorbaby": {
+   "kind": "baby",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "driver": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#f0c22a",
+   "top": "uniform",
+   "pants": "#30384a",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#6b6b70",
+   "hat": "cap",
+   "hatColor": "#30384a",
+   "persona": "grumpy"
+  },
+  "driverkid": {
+   "kind": "baby",
+   "skin": "light",
+   "shirt": "#f0c22a",
+   "top": "uniform",
+   "pants": "#30384a",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#6b6b70",
+   "hat": "cap",
+   "hatColor": "#30384a",
+   "persona": "grumpy",
+   "acc": []
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "sis": {
+   "kind": "baby",
+   "skin": "tan",
+   "shirt": "#ff8ac2",
+   "top": "dress",
+   "pants": "#ff8ac2",
+   "shoes": "#ffffff",
+   "hair": "pigtails",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "hat": "bow",
+   "hatColor": "#ffd34d",
+   "print": "hearts",
+   "printColor": "#ffffff"
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "extras": 6
+  },
+  "cls": {
+   "kind": "classroom",
+   "board": "LATE!"
+  },
+  "office": {
+   "kind": "office"
+  },
+  "bedroom": {
+   "kind": "bedroom"
+  },
+  "living": {
+   "kind": "living"
+  },
+  "night": {
+   "kind": "bedroom",
+   "time": "night"
+  },
+  "hospital": {
+   "kind": "hospital"
+  },
+  "party": {
+   "kind": "hall",
+   "banner": "HAPPY 90TH"
+  },
+  "park": {
+   "kind": "park",
+   "extras": 3
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, every time you're late, you get one year younger.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "driver"
+     ],
+     "face": "shock",
+     "do": "run",
+     "place": "street",
+     "frame": 0.75,
+     "has": [
+      {
+       "thing": "bus",
+       "at": [
+        0,
+        -5
+       ]
+      }
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "late",
+     "who": [
+      "driver"
+     ],
+     "face": "scared"
+    },
+    {
+     "cam": "wide",
+     "on": "younger",
+     "who": [
+      "driver"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "poof": true,
+     "set": {
+      "driver": {
+       "look": "driverkid"
+      }
+     },
+     "frame": 0.68,
+     "has": [
+      {
+       "thing": "bus",
+       "at": [
+        0,
+        -5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Late once, you lose a wrinkle. Late all week, you lose your teeth.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": "clock"
+    },
+    {
+     "cam": "medium",
+     "on": "wrinkle",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "hips"
+    },
+    {
+     "cam": "wide",
+     "on": "week",
+     "who": [
+      "mayor"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "poof": true,
+     "set": {
+      "mayor": {
+       "look": "mayorbaby"
+      }
+     },
+     "frame": 0.6,
+     "label": "-50 YEARS",
+     "labelColor": "#ff4040"
+    }
+   ]
+  },
+  {
+   "say": "My teacher overslept all winter. Now she sits next to me in class.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "teacher"
+     ],
+     "face": "sleep",
+     "do": "sleep",
+     "place": "bedroom"
+    },
+    {
+     "cam": "two",
+     "on": "now",
+     "who": [
+      "teacher",
+      "me"
+     ],
+     "face": {
+      "teacher": "nervous",
+      "me": "confused"
+     },
+     "do": "talk",
+     "place": "cls",
+     "set": {
+      "teacher": {
+       "look": "teacherkid"
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "class",
+     "who": [
+      "teacher"
+     ],
+     "face": "bored"
+    }
+   ]
+  },
+  {
+   "say": "The mayor missed 40 meetings. He runs the town from a crib.",
+   "shots": [
+    {
+     "cam": "sign",
+     "place": "office",
+     "sign": "40 MISSED\nMEETINGS",
+     "signStyle": {
+      "bg": "#c8202f",
+      "ink": "#ffffff"
+     }
+    },
+    {
+     "cam": "medium",
+     "on": "runs",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "do": "point"
+    },
+    {
+     "cam": "wide",
+     "on": "crib",
+     "who": [
+      "mayor"
+     ],
+     "face": "cry",
+     "do": "cry",
+     "frame": 0.55
+    }
+   ]
+  },
+  {
+   "say": "My bus driver is 6. Nobody takes the bus anymore.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "driver"
+     ],
+     "face": "grin",
+     "do": "wave",
+     "place": "street",
+     "label": "AGE 6",
+     "labelColor": "#ffd21f",
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "bus",
+     "thing": "bus"
+    }
+   ]
+  },
+  {
+   "say": "Me? I've never been late. Not once. I own nine alarm clocks.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "place": "bedroom"
+    },
+    {
+     "cam": "medium",
+     "on": "once",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "hips"
+    },
+    {
+     "cam": "insert",
+     "on": "nine",
+     "thing": {
+      "thing": "clock"
+     }
+    }
+   ]
+  },
+  {
+   "say": "But the king of being early was my grandpa. Ninety years old, and always ten minutes early.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "gramps"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "place": "living"
+    },
+    {
+     "cam": "wide",
+     "on": "ninety",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "smile",
+      "me": "happy"
+     },
+     "do": "wave",
+     "frame": 0.68,
+     "label": "AGE 90",
+     "labelColor": "#ffffff"
+    },
+    {
+     "cam": "insert",
+     "on": "ten",
+     "thing": "clock"
+    }
+   ]
+  },
+  {
+   "say": "Then one day, he couldn't climb his own stairs.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "gramps"
+     ],
+     "face": "worried",
+     "do": "droop",
+     "frame": 0.66
+    },
+    {
+     "cam": "close",
+     "on": "couldn't",
+     "who": [
+      "gramps"
+     ],
+     "face": "sad"
+    },
+    {
+     "cam": "close",
+     "on": "stairs",
+     "who": [
+      "me"
+     ],
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "He gave me his watch. He said, I'm just tired, kiddo.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "smile",
+      "me": "sad"
+     },
+     "do": "give",
+     "acts": {
+      "me": "give"
+     }
+    },
+    {
+     "cam": "insert",
+     "on": "watch",
+     "thing": "clock"
+    },
+    {
+     "cam": "close",
+     "on": "tired",
+     "who": [
+      "gramps"
+     ],
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "I stared at that watch all night. And then I got a terrible, wonderful idea.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "sit",
+     "place": "night",
+     "frame": 0.6
+    },
+    {
+     "cam": "close",
+     "on": "night",
+     "who": [
+      "me"
+     ],
+     "face": "sad"
+    },
+    {
+     "cam": "close",
+     "on": "idea",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.35,
+       "evil"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I turned back every single clock in his house.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "evil",
+     "place": "living",
+     "hold": {
+      "thing": "clock",
+      "scale": 0.6
+     }
+    },
+    {
+     "cam": "insert",
+     "on": "clock",
+     "thing": {
+      "thing": "clock",
+      "spin": true
+     }
+    }
+   ]
+  },
+  {
+   "say": "Breakfast? Late. The doctor? Late. His own birthday party? Very late.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "gramps"
+     ],
+     "face": "confused",
+     "hold": "cookies"
+    },
+    {
+     "cam": "medium",
+     "on": "doctor",
+     "who": [
+      "gramps"
+     ],
+     "face": "shock",
+     "do": "scared",
+     "place": "hospital"
+    },
+    {
+     "cam": "sign",
+     "on": "birthday",
+     "place": "party",
+     "sign": "HAPPY\n90TH",
+     "signStyle": {
+      "bg": "#ffd34d",
+      "ink": "#c8202f"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "very",
+     "who": [
+      "gramps"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "poof": true,
+     "set": {
+      "gramps": {
+       "look": "gramps60"
+      }
+     },
+     "frame": 0.68
+    }
+   ]
+  },
+  {
+   "say": "First his back stopped hurting. Then his hair came back.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "gramps"
+     ],
+     "face": "shook",
+     "do": "flex",
+     "place": "living"
+    },
+    {
+     "cam": "close",
+     "on": "hair",
+     "who": [
+      "gramps"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.6,
+       "grin"
+      ]
+     ],
+     "poof": true,
+     "set": {
+      "gramps": {
+       "look": "gramps30"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "say": "He was furious. He had never been late in his life.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "gramps"
+     ],
+     "face": "mad"
+    },
+    {
+     "cam": "medium",
+     "on": "never",
+     "who": [
+      "gramps"
+     ],
+     "face": "mad",
+     "do": "fists"
+    }
+   ]
+  },
+  {
+   "say": "He chased me down the street. And then he stopped. And looked at his legs.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "gramps"
+     ],
+     "face": {
+      "me": "scared",
+      "gramps": "mad"
+     },
+     "do": "run",
+     "place": "street",
+     "acts": {
+      "gramps": "run"
+     },
+     "pos": {
+      "me": [
+       1.6,
+       1.5
+      ],
+      "gramps": [
+       -1.4,
+       -2.5
+      ]
+     },
+     "frame": 0.85
+    },
+    {
+     "cam": "medium",
+     "on": "stopped",
+     "who": [
+      "gramps"
+     ],
+     "face": "shock",
+     "do": "idle",
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "legs",
+     "who": [
+      "gramps"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.4,
+       "thrilled"
+      ]
+     ],
+     "do": "jump",
+     "frame": 0.72
+    }
+   ]
+  },
+  {
+   "say": "He was running. He hadn't run in 30 years.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "gramps"
+     ],
+     "face": "thrilled",
+     "do": "run",
+     "place": "park",
+     "frame": 0.72
+    },
+    {
+     "cam": "close",
+     "on": "hadn't",
+     "who": [
+      "gramps"
+     ],
+     "face": "happy",
+     "label": "30 YEARS",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "I thought he'd be mad. He just hugged me, and whispered, how late can we be?",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "scared"
+    },
+    {
+     "cam": "two",
+     "on": "hugged",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "love",
+      "me": "shock"
+     },
+     "do": "hug",
+     "acts": {
+      "me": "hug"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "how",
+     "who": [
+      "gramps"
+     ],
+     "face": "smirk"
+    }
+   ]
+  },
+  {
+   "say": "So we missed everything. Together.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "laugh",
+      "me": "laugh"
+     },
+     "do": "dance",
+     "acts": {
+      "me": "dance"
+     },
+     "frame": 0.72
+    },
+    {
+     "cam": "wide",
+     "on": "together",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": "thrilled",
+     "do": "cheer",
+     "acts": {
+      "me": "cheer"
+     },
+     "poof": true,
+     "set": {
+      "gramps": {
+       "look": "gramps10"
+      }
+     },
+     "frame": 0.66
+    }
+   ]
+  },
+  {
+   "say": "Turns out, being on time isn't the same as having time.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": "clock"
+    },
+    {
+     "cam": "two",
+     "on": "having",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "smile",
+      "me": "smile"
+     },
+     "do": "wave",
+     "acts": {
+      "me": "wave"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Now my grandpa is ten. He sits behind me in class. He still beats me at checkers.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "gramps"
+     ],
+     "face": "grin",
+     "do": "wave",
+     "place": "cls",
+     "label": "AGE 10",
+     "labelColor": "#ffd21f"
+    },
+    {
+     "cam": "two",
+     "on": "behind",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "smirk",
+      "me": "bored"
+     },
+     "do": "peek"
+    },
+    {
+     "cam": "two",
+     "on": "beats",
+     "who": [
+      "gramps",
+      "me"
+     ],
+     "face": {
+      "gramps": "laugh",
+      "me": "mad"
+     },
+     "do": "cheer",
+     "acts": {
+      "me": "crossed"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And he still calls me kiddo.",
+   "pause": 1.4,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "gramps"
+     ],
+     "face": "smile"
+    },
+    {
+     "cam": "close",
+     "on": "kiddo",
+     "who": [
+      "me"
+     ],
+     "face": "happy"
+    }
+   ]
+  }
+ ]
+}

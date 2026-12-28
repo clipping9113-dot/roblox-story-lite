@@ -1,0 +1,986 @@
+{
+ "title": "In this town, every time you say sorry, you shrink one inch",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "sorry",
+  "shrink",
+  "mailbox",
+  "doors",
+  "chairs",
+  "cat",
+  "couch",
+  "owe",
+  "grow",
+  "mayor",
+  "40",
+  "school",
+  "rocket",
+  "2",
+  "way",
+  "stopped",
+  "roof",
+  "trees",
+  "quiet",
+  "hug",
+  "knees",
+  "eyes",
+  "small",
+  "right",
+  "9",
+  "bigger",
+  "list"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "max": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#e8c02f",
+   "top": "jacket",
+   "inner": "#ffffff",
+   "pants": "#2b3550",
+   "shoes": "#e8462f",
+   "hair": "short",
+   "hairColor": "#17100c",
+   "persona": "sweet",
+   "glasses": true
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "extras": 6
+  },
+  "living": {
+   "kind": "living"
+  },
+  "yard": {
+   "kind": "park",
+   "extras": 0
+  },
+  "sch": {
+   "kind": "school",
+   "name": "SCHOOL",
+   "extras": 0
+  },
+  "dusk": {
+   "kind": "suburb",
+   "time": "dusk",
+   "extras": 0
+  },
+  "night": {
+   "kind": "suburb",
+   "time": "night",
+   "extras": 0
+  },
+  "cls": {
+   "kind": "classroom",
+   "board": "HI"
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, every time you say sorry, you shrink one inch.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mailman"
+     ],
+     "face": "nervous",
+     "do": "wring",
+     "place": "street",
+     "set": {
+      "mailman": {
+       "size": [
+        1.15,
+        0.85
+       ]
+      }
+     },
+     "over": 0.9,
+     "frame": 0.7,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "sorry",
+     "who": [
+      "mailman"
+     ],
+     "face": "worried"
+    },
+    {
+     "cam": "wide",
+     "on": "shrink",
+     "who": [
+      "mailman"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       0.4,
+       "shock"
+      ]
+     ],
+     "do": "handsup",
+     "set": {
+      "mailman": {
+       "size": [
+        0.85,
+        0.4
+       ]
+      }
+     },
+     "over": 0.5,
+     "frame": 0.6,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "One sorry, your pants get loose. A hundred, you live in a mailbox.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "cousin"
+     ],
+     "face": "nervous"
+    },
+    {
+     "cam": "wide",
+     "on": "hundred",
+     "who": [
+      "mailman"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "set": {
+      "mailman": {
+       "size": 0.28
+      }
+     },
+     "instant": true,
+     "frame": 0.5,
+     "extras": false,
+     "has": [
+      {
+       "thing": "mailbox",
+       "at": [
+        1.3,
+        -0.6
+       ]
+      }
+     ]
+    },
+    {
+     "cam": "insert",
+     "on": "mailbox",
+     "thing": "mailbox"
+    }
+   ]
+  },
+  {
+   "say": "The mailman says sorry to doors. To chairs. He rides my cat to work.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mailman"
+     ],
+     "face": "worried",
+     "do": "bow",
+     "set": {
+      "mailman": {
+       "size": 0.6
+      }
+     },
+     "instant": true,
+     "has": [
+      {
+       "thing": "door",
+       "at": [
+        1.6,
+        -1
+       ]
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "chairs",
+     "thing": "chair"
+    },
+    {
+     "cam": "wide",
+     "on": "rides",
+     "who": [
+      "mailman"
+     ],
+     "face": "happy",
+     "do": "sit",
+     "set": {
+      "mailman": {
+       "size": 0.3,
+       "float": 1.75
+      }
+     },
+     "instant": true,
+     "has": [
+      {
+       "thing": "cat",
+       "at": [
+        0,
+        0
+       ]
+      }
+     ],
+     "frame": 0.36,
+     "at": [
+      0,
+      0
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Grandma says sorry when you bump into her. We've lost her in the couch twice.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "cousin",
+      "grandma"
+     ],
+     "face": {
+      "cousin": "shock",
+      "grandma": "nervous"
+     },
+     "do": "idle",
+     "place": "living",
+     "acts": {
+      "grandma": "bow"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "lost",
+     "who": [
+      "grandma"
+     ],
+     "face": "worried",
+     "do": "wave",
+     "set": {
+      "grandma": {
+       "size": 0.3
+      }
+     },
+     "instant": true,
+     "frame": 0.42
+    },
+    {
+     "cam": "close",
+     "on": "twice",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "label": "LOST x2",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "But if you owe somebody a sorry, and you don't say it? You grow.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "mayor"
+     ],
+     "face": "smirk",
+     "place": "street"
+    },
+    {
+     "cam": "wide",
+     "on": "grow",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "set": {
+      "mayor": {
+       "size": [
+        1,
+        3.2
+       ]
+      }
+     },
+     "over": 0.6,
+     "frame": 0.95,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "The mayor is 40 feet tall. He stepped on the school. He blamed the school.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "place": "sch",
+     "set": {
+      "mayor": {
+       "size": 4.6
+      }
+     },
+     "instant": true,
+     "frame": 0.95,
+     "label": "40 FEET",
+     "labelColor": "#ffd21f"
+    },
+    {
+     "cam": "wide",
+     "on": "stepped",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "do": "stomp",
+     "fx": [
+      "shake"
+     ],
+     "frame": 0.9
+    },
+    {
+     "cam": "low",
+     "on": "blamed",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "do": "point"
+    }
+   ]
+  },
+  {
+   "say": "Me? I never said sorry either. And I was proud of it.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "place": "street"
+    },
+    {
+     "cam": "wide",
+     "on": "proud",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "set": {
+      "me": {
+       "size": 1.35
+      }
+     },
+     "over": 0.4,
+     "frame": 0.78,
+     "label": "7 FEET",
+     "labelColor": "#ffffff"
+    }
+   ]
+  },
+  {
+   "say": "Then I broke my best friend's rocket. It took him two years to build.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "max",
+      "me"
+     ],
+     "face": {
+      "max": "happy",
+      "me": "happy"
+     },
+     "do": "talk",
+     "place": "yard",
+     "set": {
+      "me": {
+       "size": 1.35
+      }
+     }
+    },
+    {
+     "cam": "insert",
+     "on": "rocket",
+     "thing": "rocket"
+    },
+    {
+     "cam": "close",
+     "on": "two",
+     "who": [
+      "max"
+     ],
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "He just stood there, waiting for me to say it. I said, it was in my way.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "max",
+      "me"
+     ],
+     "face": {
+      "max": "sad",
+      "me": "nervous"
+     },
+     "do": "droop",
+     "acts": {
+      "me": "crossed"
+     },
+     "frame": 0.8,
+     "has": [
+      {
+       "thing": "rocket",
+       "at": [
+        2.6,
+        1.2
+       ],
+       "ry": 1,
+       "scale": 0.35
+      }
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "waiting",
+     "who": [
+      "max"
+     ],
+     "face": "sad"
+    },
+    {
+     "cam": "close",
+     "on": "said",
+     "who": [
+      "me"
+     ],
+     "face": "mad"
+    }
+   ]
+  },
+  {
+   "say": "He walked away. And I started to grow. And grow. And grow.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "max"
+     ],
+     "face": "cry",
+     "do": "droop"
+    },
+    {
+     "cam": "wide",
+     "on": "started",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "set": {
+      "me": {
+       "size": [
+        1.35,
+        2.4
+       ]
+      }
+     },
+     "over": 0.7,
+     "frame": 0.95,
+     "place": "dusk"
+    },
+    {
+     "cam": "wide",
+     "on": 9,
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "scared",
+     "set": {
+      "me": {
+       "size": [
+        2.4,
+        4.4
+       ]
+      }
+     },
+     "over": 0.9,
+     "frame": 0.9
+    }
+   ]
+  },
+  {
+   "say": "My head went over the roof. Over the trees. Over everything.",
+   "shots": [
+    {
+     "cam": "low",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "look"
+    },
+    {
+     "cam": "close",
+     "on": "trees",
+     "who": [
+      "me"
+     ],
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "You'd think it's nice up there. But it's quiet. Nobody can hear you.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "place": "night",
+     "frame": 0.95
+    },
+    {
+     "cam": "close",
+     "on": "quiet",
+     "who": [
+      "me"
+     ],
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "The mayor was up there too. He said, kid, I haven't had a hug in 30 years.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "mayor"
+     ],
+     "face": {
+      "me": "sad",
+      "mayor": "sad"
+     },
+     "do": "look",
+     "acts": {
+      "mayor": "droop"
+     },
+     "pos": {
+      "me": [
+       -6,
+       0
+      ],
+      "mayor": [
+       6.5,
+       -1
+      ]
+     },
+     "frame": 1.0
+    },
+    {
+     "cam": "close",
+     "on": "kid",
+     "who": [
+      "mayor"
+     ],
+     "face": "sad"
+    },
+    {
+     "cam": "close",
+     "on": "hug",
+     "who": [
+      "mayor"
+     ],
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "So I walked back to my best friend's house. I got down on my knees.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "walk",
+     "frame": 0.95
+    },
+    {
+     "cam": "close",
+     "on": "knees",
+     "who": [
+      "me"
+     ],
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "I'm sorry.",
+   "speaker": "me",
+   "pause": 0.5,
+   "shots": [
+    {
+     "cam": "face",
+     "who": [
+      "me"
+     ],
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "And I shrank. And shrank. I thought I would disappear.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "scared",
+     "set": {
+      "me": {
+       "size": [
+        4.4,
+        2
+       ]
+      }
+     },
+     "over": 0.8,
+     "frame": 0.9
+    },
+    {
+     "cam": "wide",
+     "on": 5,
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "handsup",
+     "set": {
+      "me": {
+       "size": [
+        2,
+        1
+       ]
+      }
+     },
+     "over": 0.9,
+     "frame": 0.9
+    }
+   ]
+  },
+  {
+   "say": "But I stopped. Right at his eyes.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "max"
+     ],
+     "face": {
+      "me": "shook",
+      "max": "smile"
+     },
+     "do": "idle",
+     "gesture": false
+    },
+    {
+     "cam": "close",
+     "on": "eyes",
+     "who": [
+      "max"
+     ],
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Turns out, sorry doesn't make you small. It makes you the right size for a hug.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "shook"
+    },
+    {
+     "cam": "two",
+     "on": "right",
+     "who": [
+      "me",
+      "max"
+     ],
+     "face": {
+      "me": "cry",
+      "max": "happy"
+     },
+     "do": "hug",
+     "acts": {
+      "max": "hug"
+     },
+     "fx": [
+      "hearts"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "We built a new rocket. Way bigger.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "max",
+      "me"
+     ],
+     "face": "happy",
+     "do": "cheer",
+     "place": "yard",
+     "acts": {
+      "me": "cheer"
+     },
+     "frame": 0.95,
+     "has": [
+      {
+       "thing": "rocket",
+       "at": [
+        0,
+        -3
+       ],
+       "scale": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And the mayor finally said it too. It took him nine hours. He had a really long list.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "face": "nervous",
+     "do": "bow",
+     "place": "street",
+     "set": {
+      "mayor": {
+       "size": [
+        4.6,
+        3.4
+       ]
+      }
+     },
+     "over": 0.8,
+     "frame": 0.95,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "nine",
+     "thing": "clock"
+    },
+    {
+     "cam": "insert",
+     "on": "list",
+     "thing": {
+      "thing": "note",
+      "text": "SORRY #412"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Now he lives in the mailbox.",
+   "pause": 1.5,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       1.2,
+       "grin"
+      ]
+     ],
+     "do": "wave",
+     "set": {
+      "mayor": {
+       "size": 0.24
+      }
+     },
+     "instant": true,
+     "frame": 0.45,
+     "extras": false,
+     "has": [
+      {
+       "thing": "mailbox",
+       "at": [
+        1.1,
+        -0.5
+       ]
+      }
+     ],
+     "label": "2 INCHES",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  }
+ ]
+}

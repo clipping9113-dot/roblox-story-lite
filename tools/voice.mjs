@@ -40,7 +40,8 @@ const norm = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 async function edgeLine(text, vid = voiceId, rt = rate) { // via the edge-tts Python package (run by uv; no install step, no key)
   const mp3 = join(CACHE, 'edge.tmp.mp3'), js = join(CACHE, 'edge.tmp.json');
-  const r = spawnSync('uv', ['run', '-q', '--with', 'edge-tts', 'python', join(SKILL, 'tools', 'edge_voice.py'), vid, rt || '+0%', pitch, mp3, js], { input: text, encoding: 'utf8' });
+  const r = spawnSync('uv', ['run', '-q', '--with', 'edge-tts', 'python', join(SKILL, 'tools', 'edge_voice.py'), vid, rt || '+0%', pitch, mp3, js], { input: text, encoding: 'utf8', timeout: 30000 });
+  if (r.error?.code === 'ETIMEDOUT') throw new Error('free voice timed out');
   if (r.error) throw new Error('uv is not installed. Install it once: curl -LsSf https://astral.sh/uv/install.sh | sh  (Windows: powershell -c \"irm https://astral.sh/uv/install.ps1 | iex\")');
   if (r.status !== 0) throw new Error('free voice failed: ' + (r.stderr || '').slice(-300));
   return { audio: readFileSync(mp3), ext: 'mp3', words: JSON.parse(readFileSync(js, 'utf8')) };
@@ -82,7 +83,7 @@ for (let li = 0; li < lines.length; li++) {
   const wav = join(CACHE, key + '.wav'), meta = join(CACHE, key + '.json');
   if (!existsSync(wav) || !existsSync(meta)) {
     process.stdout.write(`voicing ${li + 1}/${lines.length}: ${text.slice(0, 60)}\n`);
-    let r; for (let k = 0; k < 4; k++) { try { r = provider === 'elevenlabs' ? await elevenLine(text) : await edgeLine(text); break; } catch (e) { if (k === 3 || /API_KEY|401|402/.test(e.message)) { console.error('VOICE FAILED:', e.message); process.exit(1); } await new Promise((ok) => setTimeout(ok, 1500)); } }
+    let r; for (let k = 0; k < 8; k++) { try { r = provider === 'elevenlabs' ? await elevenLine(text) : await edgeLine(text); break; } catch (e) { if (k === 7 || /API_KEY|401|402/.test(e.message)) { console.error('VOICE FAILED:', e.message); process.exit(1); } await new Promise((ok) => setTimeout(ok, 1500 * (k + 1))); } }
     const raw = join(CACHE, key + '.' + r.ext); writeFileSync(raw, r.audio);
     // trim leading/trailing silence, keep the word times consistent
     const lead = r.words.length ? Math.max(0, r.words[0].t - 0.04) : 0;

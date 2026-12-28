@@ -481,6 +481,52 @@
    ]
   },
   {
+   "say": "My teacher can hear you whisper from three classrooms away. She just leans in.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "teacher"
+     ],
+     "face": "smirk",
+     "do": "hips",
+     "place": "cls",
+     "set": {
+      "teacher": {
+       "neck": [
+        0.5,
+        3.5
+       ]
+      }
+     },
+     "over": 0.5,
+     "frame": 0.85
+    },
+    {
+     "cam": "close",
+     "on": "whisper",
+     "who": [
+      "cousin"
+     ],
+     "face": "scared",
+     "set": {
+      "cousin": {
+       "neck": 0
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "leans",
+     "who": [
+      "teacher"
+     ],
+     "face": "evil"
+    }
+   ]
+  },
+  {
    "say": "Me? I mind my own business. Zero inches.",
    "shots": [
     {
@@ -507,6 +553,33 @@
    ]
   },
   {
+   "say": "Everybody at school calls me Shorty.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "cousin",
+      "me"
+     ],
+     "face": {
+      "cousin": "laugh",
+      "me": "bored"
+     },
+     "do": "laugh",
+     "place": "cls",
+     "acts": {
+      "me": "crossed"
+     },
+     "set": {
+      "cousin": {
+       "neck": 2.5
+      }
+     },
+     "instant": true
+    }
+   ]
+  },
+  {
    "say": "Then a new kid moved in next door. Milo. He never talked at school. Not one word.",
    "shots": [
     {
@@ -520,6 +593,7 @@
       "milo": "sad"
      },
      "do": "wave",
+     "place": "street",
      "acts": {
       "milo": "droop"
      }
@@ -855,6 +929,90 @@
    ]
   },
   {
+   "say": "We had one night to plan the biggest party ever. Grandma baked. The mailman hung balloons without a ladder.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "place": "night"
+    },
+    {
+     "cam": "sign",
+     "on": "biggest",
+     "sign": "MILO\nPARTY",
+     "signStyle": {
+      "bg": "#2fae62",
+      "ink": "#ffffff"
+     }
+    },
+    {
+     "cam": "medium",
+     "on": "grandma",
+     "who": [
+      "grandma"
+     ],
+     "face": "happy",
+     "place": "living",
+     "hold": "cookies",
+     "set": {
+      "grandma": {
+       "neck": 1.2
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "wide",
+     "on": "mailman",
+     "who": [
+      "mailman"
+     ],
+     "face": "grin",
+     "do": "pointup",
+     "place": "night",
+     "set": {
+      "mailman": {
+       "neck": 7
+      }
+     },
+     "instant": true,
+     "frame": 1.0,
+     "has": [
+      {
+       "thing": "balloon",
+       "at": [
+        -2,
+        0.5
+       ],
+       "y": 8,
+       "color": "#ff3b5c"
+      },
+      {
+       "thing": "balloon",
+       "at": [
+        2.1,
+        0.3
+       ],
+       "y": 9,
+       "color": "#4fa3ff"
+      },
+      {
+       "thing": "balloon",
+       "at": [
+        3,
+        -0.4
+       ],
+       "y": 6.6,
+       "color": "#ffd34d"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "say": "The next morning, Milo opened his door.",
    "shots": [
     {
@@ -1010,6 +1168,18 @@
      "fx": [
       "confetti"
      ]
+    }
+   ]
+  },
+  {
+   "say": "Even his dog got a hat.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": {
+      "thing": "dog"
+     },
+     "extras": false
     }
    ]
   },
