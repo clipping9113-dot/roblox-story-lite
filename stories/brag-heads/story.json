@@ -1,0 +1,1102 @@
+{
+ "title": "In this town, every time you brag, your head gets bigger",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "brag",
+  "bigger",
+  "hat",
+  "door",
+  "pro",
+  "parking",
+  "best",
+  "bird",
+  "race",
+  "bus",
+  "normal",
+  "lily",
+  "opposite",
+  "shrinks",
+  "smaller",
+  "apple",
+  "talent",
+  "anything",
+  "microphone",
+  "read",
+  "draws",
+  "cat",
+  "bravest",
+  "explode",
+  "nothing",
+  "grow",
+  "right",
+  "somebody",
+  "else",
+  "count",
+  "greatest",
+  "oops"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "lily": {
+   "kind": "kid",
+   "skin": "brown",
+   "shirt": "#8a5ad6",
+   "top": "overalls",
+   "bib": "#5a7fd0",
+   "pants": "#5a7fd0",
+   "shoes": "#ffd34d",
+   "hair": "ponytail",
+   "hairColor": "#1c1210",
+   "persona": "sweet",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#ffcc22",
+   "print": "stars",
+   "printColor": "#ffe27a"
+  },
+  "coach": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d8342c",
+   "top": "jersey",
+   "number": "1",
+   "pants": "#22252e",
+   "shoes": "#ffffff",
+   "hair": "short",
+   "hairColor": "#d9a441",
+   "persona": "smug",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#c9ccd3",
+   "hat": "cap",
+   "hatColor": "#d8342c"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "sis": {
+   "kind": "baby",
+   "skin": "tan",
+   "shirt": "#ff8ac2",
+   "top": "dress",
+   "pants": "#ff8ac2",
+   "shoes": "#ffffff",
+   "hair": "pigtails",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "hat": "bow",
+   "hatColor": "#ffd34d",
+   "print": "hearts",
+   "printColor": "#ffffff"
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "extras": 6
+  },
+  "gym": {
+   "kind": "hall",
+   "banner": "GO TEAM"
+  },
+  "cls": {
+   "kind": "classroom",
+   "board": "2 + 2"
+  },
+  "hallway": {
+   "kind": "hallway"
+  },
+  "stage": {
+   "kind": "hall",
+   "banner": "TALENT SHOW"
+  },
+  "bus": {
+   "kind": "street",
+   "extras": 0
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, every time you brag, your head gets bigger.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "face": "smirk",
+     "do": "talk",
+     "place": "street",
+     "set": {
+      "mayor": {
+       "head": [
+        1,
+        1.7
+       ]
+      }
+     },
+     "over": 0.9,
+     "frame": 0.74
+    },
+    {
+     "cam": "close",
+     "on": "brag",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "frame": 1.6
+    },
+    {
+     "cam": "wide",
+     "on": "head",
+     "who": [
+      "mayor"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "proud"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "do": "handsup",
+     "set": {
+      "mayor": {
+       "head": [
+        1.7,
+        3.4
+       ]
+      }
+     },
+     "over": 0.6,
+     "frame": 0.92
+    }
+   ]
+  },
+  {
+   "say": "One brag, your hat gets tight. A hundred, you can't fit through a door.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "coach"
+     ],
+     "face": "nervous",
+     "set": {
+      "coach": {
+       "head": [
+        1,
+        1.4
+       ]
+      }
+     },
+     "over": 0.4,
+     "frame": 1.4
+    },
+    {
+     "cam": "wide",
+     "on": "hundred",
+     "who": [
+      "coach"
+     ],
+     "face": "shock",
+     "do": "scared",
+     "set": {
+      "coach": {
+       "head": [
+        1.4,
+        3.2
+       ]
+      }
+     },
+     "instant": false,
+     "over": 0.3,
+     "has": [
+      {
+       "thing": "doorway",
+       "at": [
+        0,
+        -2.6
+       ]
+      }
+     ],
+     "frame": 0.85,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "My coach says he could've gone pro. Now he coaches from the parking lot.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "coach"
+     ],
+     "face": "proud",
+     "do": "flex",
+     "place": "gym",
+     "set": {
+      "coach": {
+       "head": 1.6
+      }
+     },
+     "instant": true,
+     "frame": 1.1
+    },
+    {
+     "cam": "close",
+     "on": "pro",
+     "who": [
+      "me"
+     ],
+     "face": "bored"
+    },
+    {
+     "cam": "wide",
+     "on": "coaches",
+     "who": [
+      "coach"
+     ],
+     "face": "mad",
+     "do": "shout",
+     "place": "street",
+     "set": {
+      "coach": {
+       "head": 3.2
+      }
+     },
+     "instant": true,
+     "frame": 0.92,
+     "extras": false,
+     "has": [
+      {
+       "thing": "car",
+       "at": [
+        -5,
+        -5
+       ],
+       "color": "#2f86de"
+      },
+      {
+       "thing": "car",
+       "at": [
+        5.5,
+        -6
+       ],
+       "color": "#ffd34d"
+      }
+     ]
+    },
+    {
+     "cam": "sign",
+     "on": "parking",
+     "sign": "GYM\nPARKING",
+     "signStyle": {
+      "bg": "#2f62c7",
+      "ink": "#ffffff"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The mayor says he's the best mayor in history. He's the only mayor in history.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "set": {
+      "mayor": {
+       "head": 2
+      }
+     },
+     "instant": true,
+     "hold": null,
+     "frame": 1.25
+    },
+    {
+     "cam": "insert",
+     "on": "best",
+     "thing": {
+      "thing": "trophy"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "only",
+     "who": [
+      "grandma"
+     ],
+     "face": "bored"
+    }
+   ]
+  },
+  {
+   "say": "My cousin won one race. One. His head has its own seat on the bus.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "cousin"
+     ],
+     "face": "grin",
+     "hold": "trophy"
+    },
+    {
+     "cam": "close",
+     "on": "one",
+     "who": [
+      "cousin"
+     ],
+     "face": "proud",
+     "label": "1 RACE",
+     "labelColor": "#ffd21f",
+     "frame": 1.35
+    },
+    {
+     "cam": "wide",
+     "on": "head",
+     "who": [
+      "cousin"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "place": "bus",
+     "set": {
+      "cousin": {
+       "head": [
+        1.6,
+        3
+       ]
+      }
+     },
+     "over": 0.4,
+     "frame": 0.9,
+     "has": [
+      {
+       "thing": "bus",
+       "at": [
+        0,
+        -4.5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Me? I've got nothing to brag about. Normal head.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "place": "street"
+    },
+    {
+     "cam": "wide",
+     "on": "normal",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "do": "shrug",
+     "frame": 0.66,
+     "label": "SIZE: NORMAL",
+     "labelColor": "#ffffff",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "But my best friend Lily has the opposite problem.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "lily"
+     ],
+     "face": {
+      "me": "happy",
+      "lily": "nervous"
+     },
+     "do": "wave",
+     "acts": {
+      "lily": "wring"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "opposite",
+     "who": [
+      "lily"
+     ],
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Every time she says something mean about herself, her head shrinks.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "lily"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "place": "hallway"
+    },
+    {
+     "cam": "close",
+     "on": "shrinks",
+     "who": [
+      "lily"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.3,
+       "shock"
+      ]
+     ],
+     "set": {
+      "lily": {
+       "head": [
+        1,
+        0.75
+       ]
+      }
+     },
+     "over": 0.4
+    }
+   ]
+  },
+  {
+   "say": "I'm bad at math. Smaller. I can't sing. Smaller. Nobody likes me.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "lily"
+     ],
+     "face": "sad",
+     "do": "facepalm",
+     "place": "cls",
+     "set": {
+      "lily": {
+       "head": 0.75
+      }
+     },
+     "instant": true,
+     "gesture": false
+    },
+    {
+     "cam": "close",
+     "on": "smaller",
+     "who": [
+      "lily"
+     ],
+     "face": "cry",
+     "set": {
+      "lily": {
+       "head": [
+        0.75,
+        0.62
+       ]
+      }
+     },
+     "over": 0.25
+    },
+    {
+     "cam": "medium",
+     "on": "sing",
+     "who": [
+      "lily"
+     ],
+     "face": "worried",
+     "do": "wring",
+     "place": "hallway"
+    },
+    {
+     "cam": "close",
+     "on": 9,
+     "who": [
+      "lily"
+     ],
+     "face": "cry",
+     "set": {
+      "lily": {
+       "head": [
+        0.62,
+        0.5
+       ]
+      }
+     },
+     "over": 0.25
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "me"
+     ],
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "say": "By Friday, her head was the size of an apple.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "lily"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "place": "hallway",
+     "set": {
+      "lily": {
+       "head": 0.45
+      }
+     },
+     "instant": true,
+     "frame": 0.62
+    },
+    {
+     "cam": "insert",
+     "on": "apple",
+     "thing": {
+      "thing": "apple"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then came the talent show. She walked on stage, and froze.",
+   "shots": [
+    {
+     "cam": "sign",
+     "place": "stage",
+     "sign": "TALENT\nSHOW",
+     "signStyle": {
+      "bg": "#8a2fc8",
+      "ink": "#ffd34d"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "walked",
+     "who": [
+      "lily"
+     ],
+     "face": "nervous",
+     "do": "walk",
+     "frame": 0.75
+    },
+    {
+     "cam": "close",
+     "on": "froze",
+     "who": [
+      "lily"
+     ],
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "I'm not good at anything.",
+   "speaker": "lily",
+   "pause": 0.35,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "lily"
+     ],
+     "face": "cry",
+     "set": {
+      "lily": {
+       "head": [
+        0.45,
+        0.34
+       ]
+      }
+     },
+     "over": 0.8
+    }
+   ]
+  },
+  {
+   "say": "So I ran up there, and I grabbed the microphone.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "lily"
+     ],
+     "face": {
+      "me": "determined",
+      "lily": "shock"
+     },
+     "do": "run",
+     "frame": 0.72
+    },
+    {
+     "cam": "medium",
+     "on": "microphone",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "talk"
+    }
+   ]
+  },
+  {
+   "say": "This is Lily. She taught my little sister how to read.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "lily"
+     ],
+     "face": {
+      "me": "yell",
+      "lily": "shock"
+     },
+     "do": "openarms",
+     "acts": {
+      "lily": "wring"
+     }
+    },
+    {
+     "cam": "medium",
+     "on": "sister",
+     "who": [
+      "sis"
+     ],
+     "face": "happy",
+     "place": "cls",
+     "hold": {
+      "thing": "book",
+      "text": "CAT"
+     }
+    }
+   ]
+  },
+  {
+   "say": "She draws better than the art teacher. She carried a lost cat home in the rain.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "lily"
+     ],
+     "face": "smile",
+     "place": "cls",
+     "hold": {
+      "thing": "note",
+      "text": "ART"
+     },
+     "set": {
+      "lily": {
+       "head": 1
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "art",
+     "who": [
+      "teacher"
+     ],
+     "face": "shock"
+    },
+    {
+     "cam": "medium",
+     "on": "cat",
+     "who": [
+      "lily"
+     ],
+     "face": "determined",
+     "place": "street",
+     "hold": {
+      "thing": "cat",
+      "scale": 0.6
+     },
+     "fx": [
+      "rain"
+     ],
+     "extras": false,
+     "mood": "fog"
+    }
+   ]
+  },
+  {
+   "say": "She's the bravest person I know.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "place": "stage",
+     "set": {
+      "lily": {
+       "head": 0.34
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "bravest",
+     "who": [
+      "lily"
+     ],
+     "face": "shook"
+    }
+   ]
+  },
+  {
+   "say": "I waited for my head to explode. Nothing happened.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "scared"
+    },
+    {
+     "cam": "close",
+     "on": "nothing",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "scared"
+      ],
+      [
+       0.35,
+       "confused"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But hers started to grow. And grow. Until it was just right.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "lily"
+     ],
+     "face": "shock",
+     "do": "headhold",
+     "set": {
+      "lily": {
+       "head": [
+        0.34,
+        0.7
+       ]
+      }
+     },
+     "over": 0.7
+    },
+    {
+     "cam": "close",
+     "on": 6,
+     "who": [
+      "lily"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.6,
+       "happy"
+      ]
+     ],
+     "set": {
+      "lily": {
+       "head": [
+        0.7,
+        1
+       ]
+      }
+     },
+     "over": 0.6
+    },
+    {
+     "cam": "two",
+     "on": "right",
+     "who": [
+      "me",
+      "lily"
+     ],
+     "face": {
+      "me": "happy",
+      "lily": "happy"
+     },
+     "do": "cheer",
+     "acts": {
+      "lily": "cheer"
+     },
+     "fx": [
+      "confetti"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Turns out, bragging about somebody else doesn't count.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "shock"
+    },
+    {
+     "cam": "two",
+     "on": "somebody",
+     "who": [
+      "lily",
+      "me"
+     ],
+     "face": {
+      "lily": "happy",
+      "me": "smile"
+     },
+     "do": "hug",
+     "acts": {
+      "me": "hug"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So the whole town tried it. By midnight, every hat fit again.",
+   "shots": [
+    {
+     "cam": "group",
+     "who": [
+      "mayor",
+      "grandma",
+      "coach"
+     ],
+     "face": {
+      "mayor": "smile",
+      "grandma": "love",
+      "coach": "happy"
+     },
+     "do": "talk",
+     "place": "street",
+     "acts": {
+      "grandma": "clap",
+      "coach": "clap"
+     },
+     "set": {
+      "mayor": {
+       "head": [
+        2.6,
+        1
+       ]
+      },
+      "coach": {
+       "head": [
+        2.6,
+        1
+       ]
+      }
+     },
+     "over": 1.0,
+     "frame": 1.25
+    },
+    {
+     "cam": "close",
+     "on": "hat",
+     "who": [
+      "mayor"
+     ],
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "say": "And it was all because of me. The greatest friend in the entire world.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "do": "hips",
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "greatest",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "extras": false,
+     "frame": 1.15
+    }
+   ]
+  },
+  {
+   "say": "Oops.",
+   "pause": 1.5,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       1.0,
+       "bored"
+      ]
+     ],
+     "do": "handsup",
+     "set": {
+      "me": {
+       "head": [
+        1,
+        3.8
+       ]
+      }
+     },
+     "over": 0.5,
+     "frame": 0.85,
+     "extras": false,
+     "label": "+1 BRAG",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  }
+ ]
+}

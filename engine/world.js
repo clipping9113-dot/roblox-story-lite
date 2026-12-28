@@ -247,10 +247,10 @@ export function buildPlace(spec = {}, index = 0) {
   const kind = spec.kind || 'suburb', g = new THREE.Group(), R = rng(spec.seed ?? (index * 97 + 13));
   const indoor = !!ROOMS[kind];
   const time = spec.time || (indoor ? 'day' : 'day');
-  const night = time === 'night';
+  const night = time === 'night' && spec.lights !== false; // lights: false = a power cut: night sky, every window dark
   if (indoor) ROOMS[kind](g, { ...spec, night }); else (OUT[kind] || OUT.suburb)(g, { ...spec, night }, R);
   const skyKind = kind === 'space' ? 'night' : { night: 'night', dusk: 'dusk', fog: 'fog', red: 'red', storm: 'storm' }[time] || 'day';
-  if (!indoor) { g.add(skyDome(skyKind)); if ((skyKind === 'day' || skyKind === 'dusk') && kind !== 'sky') clouds(g, R); if (night || kind === 'space') stars(g); }
+  if (!indoor) { g.add(skyDome(skyKind)); if ((skyKind === 'day' || skyKind === 'dusk') && kind !== 'sky') clouds(g, R); if (time === 'night' || kind === 'space') stars(g); }
   else { const s = skyDome(night ? 'night' : 'day'); g.add(s); }
   return { group: g, kind, indoor, time, night };
 }

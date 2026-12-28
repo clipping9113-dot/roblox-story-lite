@@ -68,12 +68,12 @@ export async function start({ story, words, env, W, H, root = '' }) {
   // trait changes, in time order: [{t, name, set, poof}]
   const changes = []; for (const s of shots) if (s.set) for (const [n, v0] of Object.entries(s.set)) { const fromV = {}, v = {}; for (const [k, x] of Object.entries(v0)) { if (Array.isArray(x)) { fromV[k] = x[0]; v[k] = x[1]; } else v[k] = x; }
     if (Object.keys(fromV).length) changes.push({ t: s.start - 0.002, name: n, v: fromV, over: 0.01, instant: true }); const pf = !!(s.fx?.includes?.('poof') || s.poof); changes.push({ t: s.start + (pf ? 0.33 : s.instant ? -0.001 : 0.05) + (s.after || 0), name: n, v, over: s.over || 0.5, instant: !!(pf || s.instant), curve: s.ease }); }
-  const BASE = { neck: 0, head: 1, belly: 1, size: 1, float: 0, shoes: 1 };
+  const BASE = { neck: 0, head: 1, belly: 1, size: 1, float: 0, shoes: 1, glow: 0 };
   function traitsAt(name, t) {
     const st = { ...BASE, ...(cast[name]?.traits || {}) }; let look = null, red = false, glow = 0, face = null;
     for (const c of changes) { if (c.name !== name || c.t > t) continue; const u0 = Math.min(1, Math.max(0, (t - c.t) / c.over)), k = c.instant ? 1 : c.curve === 'in' ? u0 * u0 * u0 : ease(u0);
-      for (const [key, val] of Object.entries(c.v)) { if (key in BASE) st[key] = st[key] + (val - st[key]) * k; else if (key === 'look') look = val; else if (key === 'red') red = !!val; else if (key === 'glow') glow = val ? 1 : 0; else if (key === 'face') face = val; } }
-    return { st, look, red, glow, face };
+      for (const [key, val] of Object.entries(c.v)) { if (key in BASE) st[key] = st[key] + (val - st[key]) * k; else if (key === 'look') look = val; else if (key === 'red') red = !!val; else if (key === 'face') face = val; } }
+    glow = st.glow; return { st, look, red, glow, face };
   }
 
   // ---------- things ----------
@@ -87,6 +87,14 @@ export async function start({ story, words, env, W, H, root = '' }) {
   // ---------- crowd (shot.crowd = number of people, rows behind the cast) ----------
   const crowdPool = []; const maxCrowd = Math.max(0, ...shots.map((s) => s.crowd || 0));
   for (let i = 0; i < maxCrowd; i++) { const L = EXTRA_LOOKS[i % EXTRA_LOOKS.length], c = makeChar({ kind: i % 4 === 0 ? 'kid' : 'adult', skin: SKINL[(i * 7) % 5], shirt: L[0], pants: L[1], hair: ['short', 'spiky', 'long', 'bob', 'curly', 'bun', 'pigtails'][i % 7], hairColor: L[3], top: ['hoodie', 'stripes', 'jacket', '', 'overalls', 'dress'][i % 6] }); c.root.visible = false; scene.add(c.root); crowdPool.push({ c, seed: hash('crowd' + i) * 10 }); }
+  // ---------- glow (trait 0..1+): the body lights up from inside, with a soft halo and a warm light on whatever is near ----------
+  const usesGlow = changes.some((c) => 'glow' in c.v) || Object.values(cast).some((c) => c.traits?.glow), glowLights = [], halos = [], GLOW = new THREE.Color('#ffd670');
+  if (usesGlow) { const hc = document.createElement('canvas'); hc.width = hc.height = 256; const hg = hc.getContext('2d'), gr = hg.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, 'rgba(255,225,140,0.85)'); gr.addColorStop(0.35, 'rgba(255,205,100,0.35)'); gr.addColorStop(1, 'rgba(255,190,80,0)'); hg.fillStyle = gr; hg.fillRect(0, 0, 256, 256); const ht = new THREE.CanvasTexture(hc);
+    for (let i = 0; i < 2; i++) { const l = new THREE.PointLight('#ffd27a', 0, 60, 1.3); scene.add(l); glowLights.push(l); }
+    for (let i = 0; i < 6; i++) { const h = new THREE.Sprite(new THREE.SpriteMaterial({ map: ht, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, fog: false })); h.visible = false; scene.add(h); halos.push(h); } }
+  function applyGlow(staged) { if (!usesGlow) return; glowLights.forEach((l) => (l.intensity = 0)); halos.forEach((h) => (h.visible = false)); const lit = [];
+    staged.forEach((c) => { const g = c.tr.glow || 0; c.C.root.traverse((m) => { if (!m.isMesh || !m.material?.emissive) return; const M = m.material; if (M.userData.e0 === undefined) { M.userData.e0 = M.emissive.clone(); M.userData.i0 = M.emissiveIntensity; } if (g > 0.01) { M.emissive.copy(M.map ? GLOW : M.color).lerp(GLOW, 0.35); if (M.map && !M.emissiveMap) { M.emissiveMap = M.map; M.needsUpdate = true; } M.emissiveIntensity = 0.75 * g; } else { M.emissive.copy(M.userData.e0); M.emissiveIntensity = M.userData.i0; } }); if (g > 0.01) lit.push([g, c]); });
+    lit.sort((a, b) => b[0] - a[0]).slice(0, 6).forEach(([g, c], i) => { const p = c.C.root.position, k = c.C.scaleK * c.tr.st.size, y = p.y + 2.8 * k; halos[i].visible = true; halos[i].position.set(p.x, y, p.z - 1.2 * k); halos[i].scale.setScalar((7 + 5 * g) * k); halos[i].material.opacity = Math.min(1, g) * 0.8; if (glowLights[i]) { glowLights[i].position.set(p.x, y + 1, p.z + 2.6 * k); glowLights[i].intensity = 45 * g; } }); }
   // ---------- FX (pure functions of time) ----------
   const fxRoot = new THREE.Group(); scene.add(fxRoot);
   const tether = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1, 6), new THREE.MeshStandardMaterial({ color: '#c9a36a', roughness: 0.8 })); tether.castShadow = true; scene.add(tether);
@@ -288,6 +296,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
       if (i === 0 && s.faceSeq) for (const [ft, fe] of s.faceSeq) if (t - s.start >= ft) expr = fe;
       const chg = i === 0 ? seqChange(s, t - s.start) : null, bl = chg && chg.dt > -0.05 && chg.dt < 0.04 ? 1 : blinkAt(c.name, t);
       c.C.setFace({ expr, mouth: mouthAt(c.name, s, t), blink: bl, red: c.tr.red }); });
+    applyGlow(staged);
     const O = places[s.place].origin;
     // held thing
     if (s.hold && staged[0]) { const th = thingFor(s, 'hold'); if (th) { // in the hands: small things in both hands at chest height, tall things gripped in the right hand

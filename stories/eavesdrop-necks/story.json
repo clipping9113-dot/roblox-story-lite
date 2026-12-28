@@ -1,0 +1,1165 @@
+{
+ "title": "In this town, every time you eavesdrop, your neck grows",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "eavesdrop",
+  "neck",
+  "inch",
+  "birds",
+  "skylight",
+  "second",
+  "floor",
+  "bulbs",
+  "ladder",
+  "zero",
+  "milo",
+  "nobody",
+  "crying",
+  "wall",
+  "dog",
+  "birthday",
+  "shot",
+  "300",
+  "cake",
+  "smiled",
+  "know",
+  "listening",
+  "everybody",
+  "whole"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "stylist": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#22252e",
+   "top": "apron",
+   "pants": "#c2397a",
+   "shoes": "#ffffff",
+   "hair": "bob",
+   "hairColor": "#e0457b",
+   "persona": "smug",
+   "acc": [
+    "earrings"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "milo": {
+   "kind": "kid",
+   "skin": "fair",
+   "shirt": "#3f8f5a",
+   "top": "stripes",
+   "stripe": "#e9f5d8",
+   "pants": "#6b5236",
+   "shoes": "#ffffff",
+   "hair": "swoop",
+   "hairColor": "#c9762e",
+   "persona": "sweet",
+   "freckles": true,
+   "acc": [
+    "scarf"
+   ],
+   "accColor": "#e8b52f"
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "extras": 6
+  },
+  "salon": {
+   "kind": "shop"
+  },
+  "living": {
+   "kind": "living"
+  },
+  "cls": {
+   "kind": "classroom",
+   "board": "MATH"
+  },
+  "bedroom": {
+   "kind": "bedroom",
+   "time": "night"
+  },
+  "night": {
+   "kind": "suburb",
+   "time": "night",
+   "extras": 0
+  },
+  "mroom": {
+   "kind": "bedroom",
+   "time": "night"
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, every time you eavesdrop, your neck grows one inch.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mailman"
+     ],
+     "face": "smirk",
+     "do": "peek",
+     "place": "street",
+     "set": {
+      "mailman": {
+       "neck": [
+        0.6,
+        2.2
+       ]
+      }
+     },
+     "over": 1.0,
+     "frame": 0.72,
+     "turn": {
+      "mailman": 18
+     }
+    },
+    {
+     "cam": "close",
+     "on": "eavesdrop",
+     "who": [
+      "mailman"
+     ],
+     "face": "nervous",
+     "set": {
+      "mailman": {
+       "neck": 2.4
+      }
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "neck",
+     "who": [
+      "mailman"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "do": "handsup",
+     "set": {
+      "mailman": {
+       "neck": [
+        2.4,
+        6
+       ]
+      }
+     },
+     "over": 0.6,
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "One secret, your scarf gets tight. A hundred, you're eye to eye with the birds.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "cousin"
+     ],
+     "face": "shock",
+     "do": "headhold",
+     "set": {
+      "cousin": {
+       "neck": [
+        0,
+        0.9
+       ]
+      }
+     },
+     "over": 0.4
+    },
+    {
+     "cam": "wide",
+     "on": "hundred",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "set": {
+      "mayor": {
+       "neck": [
+        5,
+        13
+       ]
+      }
+     },
+     "over": 0.6,
+     "frame": 1.0,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "birds",
+     "who": [
+      "mayor"
+     ],
+     "face": "shock",
+     "extras": false,
+     "frame": 1.5,
+     "has": [
+      {
+       "thing": "bird",
+       "at": [
+        1.5,
+        0.3
+       ],
+       "y": 16.4,
+       "scale": 0.6,
+       "color": "#4fa3ff"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My hairdresser hears everything. She works through the skylight.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "stylist"
+     ],
+     "face": "smirk",
+     "do": "talk",
+     "place": "salon",
+     "set": {
+      "stylist": {
+       "neck": 0.6
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "wide",
+     "on": "skylight",
+     "who": [
+      "stylist"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "set": {
+      "stylist": {
+       "neck": [
+        1,
+        6
+       ]
+      }
+     },
+     "over": 0.5,
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "The mailman listens at every door. Now he delivers straight to the second floor.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mailman"
+     ],
+     "face": "smirk",
+     "do": "knock",
+     "place": "street",
+     "set": {
+      "mailman": {
+       "neck": 1.5
+      }
+     },
+     "instant": true,
+     "has": [
+      {
+       "thing": "doorway",
+       "at": [
+        0,
+        -3.2
+       ]
+      }
+     ],
+     "turn": {
+      "mailman": 150
+     },
+     "frame": 0.75,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "delivers",
+     "thing": {
+      "thing": "letter",
+      "text": "FOR YOU"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "second",
+     "who": [
+      "mailman"
+     ],
+     "face": "grin",
+     "do": "wave",
+     "set": {
+      "mailman": {
+       "neck": [
+        2,
+        7
+       ]
+      }
+     },
+     "over": 0.4,
+     "frame": 0.95,
+     "extras": false,
+     "label": "2ND FLOOR",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "Grandma says she just happens to be near the wall. She changes light bulbs with no ladder.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "grandma"
+     ],
+     "face": "nervous",
+     "do": "wring",
+     "place": "living",
+     "set": {
+      "grandma": {
+       "neck": 0.8
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "wall",
+     "who": [
+      "me"
+     ],
+     "face": "bored"
+    },
+    {
+     "cam": "wide",
+     "on": "bulbs",
+     "who": [
+      "grandma"
+     ],
+     "face": "proud",
+     "do": "pointup",
+     "set": {
+      "grandma": {
+       "neck": [
+        1,
+        5.5
+       ]
+      }
+     },
+     "over": 0.5,
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "Me? I mind my own business. Zero inches.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "place": "street"
+    },
+    {
+     "cam": "wide",
+     "on": "zero",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "frame": 0.66,
+     "label": "0 INCHES",
+     "labelColor": "#ffffff",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then a new kid moved in next door. Milo. He never talked at school. Not one word.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "milo"
+     ],
+     "face": {
+      "me": "happy",
+      "milo": "sad"
+     },
+     "do": "wave",
+     "acts": {
+      "milo": "droop"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "milo",
+     "who": [
+      "milo"
+     ],
+     "face": "sad"
+    },
+    {
+     "cam": "medium",
+     "on": "school",
+     "who": [
+      "milo"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "place": "cls"
+    },
+    {
+     "cam": "close",
+     "on": "one",
+     "who": [
+      "milo"
+     ],
+     "face": "sad",
+     "label": "0 WORDS",
+     "labelColor": "#ff4040"
+    }
+   ]
+  },
+  {
+   "say": "Everyone said, that's none of our business.",
+   "shots": [
+    {
+     "cam": "group",
+     "who": [
+      "mayor",
+      "grandma",
+      "mailman"
+     ],
+     "face": {
+      "mayor": "bored",
+      "grandma": "worried",
+      "mailman": "bored"
+     },
+     "do": "shrug",
+     "place": "street",
+     "acts": {
+      "grandma": "no",
+      "mailman": "crossed"
+     },
+     "set": {
+      "mayor": {
+       "neck": 0.8
+      },
+      "grandma": {
+       "neck": 0.8
+      },
+      "mailman": {
+       "neck": 0.8
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "none",
+     "who": [
+      "me"
+     ],
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "say": "But one night, I heard crying through the wall.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "worried",
+     "do": "look",
+     "place": "bedroom",
+     "frame": 0.68
+    },
+    {
+     "cam": "close",
+     "on": "crying",
+     "who": [
+      "me"
+     ],
+     "face": "shock"
+    },
+    {
+     "cam": "medium",
+     "on": "wall",
+     "who": [
+      "milo"
+     ],
+     "face": "cry",
+     "do": "cry",
+     "place": "mroom"
+    }
+   ]
+  },
+  {
+   "say": "I knew the rule. I put my ear on it anyway.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "place": "bedroom"
+    },
+    {
+     "cam": "medium",
+     "on": "ear",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "peek"
+    }
+   ]
+  },
+  {
+   "say": "He was talking to his dog. He said tomorrow was his birthday, and nobody knew.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "milo"
+     ],
+     "face": "sad",
+     "do": "sit",
+     "place": "mroom",
+     "frame": 0.6,
+     "at": [
+      -0.6,
+      1
+     ],
+     "has": [
+      {
+       "thing": "dog",
+       "at": [
+        1.7,
+        1.4
+       ],
+       "scale": 0.75
+      }
+     ]
+    },
+    {
+     "cam": "insert",
+     "on": "birthday",
+     "thing": {
+      "thing": "cake",
+      "text": "MILO"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "milo"
+     ],
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "say": "My neck shot up a whole foot. I didn't care.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "do": "handsup",
+     "place": "bedroom",
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       1.0,
+       "determined"
+      ]
+     ],
+     "set": {
+      "me": {
+       "neck": [
+        0,
+        3
+       ]
+      }
+     },
+     "over": 0.45,
+     "frame": 0.8,
+     "label": "+12 INCHES",
+     "labelColor": "#ffd21f"
+    },
+    {
+     "cam": "close",
+     "on": "care",
+     "who": [
+      "me"
+     ],
+     "face": "determined"
+    }
+   ]
+  },
+  {
+   "say": "I told the hairdresser. She told the mailman. He told everybody.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "stylist"
+     ],
+     "face": {
+      "me": "determined",
+      "stylist": "shock"
+     },
+     "do": "talk",
+     "place": "night",
+     "set": {
+      "me": {
+       "neck": 1.2
+      },
+      "stylist": {
+       "neck": 1.2
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "two",
+     "on": "she",
+     "who": [
+      "stylist",
+      "mailman"
+     ],
+     "face": {
+      "stylist": "worried",
+      "mailman": "shock"
+     },
+     "do": "talk",
+     "set": {
+      "mailman": {
+       "neck": 1.2
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "group",
+     "on": "he",
+     "who": [
+      "mailman",
+      "grandma",
+      "mayor"
+     ],
+     "face": {
+      "mailman": "yell",
+      "grandma": "shock",
+      "mayor": "shock"
+     },
+     "do": "shout",
+     "set": {
+      "grandma": {
+       "neck": 1.2
+      },
+      "mayor": {
+       "neck": 1.2
+      }
+     },
+     "instant": true
+    }
+   ]
+  },
+  {
+   "say": "For once, the whole town was listening for the same thing.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma",
+      "mayor",
+      "cousin",
+      "teacher",
+      "stylist"
+     ],
+     "face": "determined",
+     "do": "look",
+     "place": "night",
+     "acts": {
+      "mayor": "peek",
+      "cousin": "peek",
+      "teacher": "look",
+      "stylist": "peek"
+     },
+     "set": {
+      "grandma": {
+       "neck": 3
+      },
+      "mayor": {
+       "neck": 5
+      },
+      "cousin": {
+       "neck": 2
+      },
+      "teacher": {
+       "neck": 4
+      },
+      "stylist": {
+       "neck": 3.4
+      }
+     },
+     "over": 0.8,
+     "frame": 1.15
+    }
+   ]
+  },
+  {
+   "say": "The next morning, Milo opened his door.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "milo"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "place": "street",
+     "has": [
+      {
+       "thing": "doorway",
+       "at": [
+        0,
+        -1.6
+       ]
+      }
+     ],
+     "frame": 0.72,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "door",
+     "who": [
+      "milo"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.35,
+       "shock"
+      ]
+     ],
+     "extras": false,
+     "has": [
+      {
+       "thing": "doorway",
+       "at": [
+        0,
+        -1.6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "300 people. 300 giant necks. One cake.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "happy",
+     "do": "cheer",
+     "crowd": 110,
+     "extrasDo": "cheer",
+     "extras": false,
+     "frame": 1.0
+    },
+    {
+     "cam": "wide",
+     "on": "necks",
+     "who": [
+      "mayor",
+      "grandma",
+      "stylist",
+      "mailman",
+      "teacher"
+     ],
+     "face": "happy",
+     "do": "cheer",
+     "acts": {
+      "grandma": "cheer",
+      "stylist": "wave",
+      "mailman": "cheer",
+      "teacher": "wave"
+     },
+     "set": {
+      "mayor": {
+       "neck": 7
+      },
+      "grandma": {
+       "neck": 5
+      },
+      "stylist": {
+       "neck": 6
+      },
+      "mailman": {
+       "neck": 8
+      },
+      "teacher": {
+       "neck": 4.5
+      }
+     },
+     "instant": true,
+     "frame": 1.05,
+     "extras": false,
+     "fx": [
+      "confetti"
+     ]
+    },
+    {
+     "cam": "medium",
+     "on": "cake",
+     "who": [
+      "me"
+     ],
+     "face": "grin",
+     "hold": {
+      "thing": "cake",
+      "text": "MILO"
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "He looked up, and up, and up. And then he smiled.",
+   "shots": [
+    {
+     "cam": "low",
+     "who": [
+      "milo"
+     ],
+     "face": "shock",
+     "do": "pointup",
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "smiled",
+     "who": [
+      "milo"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.25,
+       "happy"
+      ]
+     ],
+     "extras": false,
+     "fx": [
+      "confetti"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "How did you know?",
+   "speaker": "milo",
+   "pause": 0.3,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "milo"
+     ],
+     "face": "happy",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Turns out, there's listening in. And there's listening.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "grandma"
+     ],
+     "face": "nervous",
+     "extras": false,
+     "set": {
+      "grandma": {
+       "neck": 0.8
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "two",
+     "on": "there's",
+     "who": [
+      "me",
+      "milo"
+     ],
+     "face": {
+      "me": "smile",
+      "milo": "happy"
+     },
+     "do": "hug",
+     "acts": {
+      "milo": "hug"
+     },
+     "set": {
+      "me": {
+       "neck": 1
+      }
+     },
+     "instant": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Now Milo never stops talking. And I hear every single word.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "milo",
+      "me"
+     ],
+     "face": {
+      "milo": "laugh",
+      "me": "happy"
+     },
+     "do": "talk",
+     "place": "cls",
+     "set": {
+      "me": {
+       "neck": 0.6
+      }
+     },
+     "instant": true
+    },
+    {
+     "cam": "close",
+     "on": "stops",
+     "who": [
+      "milo"
+     ],
+     "face": "grin"
+    },
+    {
+     "cam": "close",
+     "on": "hear",
+     "who": [
+      "me"
+     ],
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "From way up here.",
+   "pause": 1.4,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "proud"
+      ],
+      [
+       1.1,
+       "shock"
+      ],
+      [
+       1.7,
+       "bored"
+      ]
+     ],
+     "do": "hips",
+     "place": "street",
+     "set": {
+      "me": {
+       "neck": [
+        1,
+        13
+       ]
+      }
+     },
+     "over": 0.9,
+     "frame": 1.0,
+     "extras": false,
+     "has": [
+      {
+       "thing": "bird",
+       "at": [
+        1.9,
+        0.3
+       ],
+       "y": 13.2,
+       "scale": 0.7,
+       "color": "#4fa3ff"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

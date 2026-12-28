@@ -1,6 +1,8 @@
 # edge_voice.py — free Microsoft Edge neural voice with word times (used by voice.mjs).
 #   uv run --with edge-tts python tools/edge_voice.py <voice> <rate> <pitch> <out.mp3> <out.json>  (text on stdin)
-import sys, json, asyncio, edge_tts
+import os, ssl, sys, json, asyncio, edge_tts
+from edge_tts import communicate as _c
+if os.environ.get("SSL_CERT_FILE") and hasattr(_c, "SSL_CTX"): _c.SSL_CTX = ssl.create_default_context(cafile=os.environ["SSL_CERT_FILE"])  # behind a company or cloud proxy: trust its certificate file
 voice, rate, pitch, out_mp3, out_json = sys.argv[1:6]
 text = sys.stdin.read().strip()
 async def main():
