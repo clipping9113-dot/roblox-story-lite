@@ -842,7 +842,10 @@
       "me"
      ],
      "face": "determined",
-     "do": "talk"
+     "hold": {
+      "thing": "microphone",
+      "scale": 0.8
+     }
     }
    ]
   },

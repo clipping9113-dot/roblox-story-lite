@@ -902,7 +902,17 @@
      "do": "cheer",
      "place": "yard",
      "acts": {
-      "me": "cheer"
+      "me": "openarms"
+     },
+     "pos": {
+      "max": [
+       -1.9,
+       0
+      ],
+      "me": [
+       1.9,
+       0
+      ]
      },
      "frame": 0.95,
      "has": [
@@ -919,7 +929,7 @@
    ]
   },
   {
-   "say": "And the mayor finally said it too. It took him nine hours. He had a really long list.",
+   "say": "And the mayor finally said it too.",
    "shots": [
     {
      "cam": "wide",
@@ -940,10 +950,14 @@
      "over": 0.8,
      "frame": 0.95,
      "extras": false
-    },
+    }
+   ]
+  },
+  {
+   "say": "It took him nine hours. He had a really long list.",
+   "shots": [
     {
      "cam": "insert",
-     "on": "nine",
      "thing": "clock"
     },
     {

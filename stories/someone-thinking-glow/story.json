@@ -555,8 +555,8 @@
       ]
      },
      "acts": {
-      "mayor": "headhold",
-      "teacher": "shiver"
+      "mayor": "shiver",
+      "teacher": "wring"
      }
     },
     {
@@ -864,8 +864,9 @@
       "me"
      ],
      "face": "thrilled",
-     "do": "openarms",
+     "do": "idle",
      "place": "forest",
+     "frame": 1.0,
      "set": {
       "me": {
        "glow": [
@@ -914,7 +915,7 @@
      "acts": {
       "sis": "cheer",
       "lily": "cheer",
-      "max": "wave"
+      "max": "talk"
      },
      "set": {
       "me": {
