@@ -13,4 +13,4 @@ async def main():
             if ch["type"] == "audio": f.write(ch["data"])
             elif ch["type"] == "WordBoundary": words.append({"w": ch["text"], "t": ch["offset"] / 1e7, "e": (ch["offset"] + ch["duration"]) / 1e7})
     json.dump(words, open(out_json, "w"))
-asyncio.run(main())
+asyncio.run(asyncio.wait_for(main(), 25))  # a stalled connection gives up here, and voice.mjs tries again

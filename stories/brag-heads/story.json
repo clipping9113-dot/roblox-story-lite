@@ -831,7 +831,8 @@
       "me": "determined",
       "lily": "shock"
      },
-     "do": "run",
+     "do": "shout",
+     "from": "left",
      "frame": 0.72
     },
     {
@@ -1086,9 +1087,19 @@
       "me": "happy",
       "lily": "happy"
      },
-     "do": "cheer",
+     "do": "openarms",
      "acts": {
-      "lily": "cheer"
+      "lily": "clap"
+     },
+     "pos": {
+      "me": [
+       -1.6,
+       0.3
+      ],
+      "lily": [
+       1.6,
+       0.3
+      ]
      },
      "fx": [
       "confetti"
