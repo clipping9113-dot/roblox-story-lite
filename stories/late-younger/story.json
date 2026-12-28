@@ -527,7 +527,7 @@
     },
     {
      "cam": "insert",
-     "on": "bus",
+     "on": "nobody",
      "thing": "bus"
     }
    ]
