@@ -170,14 +170,14 @@
   },
   "max": {
    "kind": "kid",
-   "skin": "dark",
+   "skin": "fair",
    "shirt": "#e8c02f",
    "top": "jacket",
    "inner": "#ffffff",
    "pants": "#2b3550",
    "shoes": "#e8462f",
-   "hair": "short",
-   "hairColor": "#17100c",
+   "hair": "curly",
+   "hairColor": "#b5502a",
    "persona": "sweet",
    "glasses": true
   }
@@ -352,7 +352,7 @@
      "place": "cls",
      "set": {
       "teacher": {
-       "glow": 1.1
+       "glow": 0.9
       }
      },
      "instant": true,
@@ -540,6 +540,20 @@
      ],
      "face": "scared",
      "do": "wring",
+     "pos": {
+      "grandma": [
+       -1.9,
+       0.4
+      ],
+      "mayor": [
+       0.1,
+       -1.3
+      ],
+      "teacher": [
+       2.0,
+       0.5
+      ]
+     },
      "acts": {
       "mayor": "headhold",
       "teacher": "shiver"
@@ -555,6 +569,20 @@
      ],
      "face": "scared",
      "do": "shiver",
+     "pos": {
+      "sis": [
+       -1.9,
+       0.4
+      ],
+      "lily": [
+       0.1,
+       -1.3
+      ],
+      "max": [
+       2.0,
+       0.5
+      ]
+     },
      "acts": {
       "lily": "shiver",
       "max": "shiver"
@@ -627,6 +655,20 @@
      ],
      "face": "cry",
      "do": "cry",
+     "pos": {
+      "sis": [
+       -1.9,
+       0.4
+      ],
+      "lily": [
+       0.1,
+       -1.3
+      ],
+      "max": [
+       2.0,
+       0.5
+      ]
+     },
      "acts": {
       "lily": "cry",
       "max": "shiver"
@@ -661,8 +703,7 @@
       "me"
      ],
      "face": "scared",
-     "do": "look",
-     "mood": "dark"
+     "do": "look"
     },
     {
      "cam": "group",
@@ -675,12 +716,29 @@
      ],
      "face": "scared",
      "do": "hug",
+     "pos": {
+      "me": [
+       -1.0,
+       0.8
+      ],
+      "sis": [
+       1.2,
+       1.0
+      ],
+      "lily": [
+       -2.4,
+       -1.8
+      ],
+      "max": [
+       2.5,
+       -1.8
+      ]
+     },
      "acts": {
       "sis": "shiver",
       "lily": "shiver",
       "max": "cry"
-     },
-     "mood": "dark"
+     }
     }
    ]
   },
@@ -700,6 +758,20 @@
       "cousin": "confused"
      },
      "do": "look",
+     "pos": {
+      "teacher": [
+       -1.9,
+       0.4
+      ],
+      "grandma": [
+       0.1,
+       -1.3
+      ],
+      "cousin": [
+       2.0,
+       0.5
+      ]
+     },
      "place": "out",
      "acts": {
       "grandma": "wring"
@@ -821,6 +893,24 @@
      ],
      "face": "thrilled",
      "do": "cheer",
+     "pos": {
+      "me": [
+       -1.0,
+       0.8
+      ],
+      "sis": [
+       1.2,
+       1.0
+      ],
+      "lily": [
+       -2.4,
+       -1.8
+      ],
+      "max": [
+       2.5,
+       -1.8
+      ]
+     },
      "acts": {
       "sis": "cheer",
       "lily": "cheer",
@@ -849,6 +939,24 @@
      ],
      "face": "happy",
      "do": "walk",
+     "pos": {
+      "me": [
+       -1.0,
+       0.8
+      ],
+      "sis": [
+       1.2,
+       1.0
+      ],
+      "lily": [
+       -2.4,
+       -1.8
+      ],
+      "max": [
+       2.5,
+       -1.8
+      ]
+     },
      "acts": {
       "sis": "walk",
       "lily": "walk",
@@ -945,7 +1053,7 @@
      "do": "shrug",
      "set": {
       "me": {
-       "glow": 1.3
+       "glow": 1
       }
      }
     },
@@ -1005,7 +1113,7 @@
      "place": "bedroom",
      "set": {
       "me": {
-       "glow": 2
+       "glow": 1.4
       }
      },
      "instant": true

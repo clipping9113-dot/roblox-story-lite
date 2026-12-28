@@ -54,14 +54,14 @@
   },
   "max": {
    "kind": "kid",
-   "skin": "dark",
+   "skin": "fair",
    "shirt": "#e8c02f",
    "top": "jacket",
    "inner": "#ffffff",
    "pants": "#2b3550",
    "shoes": "#e8462f",
-   "hair": "short",
-   "hairColor": "#17100c",
+   "hair": "curly",
+   "hairColor": "#b5502a",
    "persona": "sweet",
    "glasses": true
   },
@@ -217,7 +217,7 @@
      "face": "worried"
     },
     {
-     "cam": "wide",
+     "cam": "medium",
      "on": "shrink",
      "who": [
       "mailman"
@@ -242,7 +242,7 @@
       }
      },
      "over": 0.5,
-     "frame": 0.6,
+     "frame": 1.5,
      "extras": false
     }
    ]
@@ -258,28 +258,34 @@
      "face": "nervous"
     },
     {
-     "cam": "wide",
+     "cam": "medium",
      "on": "hundred",
      "who": [
       "mailman"
      ],
      "face": "sad",
-     "do": "droop",
+     "do": "wave",
      "set": {
       "mailman": {
-       "size": 0.28
+       "size": 0.3,
+       "float": 3.36
       }
      },
      "instant": true,
-     "frame": 0.5,
+     "at": [
+      0,
+      0.3
+     ],
+     "frame": 1.05,
      "extras": false,
      "has": [
       {
        "thing": "mailbox",
        "at": [
-        1.3,
-        -0.6
-       ]
+        0,
+        0
+       ],
+       "ry": 0.5
       }
      ]
     },
@@ -302,7 +308,8 @@
      "do": "bow",
      "set": {
       "mailman": {
-       "size": 0.6
+       "size": 0.6,
+       "float": 0
       }
      },
      "instant": true,
@@ -323,7 +330,7 @@
      "thing": "chair"
     },
     {
-     "cam": "wide",
+     "cam": "medium",
      "on": "rides",
      "who": [
       "mailman"
@@ -332,8 +339,8 @@
      "do": "sit",
      "set": {
       "mailman": {
-       "size": 0.3,
-       "float": 1.75
+       "size": 0.36,
+       "float": 1.25
       }
      },
      "instant": true,
@@ -342,11 +349,15 @@
        "thing": "cat",
        "at": [
         0,
-        0
-       ]
+        0.1
+       ],
+       "ry": -0.7
       }
      ],
-     "frame": 0.36,
+     "turn": {
+      "mailman": 50
+     },
+     "frame": 1.25,
      "at": [
       0,
       0
@@ -375,7 +386,7 @@
      }
     },
     {
-     "cam": "wide",
+     "cam": "medium",
      "on": "lost",
      "who": [
       "grandma"
@@ -384,11 +395,16 @@
      "do": "wave",
      "set": {
       "grandma": {
-       "size": 0.3
+       "size": 0.3,
+       "float": 1.5
       }
      },
+     "at": [
+      0.4,
+      -3.9
+     ],
      "instant": true,
-     "frame": 0.42
+     "frame": 1.25
     },
     {
      "cam": "close",
@@ -695,7 +711,7 @@
    "say": "The mayor was up there too. He said, kid, I haven't had a hug in 30 years.",
    "shots": [
     {
-     "cam": "wide",
+     "cam": "two",
      "who": [
       "me",
       "mayor"
@@ -710,15 +726,15 @@
      },
      "pos": {
       "me": [
-       -6,
-       0
+       -5,
+       1
       ],
       "mayor": [
-       6.5,
-       -1
+       5.5,
+       -2
       ]
      },
-     "frame": 1.0
+     "frame": 1.2
     },
     {
      "cam": "close",
@@ -945,7 +961,7 @@
    "pause": 1.5,
    "shots": [
     {
-     "cam": "wide",
+     "cam": "medium",
      "who": [
       "mayor"
      ],
@@ -962,19 +978,25 @@
      "do": "wave",
      "set": {
       "mayor": {
-       "size": 0.24
+       "size": 0.28,
+       "float": 3.36
       }
      },
      "instant": true,
-     "frame": 0.45,
+     "at": [
+      0,
+      0.3
+     ],
+     "frame": 1.1,
      "extras": false,
      "has": [
       {
        "thing": "mailbox",
        "at": [
-        1.1,
-        -0.5
-       ]
+        0,
+        0
+       ],
+       "ry": 0.5
       }
      ],
      "label": "2 INCHES",

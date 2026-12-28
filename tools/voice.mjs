@@ -38,9 +38,9 @@ const probeDur = (f) => +spawnSync('ffprobe', ['-v', 'error', '-show_entries', '
 const spoken = (s) => s.replace(/\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim();
 const norm = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, '');
 
-async function edgeLine(text, vid = voiceId, rt = rate) { // via the edge-tts Python package (run by uv; no install step, no key)
+async function edgeLine(text, vid = voiceId, rt = rate, timeout = 30000) { // via the edge-tts Python package (run by uv; no install step, no key)
   const mp3 = join(CACHE, 'edge.tmp.mp3'), js = join(CACHE, 'edge.tmp.json');
-  const r = spawnSync('uv', ['run', '-q', '--with', 'edge-tts', 'python', join(SKILL, 'tools', 'edge_voice.py'), vid, rt || '+0%', pitch, mp3, js], { input: text, encoding: 'utf8', timeout: 30000 });
+  const r = spawnSync('uv', ['run', '-q', '--with', 'edge-tts', 'python', join(SKILL, 'tools', 'edge_voice.py'), vid, rt || '+0%', pitch, mp3, js], { input: text, encoding: 'utf8', timeout });
   if (r.error?.code === 'ETIMEDOUT') throw new Error('free voice timed out');
   if (r.error) throw new Error('uv is not installed. Install it once: curl -LsSf https://astral.sh/uv/install.sh | sh  (Windows: powershell -c \"irm https://astral.sh/uv/install.ps1 | iex\")');
   if (r.status !== 0) throw new Error('free voice failed: ' + (r.stderr || '').slice(-300));
@@ -77,18 +77,30 @@ function estimate(text, wav, dur) { // no word times from the voice: spread the 
   return res;
 }
 const lines = story.lines || []; const pieces = [], WORDS = [], LINES = []; let T = 0.15;
+// The free voice answers slowly (10-20 s per request), so new lines go 4 to a request and are cut apart at the pauses
+// between them. Any line that can't be matched word for word is left for the one-by-one loop below.
+const keyOf = (text) => createHash('sha1').update([provider, voiceId, rate, pitch, speed, V.model || '', text].join('|')).digest('hex').slice(0, 16);
+const finish = (raw, r, text, wav, meta) => { // trim leading/trailing silence, set the tempo, keep the word times consistent
+  const lead = r.words.length ? Math.max(0, r.words[0].t - 0.04) : 0;
+  ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse' + (speed !== 1 ? `,atempo=${speed}` : ''), '-ar', '44100', '-ac', '1', wav]);
+  writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: (w.t - lead) / speed, e: (w.e - lead) / speed }))));
+};
+{ const missing = [...new Set(lines.map((L) => spoken(L.say)))].filter((x) => !existsSync(join(CACHE, keyOf(x) + '.wav')) || !existsSync(join(CACHE, keyOf(x) + '.json')));
+  for (let q = 0; q < missing.length; q += 4) { const todo = missing.slice(q, q + 4); console.log(`voicing lines ${q + 1}-${q + todo.length} of ${missing.length} new`);
+    let r = null; for (let k = 0; k < 6 && !r; k++) { try { r = await edgeLine(todo.join('\n\n'), voiceId, rate, 45000); } catch (e) { console.log('  retry:', e.message.slice(-120)); } }
+    if (r) { const all = join(CACHE, 'all.mp3'); writeFileSync(all, r.audio); let j = 0; const seg = [];
+      for (const text of todo) { const want = norm(text); let got = '', k = j; while (k < r.words.length && got.length < want.length) got += norm(r.words[k++].w); if (got !== want) { console.log('  could not match:', text.slice(0, 50)); seg.length = 0; break; } seg.push({ text, a: j, b: k }); j = k; }
+      seg.forEach((s, i) => { const W = r.words.slice(s.a, s.b), from = i ? (r.words[s.a - 1].e + W[0].t) / 2 : 0, to = i + 1 < seg.length ? (W[W.length - 1].e + r.words[s.b].t) / 2 : 1e4; const k = keyOf(s.text), cut = join(CACHE, k + '.cut.wav');
+        ff(['-i', all, '-ss', from.toFixed(3), '-to', to.toFixed(3), '-ar', '44100', '-ac', '1', cut]); finish(cut, { words: W.map((w) => ({ ...w, t: w.t - from, e: w.e - from })) }, s.text, join(CACHE, k + '.wav'), join(CACHE, k + '.json')); }); } } }
 const sil = join(CACHE, 'sil.wav'); ff(['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1', sil]);
 for (let li = 0; li < lines.length; li++) {
-  const text = spoken(lines[li].say), key = createHash('sha1').update([provider, voiceId, rate, pitch, speed, V.model || '', text].join('|')).digest('hex').slice(0, 16);
+  const text = spoken(lines[li].say), key = keyOf(text);
   const wav = join(CACHE, key + '.wav'), meta = join(CACHE, key + '.json');
   if (!existsSync(wav) || !existsSync(meta)) {
     process.stdout.write(`voicing ${li + 1}/${lines.length}: ${text.slice(0, 60)}\n`);
     let r; for (let k = 0; k < 8; k++) { try { r = provider === 'elevenlabs' ? await elevenLine(text) : await edgeLine(text); break; } catch (e) { if (k === 7 || /API_KEY|401|402/.test(e.message)) { console.error('VOICE FAILED:', e.message); process.exit(1); } await new Promise((ok) => setTimeout(ok, 1500 * (k + 1))); } }
     const raw = join(CACHE, key + '.' + r.ext); writeFileSync(raw, r.audio);
-    // trim leading/trailing silence, keep the word times consistent
-    const lead = r.words.length ? Math.max(0, r.words[0].t - 0.04) : 0;
-    ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse' + (speed !== 1 ? `,atempo=${speed}` : ''), '-ar', '44100', '-ac', '1', wav]);
-    writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: (w.t - lead) / speed, e: (w.e - lead) / speed }))));
+    finish(raw, r, text, wav, meta);
   }
   // "chorus": true → a crowd says it: the narrator's take plus 4 free voices, slightly offset, mixed together
   let lineWav = wav;

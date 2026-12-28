@@ -93,8 +93,8 @@ export async function start({ story, words, env, W, H, root = '' }) {
     for (let i = 0; i < 2; i++) { const l = new THREE.PointLight('#ffd27a', 0, 60, 1.3); scene.add(l); glowLights.push(l); }
     for (let i = 0; i < 6; i++) { const h = new THREE.Sprite(new THREE.SpriteMaterial({ map: ht, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, fog: false })); h.visible = false; scene.add(h); halos.push(h); } }
   function applyGlow(staged) { if (!usesGlow) return; glowLights.forEach((l) => (l.intensity = 0)); halos.forEach((h) => (h.visible = false)); const lit = [];
-    staged.forEach((c) => { const g = c.tr.glow || 0; c.C.root.traverse((m) => { if (!m.isMesh || !m.material?.emissive) return; const M = m.material; if (M.userData.e0 === undefined) { M.userData.e0 = M.emissive.clone(); M.userData.i0 = M.emissiveIntensity; } if (g > 0.01) { M.emissive.copy(M.map ? GLOW : M.color).lerp(GLOW, 0.35); if (M.map && !M.emissiveMap) { M.emissiveMap = M.map; M.needsUpdate = true; } M.emissiveIntensity = 0.75 * g; } else { M.emissive.copy(M.userData.e0); M.emissiveIntensity = M.userData.i0; } }); if (g > 0.01) lit.push([g, c]); });
-    lit.sort((a, b) => b[0] - a[0]).slice(0, 6).forEach(([g, c], i) => { const p = c.C.root.position, k = c.C.scaleK * c.tr.st.size, y = p.y + 2.8 * k; halos[i].visible = true; halos[i].position.set(p.x, y, p.z - 1.2 * k); halos[i].scale.setScalar((7 + 5 * g) * k); halos[i].material.opacity = Math.min(1, g) * 0.8; if (glowLights[i]) { glowLights[i].position.set(p.x, y + 1, p.z + 2.6 * k); glowLights[i].intensity = 45 * g; } }); }
+    staged.forEach((c) => { const g = c.tr.glow || 0; c.C.root.traverse((m) => { if (!m.isMesh || !m.material?.emissive) return; const M = m.material; if (M.userData.e0 === undefined) { M.userData.e0 = M.emissive.clone(); M.userData.i0 = M.emissiveIntensity; } if (g > 0.01) { if (M.map) M.emissive.copy(GLOW).lerp(new THREE.Color('#ffffff'), 0.4); else M.emissive.copy(M.color).lerp(GLOW, 0.1); if (M.map && !M.emissiveMap) { M.emissiveMap = M.map; M.needsUpdate = true; } M.emissiveIntensity = 0.42 * g; } else { M.emissive.copy(M.userData.e0); M.emissiveIntensity = M.userData.i0; } }); if (g > 0.01) lit.push([g, c]); });
+    lit.sort((a, b) => b[0] - a[0]).slice(0, 6).forEach(([g, c], i) => { const p = c.C.root.position, k = c.C.scaleK * c.tr.st.size, y = p.y + 2.8 * k; halos[i].visible = true; halos[i].position.set(p.x, y, p.z - 1.2 * k); halos[i].scale.setScalar((7 + 5 * g) * k); halos[i].material.opacity = Math.min(1, 0.45 + g * 0.4) * Math.min(1, g * 2) * (places[lastShot.place].indoor ? 0.6 : 0.95); if (glowLights[i]) { glowLights[i].position.set(p.x, y + 1, p.z + 2.6 * k); glowLights[i].intensity = (places[lastShot.place].indoor ? 7 : 20) * g; glowLights[i].color.set('#ffd27a'); } }); }
   // ---------- FX (pure functions of time) ----------
   const fxRoot = new THREE.Group(); scene.add(fxRoot);
   const tether = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1, 6), new THREE.MeshStandardMaterial({ color: '#c9a36a', roughness: 0.8 })); tether.castShadow = true; scene.add(tether);
@@ -258,7 +258,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
   // ---------- moods ----------
   const MOOD = {
     day: { hemi: ['#d6ebff', '#5d7a3c', 0.95], sun: ['#fff1d6', 3.1], fog: null, exp: 1.0 },
-    night: { hemi: ['#5d74b8', '#1d2440', 0.55], sun: ['#9fb4ff', 0.7], fog: ['#0b1430', 40, 260], exp: 1.15 },
+    night: { hemi: ['#8397d8', '#2c3560', 0.95], sun: ['#c3d0ff', 1.55], fog: ['#0b1430', 40, 260], exp: 1.15 },
     dusk: { hemi: ['#ffd0b0', '#5a4a6a', 0.9], sun: ['#ffb47a', 2.0], fog: null, exp: 1.05 },
     fog: { hemi: ['#d0d6dd', '#7a8088', 1.0], sun: ['#f4f4f4', 0.9], fog: ['#c7ced6', 6, 60], exp: 1.0 },
     red: { hemi: ['#ff8a7a', '#3a0b0b', 0.75], sun: ['#ff5a40', 1.6], fog: ['#3a0b0b', 20, 140], exp: 1.0 },

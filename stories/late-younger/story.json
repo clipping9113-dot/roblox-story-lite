@@ -380,6 +380,7 @@
       }
      },
      "frame": 0.6,
+     "extras": false,
      "label": "-50 YEARS",
      "labelColor": "#ff4040"
     }
@@ -449,14 +450,33 @@
      "do": "point"
     },
     {
-     "cam": "wide",
+     "cam": "medium",
      "on": "crib",
      "who": [
       "mayor"
      ],
      "face": "cry",
      "do": "cry",
-     "frame": 0.55
+     "at": [
+      0,
+      0
+     ],
+     "set": {
+      "mayor": {
+       "float": 0.95
+      }
+     },
+     "instant": true,
+     "has": [
+      {
+       "thing": "crib",
+       "at": [
+        0,
+        0
+       ]
+      }
+     ],
+     "frame": 1.15
     }
    ]
   },
@@ -503,11 +523,97 @@
      "do": "hips"
     },
     {
-     "cam": "insert",
+     "cam": "wide",
      "on": "nine",
-     "thing": {
-      "thing": "clock"
-     }
+     "who": [
+      "me"
+     ],
+     "face": "grin",
+     "do": "openarms",
+     "frame": 0.72,
+     "has": [
+      {
+       "thing": "clock",
+       "at": [
+        -2.3,
+        -1.2
+       ],
+       "y": 0,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        -2.4,
+        -1.2
+       ],
+       "y": 1.7,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        -2.3,
+        -1.2
+       ],
+       "y": 3.4,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        2.3,
+        -1.2
+       ],
+       "y": 0,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        2.4,
+        -1.2
+       ],
+       "y": 1.7,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        2.3,
+        -1.2
+       ],
+       "y": 3.4,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        -1.5,
+        -1.2
+       ],
+       "y": 5,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        0,
+        -1.2
+       ],
+       "y": 5.5,
+       "scale": 0.62
+      },
+      {
+       "thing": "clock",
+       "at": [
+        1.5,
+        -1.2
+       ],
+       "y": 5,
+       "scale": 0.62
+      }
+     ]
     }
    ]
   },
@@ -555,8 +661,25 @@
       "gramps"
      ],
      "face": "worried",
-     "do": "droop",
-     "frame": 0.66
+     "do": "look",
+     "frame": 0.8,
+     "at": [
+      -1.3,
+      1.2
+     ],
+     "has": [
+      {
+       "thing": "stairs",
+       "at": [
+        1.6,
+        -1.4
+       ],
+       "ry": -0.25
+      }
+     ],
+     "turn": {
+      "gramps": 140
+     }
     },
     {
      "cam": "close",
@@ -597,7 +720,7 @@
     {
      "cam": "insert",
      "on": "watch",
-     "thing": "clock"
+     "thing": "watch"
     },
     {
      "cam": "close",
@@ -736,7 +859,7 @@
      "place": "living"
     },
     {
-     "cam": "close",
+     "cam": "medium",
      "on": "hair",
      "who": [
       "gramps"
@@ -1011,6 +1134,11 @@
      "acts": {
       "me": "crossed"
      }
+    },
+    {
+     "cam": "insert",
+     "on": "checkers",
+     "thing": "checkers"
     }
    ]
   },
