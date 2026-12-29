@@ -59,3 +59,6 @@ Anything else becomes a crate with its name on it, so prefer these or a `sign`.
 - `acc`: a list of accessories, with `accColor` for their colour: **headphones, moustache, earrings, scarf, bowtie, badge, backpack, bag, watch, suspenders, belt, necklace**. Give every speaking character one thing that breaks the silhouette.
 - `print`: an all-over shirt print, with `printColor`: **clouds, butterflies, hearts, stars, dots, flowers, lightning, checker, flannel, camo, ribbed**. `pantsPrint` and `jeans: true` do the same for trousers.
 - `jacket`: an open 3D jacket over the shirt, in this colour. `sleeveStripe` adds stripes down the sleeves.
+
+## Look
+`"look": "clean"` at the top of story.json = the polished town look (engine/look.js, engine/post.js): soft daylight, fresh palette, rounder shapes, 4x sharper faces, blurred background, thinner captions. Leave it out and a story renders exactly as before.

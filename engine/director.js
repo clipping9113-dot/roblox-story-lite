@@ -3,16 +3,20 @@ import * as THREE from 'three';
 import { makeChar, applyPose } from './char.js';
 import { poseAt, GESTURE } from './anim.js';
 import { buildPlace, makeThing } from './world.js';
+import { look, setLook } from './look.js';
+import { makePost } from './post.js';
 
 const ease = (x) => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
 const clean = (w) => String(w).toLowerCase().replace(/[^a-z0-9$%']/g, '');
 const hash = (s) => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 
 export async function start({ story, words, env, W, H, root = '' }) {
-  await document.fonts.load('100px "Lilita One"');
+  await document.fonts.load('100px "Lilita One"'); setLook(story.look); const CLEAN = look.clean;
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  if (CLEAN) renderer.toneMapping = THREE.NeutralToneMapping;
+  const post = CLEAN ? makePost(renderer, W, H) : null;
   document.getElementById('stage').appendChild(renderer.domElement);
   const cap = document.createElement('canvas'); cap.width = W; cap.height = H; cap.id = 'cap'; document.getElementById('stage').appendChild(cap);
   const cg = cap.getContext('2d');
@@ -24,6 +28,12 @@ export async function start({ story, words, env, W, H, root = '' }) {
   Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 140 }); scene.add(sun, sun.target);
   const fill = new THREE.DirectionalLight('#cfe0ff', 0.55); scene.add(fill, fill.target);
   const indoorLamp = new THREE.PointLight('#ffe6c0', 0, 40, 1.4); scene.add(indoorLamp);
+
+  const rim = new THREE.DirectionalLight('#eaf4ff', CLEAN ? 1.1 : 0); if (CLEAN) { scene.add(rim, rim.target); camera.near = 0.6; camera.far = 2000;
+    sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 5; sun.shadow.normalBias = 0.05; Object.assign(sun.shadow.camera, { left: -34, right: 34, top: 34, bottom: -34, far: 160 });
+    // soft sky light from every side: bright above, warm bounce below
+    const es = new THREE.Scene(), em = new THREE.ShaderMaterial({ side: THREE.BackSide, vertexShader: 'varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'varying vec3 p; void main(){ float y = normalize(p).y; vec3 c = mix(vec3(0.95, 0.97, 1.0), vec3(0.72, 0.86, 1.0), smoothstep(0.0, 0.7, y)); c = mix(vec3(0.80, 0.78, 0.66), c, smoothstep(-0.25, 0.1, y)); c += 2.2 * smoothstep(0.80, 0.93, dot(normalize(p), normalize(vec3(-0.5, 0.75, 0.6)))); gl_FragColor = vec4(c, 1.0); }' });
+    es.add(new THREE.Mesh(new THREE.SphereGeometry(10, 32, 24), em)); scene.environment = new THREE.PMREMGenerator(renderer).fromScene(es, 0.03).texture; }
 
   // ---------- places ----------
   const placeSpecs = story.places || { here: { kind: 'suburb' } };
@@ -212,7 +222,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
     const sp = fs * 0.25, widths = parts.map((p) => cg.measureText(p.txt).width), total = widths.reduce((a, b) => a + b, 0) + sp * (parts.length - 1);
     let scale = Math.min(1, (W * 0.9) / total); cg.scale(scale, scale);
     let x = -total / 2; parts.forEach((p, i) => {
-      cg.lineWidth = fs * 0.2; cg.strokeStyle = '#000'; cg.shadowColor = 'rgba(0,0,0,0.55)'; cg.shadowBlur = 0; cg.shadowOffsetY = fs * 0.07; cg.strokeText(p.txt, x, 0);
+      cg.lineWidth = fs * (CLEAN ? 0.13 : 0.2); cg.strokeStyle = CLEAN ? '#1d2440' : '#000'; cg.shadowColor = CLEAN ? 'rgba(20,26,56,0.45)' : 'rgba(0,0,0,0.55)'; cg.shadowBlur = CLEAN ? fs * 0.16 : 0; cg.shadowOffsetY = fs * 0.07; cg.strokeText(p.txt, x, 0);
       cg.shadowColor = 'transparent'; cg.fillStyle = p.key ? '#ffd21f' : '#ffffff'; cg.fillText(p.txt, x, 0); x += widths[i] + sp; });
     cg.restore();
   }
@@ -270,7 +280,9 @@ export async function start({ story, words, env, W, H, root = '' }) {
     sun.color.set(m.sun[0]); sun.intensity = m.sun[1] * (P.indoor ? 0.55 : 1);
     sun.position.set(O.x + 14, 30, O.z + 22); sun.target.position.set(O.x, 0, O.z - 2); fill.position.set(O.x - 20, 10, O.z + 30); fill.target.position.set(O.x, 2, O.z); fill.intensity = P.indoor ? 0.9 : 0.55;
     indoorLamp.intensity = P.indoor ? 28 : 0; indoorLamp.position.set(O.x, 8.4, O.z + 6);
-    scene.fog = m.fog ? new THREE.Fog(m.fog[0], m.fog[1], m.fog[2]) : null; renderer.toneMappingExposure = m.exp;
+    if (CLEAN) { const day = m === MOOD.day; scene.environmentIntensity = day ? (P.indoor ? 0.55 : 0.42) : 0.25; hemi.intensity *= day ? 0.3 : 0.8; if (day) { sun.color.set('#ffedd2'); sun.intensity = P.indoor ? 1.6 : 3.0; fill.intensity = 0.25; indoorLamp.intensity *= 0.35; } sun.position.set(O.x + 17, 30, O.z + 20);
+      rim.intensity = day ? 0.9 : 0.6; rim.position.set(O.x - 16, 16, O.z - 20); rim.target.position.set(O.x, 3, O.z); }
+    scene.fog = CLEAN && m === MOOD.day && !P.indoor ? new THREE.Fog('#d2ebff', 50, 380) : m.fog ? new THREE.Fog(m.fog[0], m.fog[1], m.fog[2]) : null; renderer.toneMappingExposure = m.exp * (CLEAN ? 1.07 : 1);
     renderer.domElement.style.filter = s.mood === 'memory' ? 'sepia(0.75) saturate(0.8) brightness(1.05)' : '';
   }
 
@@ -349,7 +361,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
     if (s.cam === 'insert' && thingFor(s, 'ins')?.o.pop) { const th = thingFor(s, 'ins'), pt = th.o.popAt ?? 0.4, k = te - pt; if (k > 0 && k < 1.2) bits.slice(0, 60).forEach((m, i) => { const a = hash('pa' + i) * Math.PI * 2, b = (hash('pb' + i) - 0.5) * 2, v = 5 + hash('pv' + i) * 6; m.visible = true; m.position.set(th.g.position.x + Math.cos(a) * v * k, th.g.position.y + th.g.userData.cy * th.g.scale.x + Math.sin(a) * v * k - 4 * k * k, th.g.position.z + b * v * k * 0.4); m.rotation.set(k * 9 * hash('r' + i), k * 7, i); m.material.color.set(th.o.color || '#e8462f'); m.scale.set(0.9, 0.9, 1); }); }
     if (fx.includes('confetti')) burst('confetti'); if (fx.includes('money')) burst('money'); if (fx.includes('hearts')) burst('hearts');
     if (fx.includes('rain')) rain.forEach((m, i) => { m.visible = true; const x = (hash('rx' + i) - 0.5) * 16, z = (hash('rz' + i) - 0.5) * 10; const y = 14 - ((te * 22 + hash('ry' + i) * 14) % 14); m.position.set(camera.position.x + x, camera.position.y - 7 + y, camera.position.z - 8 + z); });
-    renderer.render(scene, camera);
+    if (post) { const tg = s.cam === 'insert' || s.cam === 'sign' ? places[s.place].origin.z + 2.6 : staged[0] ? Math.min(...staged.map((c) => c.C.root.position.z)) : places[s.place].origin.z; post(scene, camera, Math.max(4, camera.position.z - tg), !['aerial', 'top'].includes(s.cam)); } else renderer.render(scene, camera);
     drawCaption(t, s); drawLabel(s, staged, t);
     if (fx.includes('flash') && te < 0.25) { cg.fillStyle = `rgba(255,255,255,${0.9 * (1 - te / 0.25)})`; cg.fillRect(0, 0, W, H); }
     if (s.mood === 'red' || s.vignette) { const gr = cg.createRadialGradient(W / 2, H / 2, H * 0.25, W / 2, H / 2, H * 0.75); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, s.mood === 'red' ? 'rgba(80,0,0,0.55)' : 'rgba(0,0,0,0.5)'); cg.fillStyle = gr; cg.fillRect(0, 0, W, H); }

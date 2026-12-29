@@ -1,0 +1,208 @@
+{
+ "title": "x",
+ "narrator": "me",
+ "music": "none",
+ "keys": [
+  "town"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "lily": {
+   "kind": "kid",
+   "skin": "brown",
+   "shirt": "#8a5ad6",
+   "top": "overalls",
+   "bib": "#5a7fd0",
+   "pants": "#5a7fd0",
+   "shoes": "#ffd34d",
+   "hair": "ponytail",
+   "hairColor": "#1c1210",
+   "persona": "sweet",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#ffcc22",
+   "print": "stars",
+   "printColor": "#ffe27a"
+  },
+  "sis": {
+   "kind": "baby",
+   "skin": "tan",
+   "shirt": "#ff8ac2",
+   "top": "dress",
+   "pants": "#ff8ac2",
+   "shoes": "#ffffff",
+   "hair": "pigtails",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "hat": "bow",
+   "hatColor": "#ffd34d",
+   "print": "hearts",
+   "printColor": "#ffffff"
+  }
+ },
+ "places": {
+  "street": {
+   "kind": "suburb",
+   "extras": 0
+  },
+  "home": {
+   "kind": "living"
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town",
+   "speaker": "mailman",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis",
+      "grandma",
+      "mayor"
+     ],
+     "face": {
+      "me": "grin",
+      "sis": "happy",
+      "grandma": "smile",
+      "mayor": "smile"
+     },
+     "do": "wave",
+     "acts": {
+      "sis": "cheer",
+      "grandma": "idle",
+      "mayor": "idle"
+     },
+     "frame": 0.82,
+     "instant": true,
+     "still": true,
+     "pos": {
+      "me": [
+       -0.8,
+       2.6
+      ],
+      "sis": [
+       1.55,
+       3.0
+      ],
+      "grandma": [
+       2.35,
+       -2.2
+      ],
+      "mayor": [
+       -2.0,
+       -3.2
+      ]
+     },
+     "turn": {
+      "me": 4,
+      "sis": -8,
+      "grandma": -10,
+      "mayor": 8
+     }
+    }
+   ]
+  },
+  {
+   "say": "my town looks",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "so clean now",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "lily"
+     ],
+     "face": "smile",
+     "place": "home"
+    }
+   ]
+  }
+ ],
+ "look": "clean",
+ "captionY": 0.885
+}

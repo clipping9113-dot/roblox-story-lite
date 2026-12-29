@@ -13,3 +13,5 @@ How to make one (scripts are in project files `in-this-town/build/`; copy that f
 
 A shot's `on` word matches the first time that word appears in the line, so pick a word that appears once.
 On a new machine, link `node_modules/playwright` to the preinstalled Playwright.
+
+New look (2026-12-29): every NEW town video uses `"look": "clean"` (`save()` in project files `in-this-town/build/lib.py` adds it by itself). Sample story: stories/look-sample. Measured on 4 cores: about 2 s per 1080p frame against 0.9 s for the old look, so allow about twice the render time.

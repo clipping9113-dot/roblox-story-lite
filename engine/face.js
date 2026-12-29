@@ -26,19 +26,19 @@ function eye(ctx, S, x, y, kind, side, o) {
     case 'half': ellipse(ctx, x, y + 3 * s, 12 * s, 9 * s, INK); line(ctx, [[x - 17 * s, y - 4 * s], [x + 17 * s, y - 4 * s]], 7 * s); break;
     default: {
       const big = kind === 'big' || anime;
-      const rx = (big ? 15 : 11) * s, ry = (big ? 21 : 15) * s;
+      const C = o.clean, rx = (C ? (big ? 17 : 14.5) : big ? 15 : 11) * s, ry = (C ? (big ? 23 : 20) : big ? 21 : 15) * s;
       const bl = o.blink ?? 0;
       if (bl > 0.6) { line(ctx, [[x - rx, y + 2 * s], [x + rx, y + 2 * s]], 7 * s); break; }
       ellipse(ctx, x, y, rx, ry * (1 - bl), INK);
       if (anime) { ellipse(ctx, x, y + ry * 0.35, rx * 0.75, ry * 0.4, o.eyeColor || '#3a6df0'); }
-      ellipse(ctx, x - rx * 0.35, y - ry * 0.4, rx * 0.38, ry * 0.3 * (1 - bl), '#fff');
+      ellipse(ctx, x - rx * 0.35, y - ry * 0.4, rx * 0.38, ry * 0.3 * (1 - bl), '#fff'); if (C && bl < 0.3) ellipse(ctx, x + rx * 0.35, y + ry * 0.42, rx * 0.17, ry * 0.13, 'rgba(255,255,255,0.85)');
       if (anime) ellipse(ctx, x + rx * 0.35, y + ry * 0.3, rx * 0.18, ry * 0.14, '#fff');
     }
   }
 }
-function brow(ctx, S, x, y, side, tilt, lift = 0, thick = 7.5) { // tilt>0 = angry (inner end down), <0 = sad (inner end up)
+function brow(ctx, S, x, y, side, tilt, lift = 0, thick = 7.5, col = INK) { // tilt>0 = angry (inner end down), <0 = sad (inner end up)
   const s = S / 256, w = 17 * s, inner = x - side * w, outer = x + side * w;
-  line(ctx, [[outer, y - lift * s], [inner, y + tilt * s - lift * s]], thick * s);
+  line(ctx, [[outer, y - lift * s], [inner, y + tilt * s - lift * s]], thick * s, col);
 }
 function mouth(ctx, S, kind, open, o) {
   const s = S / 256, cx = 128 * s, cy = 170 * s;
@@ -111,17 +111,17 @@ export function drawFace(ctx, S, o = {}) {
   if (m.blush || o.blush) { ellipse(ctx, 128 * s - 66 * s, 146 * s, 18 * s, 9 * s, 'rgba(255,105,130,0.55)'); ellipse(ctx, 128 * s + 66 * s, 146 * s, 18 * s, 9 * s, 'rgba(255,105,130,0.55)'); }
   // personalities: each character keeps its own face style on top of the expression
   const P = o.persona, eyeK = m.eye === 'dot' ? ({ smug: 'half', sweet: 'big', cool: 'half' }[P] || 'dot') : m.eye, browT = { grumpy: 12, cool: 11, smug: 9 }[P] || 7.5, browDy = ({ grumpy: 8, smug: -2 }[P] || 0) + (P === 'sweet' && m.brow <= -10 ? 9 : 0); // sad brows sit low enough to show under a fringe; without lashes, which read as angry brows
-  if (o.freckles || P === 'goofy') for (const sd of [-1, 1]) for (const [dx, dy] of [[52, 132], [64, 140], [58, 150], [72, 133]]) ellipse(ctx, 128 * s + sd * dx * s, dy * s, 3.2 * s, 3.2 * s, 'rgba(150,80,40,0.55)');
+  if (o.freckles || (P === 'goofy' && !o.clean)) for (const sd of [-1, 1]) for (const [dx, dy] of [[52, 132], [64, 140], [58, 150], [72, 133]]) ellipse(ctx, 128 * s + sd * dx * s, dy * s, 3.2 * s, 3.2 * s, 'rgba(150,80,40,0.55)');
   for (const side of [-1, 1]) {
     const x = 128 * s + side * ex;
     if (m.eye === 'shades') continue;
     if (m.eye === 'closedHappy') { arc(ctx, x, ey + 10 * s, 14 * s, Math.PI * 1.1, Math.PI * 1.9, 9 * s); continue; }
-    eye(ctx, S, x, ey, P === 'goofy' && side > 0 && eyeK === 'dot' ? 'big' : eyeK, side, o);
+    eye(ctx, S, x, ey, P === 'goofy' && !o.clean && side > 0 && eyeK === 'dot' ? 'big' : eyeK, side, o);
     if ((P === 'sweet' || P === 'goth') && !(m.brow <= -10) && !['closed', 'closedHappy', 'sleep', 'x', 'heart', 'happyArc'].includes(m.eye)) for (let k = 0; k < 3; k++) line(ctx, [[x + side * (8 + k * 6) * s, ey - 16 * s + k * 3 * s], [x + side * (14 + k * 8) * s, ey - 26 * s + k * 5 * s]], 4 * s); // lashes
     if (P === 'goth') line(ctx, [[x + side * 14 * s, ey - 2 * s], [x + side * 28 * s, ey - 12 * s]], 5 * s);
   }
   if (m.eye === 'shades') { ctx.fillStyle = INK; ctx.beginPath(); ctx.roundRect(56 * s, 96 * s, 64 * s, 30 * s, 8 * s); ctx.roundRect(136 * s, 96 * s, 64 * s, 30 * s, 8 * s); ctx.fill(); line(ctx, [[118 * s, 104 * s], [138 * s, 104 * s]], 6 * s); ellipse(ctx, 76 * s, 104 * s, 9 * s, 4 * s, 'rgba(255,255,255,0.7)'); ellipse(ctx, 156 * s, 104 * s, 9 * s, 4 * s, 'rgba(255,255,255,0.7)'); }
-  if (!['closedHappy', 'shades', 'sleep', 'x', 'heart'].includes(m.eye)) for (const side of [-1, 1]) brow(ctx, S, 128 * s + side * ex, ey - 34 * s + browDy * s, side, (side < 0 && m.browL !== undefined ? m.browL : m.brow) + (P === 'smug' && side > 0 ? -8 : 0), m.lift || 0, browT);
+  if (!['closedHappy', 'shades', 'sleep', 'x', 'heart'].includes(m.eye)) for (const side of [-1, 1]) brow(ctx, S, 128 * s + side * ex, ey - 34 * s + browDy * s, side, (side < 0 && m.browL !== undefined ? m.browL : m.brow) + (P === 'smug' && side > 0 ? -8 : 0), m.lift || 0, browT, o.browColor);
   if (o.animal) { // muzzle + nose + whiskers under the eyes
     ellipse(ctx, 128 * s, 168 * s, 52 * s, 36 * s, 'rgba(255,240,215,0.95)');
     ctx.fillStyle = '#3b2216'; ctx.beginPath(); ctx.moveTo(110 * s, 140 * s); ctx.lineTo(146 * s, 140 * s); ctx.lineTo(128 * s, 160 * s); ctx.closePath(); ctx.fill();
