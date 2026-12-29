@@ -1,9 +1,7 @@
-# In this town: where things stand (2026-12-28, 6:20 PM New York)
+# In this town: where things stand (2026-12-28, 7:55 PM New York)
 
-Paused by the user until usage resets at 7:40 PM.
+All five new videos and liar-shoes-long are finished, in project files `in-this-town/`. Nothing is left from this batch; start the next one in a fresh thread.
 
-- Finished and in project files `in-this-town/`: brag-heads, eavesdrop-necks, sorry-shrink, someone-thinking-glow, liar-shoes-long (for YouTube).
-- **Left to do: late-younger.** The story is already fixed (the bus picture now waits for "nobody"). Only the render is missing: run `finish.sh late-younger` (about 6 minutes), then `chk.sh late-younger`, view its one contact sheet, and report it.
 - Rule: every video is 60 seconds or longer; aim for about 300 words and check the voice length (62 s or more) before rendering.
 
 How to make one (scripts are in project files `in-this-town/build/`; copy that folder to `/tmp/build`, and the `.sh` files to `/tmp`):
