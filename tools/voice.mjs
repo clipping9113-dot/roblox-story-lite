@@ -2,7 +2,7 @@
 //   node tools/voice.mjs <story-dir> [--provider free|elevenlabs] [--voice <id>] [--rate +15%] [--pause 0.12]
 // Writes <story-dir>/voice/voice.wav and voice/words.json  { duration, lines:[{t,e}], words:[{w,t,e,line}] }
 // free       = Microsoft Edge neural voices (no account, no key). Default: en-US-AndrewMultilingualNeural, rate +12%.
-//              "In this town" stories only: rate +15%, pitch +30Hz, then sped up 1.4x with the pitch kept (tools/town.mjs).
+//              "In this town" stories only: natural voice, rate +0%, no pitch change, no speed-up (tools/town.mjs).
 // elevenlabs = ElevenLabs (paid plans and the free tier). Needs ELEVENLABS_API_KEY in .env (story folder, skill folder or home).
 // Lines that did not change are reused from voice/cache, so re-runs are free.
 import { spawnSync } from 'node:child_process';
@@ -26,9 +26,9 @@ const V = story.voice || {}, TOWN = isTown(story);
 const provider = 'free'; // lite: free Microsoft voice only (the full skill adds ElevenLabs)
 const FREE_DEFAULT = 'en-US-AndrewMultilingualNeural';
 const voiceId = opt.voice || (provider === 'free' ? (V.free || FREE_DEFAULT) : (V.elevenlabs || 'pNInz6obpgDQGcFmaJgB'));
-const rate = opt.rate || V.rate || (provider === 'free' ? (TOWN ? '+15%' : '+12%') : null);
-const pitch = opt.pitch || V.pitch || (TOWN ? '+30Hz' : '+0Hz');
-const speed = +(opt.speed || V.speed || (TOWN ? 1.4 : 1)); // tempo change after the voice is made; pitch stays the same
+const rate = opt.rate || V.rate || (provider === 'free' ? (TOWN ? '+0%' : '+12%') : null);
+const pitch = opt.pitch || V.pitch || '+0Hz';
+const speed = +(opt.speed || V.speed || 1); // tempo change after the voice is made; pitch stays the same
 if (!(speed >= 0.5 && speed <= 2)) { console.error('--speed must be between 0.5 and 2'); process.exit(1); }
 const pause = +(opt.pause || V.pause || 0.12);
 const ff = (args) => { const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]); if (r.status) throw new Error('ffmpeg: ' + r.stderr); };

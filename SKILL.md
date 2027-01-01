@@ -50,7 +50,7 @@ It runs: check (errors stop it, TIPs don't) → voice + word times → contact s
 A 45 s video renders in ~1-2 min on an M1. Run it in the background with a log if your tool time limit is short.
 Free voices: `--voice en-US-AndrewMultilingualNeural` (default, natural young guy), `en-US-BrianMultilingualNeural`,
 `en-US-EmmaMultilingualNeural`, `en-US-AnaNeural` (a kid). `--rate +12%` default; 180-230 words/min is the target.
-**"In this town" stories only: the narrator is Andrew at rate +15%, pitch +30Hz, speed 1.4x (about 300 words/min). It is applied by itself when the title or first line starts with "In this town" (`"town": true/false` in story.json overrides). Do not use it for any other video.**
+**"In this town" stories only: the narrator is Andrew at his natural voice: rate +0%, no pitch change, no speed-up (about 190 words/min). It is applied by itself when the title or first line starts with "In this town" (`"town": true/false` in story.json overrides). Do not use it for any other video.**
 
 ## 4. Check before you hand it over (never skip)
 `make` prints a QA list (every 0.1 s: a face out of frame, a person less than a third in shot, a head cut at the top, a face sitting

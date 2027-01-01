@@ -2,7 +2,7 @@
 
 All five new videos and liar-shoes-long are finished, in project files `in-this-town/`. Nothing is left from this batch; start the next one in a fresh thread.
 
-- Rule: every video is 60 seconds or longer; aim for about 300 words and check the voice length (62 s or more) before rendering.
+- Rule: every video is 60 seconds or longer. The voice is Andrew at normal speed since Dec 28, 11:28 PM (about 190 words a minute), so 300 words is about 1:33. Older recordings used 1.4x.
 
 How to make one (scripts are in project files `in-this-town/build/`; copy that folder to `/tmp/build`, and the `.sh` files to `/tmp`):
 1. Write `<name>.py` (copy neck.py). It writes `stories/<slug>/story.json`. Never edit story.json by hand.
