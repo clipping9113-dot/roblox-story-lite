@@ -2,13 +2,15 @@
 import * as THREE from 'three';
 import { makeChar, applyPose } from './char.js';
 import { poseAt, GESTURE } from './anim.js';
-import { buildPlace, makeThing } from './world.js';
+import { buildPlace, makeThing, keyLerp } from './world.js';
 import { look, setLook } from './look.js';
 import { makePost } from './post.js';
 
 const ease = (x) => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
 const clean = (w) => String(w).toLowerCase().replace(/[^a-z0-9$%']/g, '');
 const hash = (s) => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
+
+const scatter = (i, k) => { const v = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return v - Math.floor(v); }; // evenly spread (hash() of near-equal names clumps)
 
 export async function start({ story, words, env, W, H, root = '' }) {
   await document.fonts.load('100px "Lilita One"'); setLook(story.look); const CLEAN = look.clean;
@@ -94,6 +96,21 @@ export async function start({ story, words, env, W, H, root = '' }) {
   // persistent things per place: story.props = [{place, thing, at:[x,z], text}]
   const placeProps = (story.props || []).map((p, i) => { const t = thing(p, 'pp' + i); return { ...p, t }; });
 
+  for (const s of shots) if (s.crowdThing) for (let i = 0; i < s.crowd; i++) thing({ thing: s.crowdThing, n: i }, 'crowd' + s.crowdThing);
+  // ---------- windows going dark one by one (shot.lightsOut = seconds) ----------
+  function lightsOut(s, te) { const P = places[s.place], W = P.lit ||= (() => { const a = []; P.group.traverse((m) => { if (m.isMesh && m.material.emissive?.getHexString() === 'ffc65a') { m.updateWorldMatrix(true, false); a.push({ m, k: m.material.emissiveIntensity, x: hash('w' + Math.round((m.getWorldPosition(new THREE.Vector3()).x - P.origin.x) / 9)) }); } }); return a; })(); for (const w of W) { const off = s.dark || (s.lightsOut && te > w.x * s.lightsOut); w.m.material.emissiveIntensity = off ? 0 : w.k; w.m.material.color.set(off ? '#26314f' : '#ffd77a'); } }
+  // ---------- shadows with a life of their own (shot.shadow): a flat black copy of a cast member on the ground, in its own pose ----------
+  // [{ who, do, at: [dx, dz] from the main person's feet, of: name, things: [{ thing, at: [x, y], scale }], turn, y, stretch: n | [a, b], tip: { at, over }, seq: [[0, 'idle'], [1, 'sit']], dir: [sx, sz] }]
+  const shadowMats = {}, shadowRigs = new Map(); const castsNone = story.realShadows === false; if (castsNone) for (const c of Object.values(models)) c.root.traverse((m) => (m.castShadow = false));
+  shots.forEach((s) => [].concat(s.shadow || []).forEach((q, k) => { const col = s.shadowColor || q.color || (places[s.place].indoor ? '#5b4656' : '#2f6a4a'), m = shadowMats[col] ||= new THREE.MeshBasicMaterial({ color: col, side: THREE.DoubleSide, fog: false }); const g = new THREE.Group(), black = (r) => { r.traverse((x) => { if (x.isMesh) { x.material = m; x.castShadow = x.receiveShadow = false; x.frustumCulled = false; } }); return r; };
+    const r = { g, q, th: [] }; if (q.who) { r.c = makeChar(cast[q.who] || {}); black(r.c.root); g.add(r.c.root); } for (const h of q.things || []) { const t = black(makeThing(h.thing, h)); t.position.set(h.at?.[0] || 0, h.at?.[1] || 0, 0); t.scale.setScalar(h.scale || 1); t.rotation.y = h.ry || 0; g.add(t); r.th.push({ t, h }); } g.matrixAutoUpdate = false; g.visible = false; scene.add(g); shadowRigs.set(s.idx + '|' + k, r); }));
+  function drawShadows(s, t, staged) { for (const r of shadowRigs.values()) r.g.visible = false; const te = t - s.start;
+    [].concat(s.shadow || []).forEach((q, k) => { const r = shadowRigs.get(s.idx + '|' + k), own = staged.find((c) => c.name === q.of) || staged[0], O = places[s.place].origin; r.g.visible = true; const at = q.at || [0, 0], bx = q.free ? O.x : own.C.root.position.x, bz = q.free ? O.z : own.C.root.position.z;
+      if (r.c) { let act = q.do || 'idle', t0 = 0; for (const [a, b] of q.seq || []) if (te >= a) { act = b; t0 = a; } r.c.setTraits({ size: q.size || 1 }); const { pose } = poseAt(act, te - t0 + (q.seq ? 0 : 0.5), 3.1, {}); applyPose(r.c, pose); let rz = 0; if (q.tip) rz = ease((te - (q.tip.at || 0)) / (q.tip.over || 0.5)) * 88; const sitY = q.y || 0, yk = q.seq ? (act === 'sit' || act === 'sleep' ? ease((te - t0) / 0.3) : 0) : 1; r.c.root.position.set(q.x || 0, sitY * yk + (rz ? 0.5 * rz / 88 : 0), 0); r.c.root.rotation.set(0, (q.turn || 0) * Math.PI / 180 + (act === 'spin' ? te * 6 : 0), -rz * Math.PI / 180); if (q.slideX) r.c.root.position.x += q.slideX[0] + (q.slideX[1] - q.slideX[0]) * ease(te / (q.slideX[2] || 1)); }
+      for (const { t: o, h } of r.th) { o.visible = te >= (h.from || 0); if (o.userData.tick) o.userData.tick(te, 1); if (h.hop) o.position.y = (h.at?.[1] || 0) + Math.max(0, Math.sin(te * 5)) * h.hop; }
+      const st = Array.isArray(q.stretch) ? q.stretch[0] + (q.stretch[1] - q.stretch[0]) * ease((te - (q.stretchAt || 0)) / (q.stretchOver || 1)) : q.stretch || 1, [sx, sz] = q.dir || [-0.55, -1.05];
+      r.g.matrix.set(1, sx * st, 0, bx + at[0], 0, 0.0004, 0.0004, O.y + (q.floor ?? 0.06) + k * 0.004, 0, sz * st, 0.3, bz + at[1], 0, 0, 0, 1); r.g.matrixWorldNeedsUpdate = true; }); }
+
   // ---------- crowd (shot.crowd = number of people, rows behind the cast) ----------
   const crowdPool = []; const maxCrowd = Math.max(0, ...shots.map((s) => s.crowd || 0));
   for (let i = 0; i < maxCrowd; i++) { const L = EXTRA_LOOKS[i % EXTRA_LOOKS.length], c = makeChar({ kind: i % 4 === 0 ? 'kid' : 'adult', skin: SKINL[(i * 7) % 5], shirt: L[0], pants: L[1], hair: ['short', 'spiky', 'long', 'bob', 'curly', 'bun', 'pigtails'][i % 7], hairColor: L[3], top: ['hoodie', 'stripes', 'jacket', '', 'overalls', 'dress'][i % 6] }); c.root.visible = false; scene.add(c.root); crowdPool.push({ c, seed: hash('crowd' + i) * 10 }); }
@@ -117,7 +134,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
   // ---------- staging ----------
   function lanes(n) { return { 1: [0], 2: [-1.7, 1.7], 3: [-3.2, 0, 3.2], 4: [-4.8, -1.6, 1.6, 4.8], 5: [-6.2, -3.1, 0, 3.1, 6.2] }[Math.min(n, 5)] || [0]; }
   function stage(s, t) {
-    const te = t - s.start, P = places[s.place], O = P.origin, who = s.who.slice(0, 6), out = [];
+    const te = t - s.start, P = places[s.place], O = P.origin, who = s.who.slice(0, 12), out = [];
     const L = lanes(who.length), two = s.cam === 'two' || s.cam === 'ots';
     who.forEach((name, i) => {
       const tr = traitsAt(name, t), C = model(name, tr.look); const wide = Math.max(1, tr.st.size);
@@ -132,14 +149,15 @@ export async function start({ story, words, env, W, H, root = '' }) {
         let fe = typeof s.face === 'object' && s.face ? s.face[name] : (i === 0 || !s.faces ? s.face : s.faces[name]); if (i === 0 && s.faceSeq) for (const [ft, f2] of s.faceSeq) if (te >= ft) fe = f2;
         let g = GESTURE[fe || tr.face]; if (who.length > 1 && ({ openarms: 1, handsup: 1, headhold: 1, fistpump: 1 })[g]) g = { openarms: 'clap', handsup: 'wring', headhold: 'wring', fistpump: 'fists' }[g]; if (g) act = g; else if (i === 0 && (lines[s.line]?.speaker || narrator) === name && s.cam !== 'face') act = 'talk'; }
       const seed = hash(name) * 10, { pose, dx } = poseAt(act === 'idle' && tr.st.float > 0.3 ? 'float' : act, te, seed, { side: s.toward, dir: x <= 0 ? 1 : -1, period: s.period || 1.1, offset: s.catch && name === s.catch[1] ? (s.period || 1.1) : 0, mirror: who.length > 1 && x < -0.2 && !['hold', 'holdside', 'catch'].includes(act) }); if (act !== 'float' && act !== 'idle' && tr.st.float > 0.3) pose.lift = Math.min(0, pose.lift || 0); if (tr.st.float > 0.6 && act !== 'lie' && act !== 'sit') { const kk = Math.sin(te * 3.1 + seed); pose.legL = [(pose.legL?.[0] || 0) + kk * 12]; pose.legR = [(pose.legR?.[0] || 0) - kk * 12]; } // floating legs dangle and kick // no hopping in the air, but sitting stays seated
-      if (act === 'walk' || act === 'run') { const dist = act === 'run' ? 7 : 3.4, d = Math.min(te * (act === 'run' ? 7 : 3.4), dist); z = z - dist + d; }
+      if ((act === 'walk' || act === 'run') && !s.move?.[name]) { const dist = act === 'run' ? 7 : 3.4, d = Math.min(te * (act === 'run' ? 7 : 3.4), dist); z = z - dist + d; }
       if (s.from && i === 0) { const k = ease(te / 0.8); x = x + (s.from === 'left' ? -6 : 6) * (1 - k); ry = (s.from === 'left' ? 1 : -1) * 1.2 * (1 - k); }
       if (i === 0) { const ch = seqChange(s, te); if (ch && ch.dt >= 0 && ch.dt < 0.45) { const k = 1 - ease(ch.dt / 0.45); pose.head = [(pose.head?.[0] || 0) - 14 * k, pose.head?.[1] || 0, pose.head?.[2] || 0]; pose.torso = [(pose.torso?.[0] || 0) - 5 * k, pose.torso?.[1] || 0, pose.torso?.[2] || 0]; } }
       C.setTraits(tr.st); applyPose(C, pose);
       if (i === 0 && s.at) { x = s.at[0]; z = s.at[1]; }
       if (s.pos?.[name]) { x = s.pos[name][0]; z = s.pos[name][1]; }
       if (s.turn?.[name] !== undefined) ry = s.turn[name] * Math.PI / 180;
-      const lie = act === 'lie', fl = tr.st.float || 0; C.root.position.set(O.x + x, O.y + fl + (fl > 0.05 && !lie ? Math.sin(t * 1.7 + seed) * 0.18 : 0) + (lie ? 0.55 * C.scaleK : 0), O.z + z); C.root.rotation.order = 'YXZ'; C.root.rotation.set(lie ? -Math.PI / 2 : 0, ry, 0); C.root.visible = true;
+      if (s.move?.[name]) { const [x0, z0, x1, z1, ov = s.end - s.start, dl = 0] = s.move[name], k = s.moveEase === false ? Math.min(1, Math.max(0, (te - dl) / ov)) : ease((te - dl) / ov); x = x0 + (x1 - x0) * k; z = z0 + (z1 - z0) * k; }
+      const lie = act === 'lie', prone = act === 'belly', ln = s.lean?.[name] || [0, 0], yv = s.y?.[name] ?? 0, up = Array.isArray(yv) ? yv[0] + (yv[1] - yv[0]) * ease((te - (yv[3] || 0)) / (yv[2] || 0.6)) : yv, fl = tr.st.float || 0; C.root.position.set(O.x + x, O.y + fl + (fl > 0.05 && !lie ? Math.sin(t * 1.7 + seed) * 0.18 : 0) + (lie || prone ? 0.55 * C.scaleK : 0) + up, O.z + z); C.root.rotation.order = 'YXZ'; C.root.rotation.set(lie ? -Math.PI / 2 : prone ? Math.PI / 2 : ln[0] * Math.PI / 180, ry + (act === 'spin' ? te * 7 : 0), ln[1] * Math.PI / 180); C.root.visible = true;
       out.push({ name, C, tr, act, x, z });
     });
     return out;
@@ -153,7 +171,8 @@ export async function start({ story, words, env, W, H, root = '' }) {
     const changing = !!s.set && main && s.set[main.name];
     const liveHead = () => { if (!main) return 4; main.C.P.head.updateWorldMatrix(true, false); const v = new THREE.Vector3(); main.C.P.head.getWorldPosition(v); return v.y - O.y; };
     let target, frameH, camY, camX = 0, fov = 30, dist, tilt = 0;
-    const mx = main ? main.C.root.position.x : O.x, mz = main ? main.C.root.position.z : O.z;
+    let mx = main ? main.C.root.position.x : O.x, mz = main ? main.C.root.position.z : O.z;
+    if (main?.act === 'belly' && ['close', 'face', 'medium'].includes(cam)) { main.C.root.updateMatrixWorld(true); const v = new THREE.Vector3(); main.C.P.head.getWorldPosition(v); mx = v.x; mz = v.z; } // lying down: the head is far from the feet
     const s0 = main ? traitsAt(main.name, s.start + 0.07).st : null, s1 = main ? traitsAt(main.name, s.end - 0.001).st : null;
     const fol = ease((te - 0.75) / 0.5), fsz = main ? (s1.size < s0.size ? s0.size + (s1.size - s0.size) * fol : Math.max(s0.size, s1.size)) : 1, fneck = main ? Math.max(s0.neck, s1.neck) : 0;
     const SITL = { sit: -1.1, sleep: -1.1 }, poseDrop = (c) => (SITL[c.act] || 0) * c.C.scaleK; // sitting lowers the head: frame where it really is
@@ -166,7 +185,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
         const xs = staged.map((c) => c.C.root.position.x), cx = (Math.min(...xs) + Math.max(...xs)) / 2;
         const tops = staged.map((c) => c.C.root.position.y - O.y + c.C.headY() + 1.05 * c.C.scaleK * c.tr.st.size), waists = staged.map((c) => c.C.root.position.y - O.y + 2.2 * c.C.scaleK * c.tr.st.size);
         const top = Math.max(...tops), bot = Math.min(...waists), span = Math.max(...xs) - Math.min(...xs) + 2.1;
-        frameH = Math.max((top - bot) / 0.82, span * H / W * 0.95); target = new THREE.Vector3(cx, top - frameH * 0.45, O.z); camY = target.y + 0.4; break; }
+        frameH = Math.max((top - bot) / 0.82, span * H / W * 0.95); const az = staged.reduce((a, c) => a + c.C.root.position.z - O.z, 0) / staged.length; target = new THREE.Vector3(cx, top - frameH * (span * H / W * 0.95 > (top - bot) / 0.82 * 1.12 ? 0.36 : 0.45), O.z + (Math.abs(az) > 4 ? az : 0)); camY = target.y + 0.4; break; }
       case 'ots': { const sp = staged[0], li = staged[1]; target = new THREE.Vector3(sp.C.root.position.x, sp.C.headY() - 0.6, sp.C.root.position.z); frameH = 4.6; camX = (li ? li.C.root.position.x : mx) + 0.9 - target.x; camY = target.y + 0.4; break; }
       case 'low': target = new THREE.Vector3(mx, headY - 1.0 * scl, mz); frameH = 6.2 * scl; camY = 0.6; fov = 40; break;
       case 'top': target = new THREE.Vector3(mx, 0.5, mz); frameH = 8; camY = 16; break;
@@ -176,6 +195,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
       default: target = new THREE.Vector3(mx, headY - 1.5, mz); frameH = 6; camY = target.y + 0.5;
     }
     if (s.track && main && !['insert', 'sign', 'aerial', 'top'].includes(cam)) { const dy = (liveHead() - headY) * (typeof s.track === 'number' ? s.track : 1); target.y += dy; camY += dy; } // follow the moving head
+    if (s.look) { target.x += s.look[0]; target.y += s.look[1]; camY += s.look[1]; target.z += s.look[2] || 0; }
     if (s.frame) frameH *= s.frame; // manual tighten/loosen
     // headroom: every head (with hair) inside the frame with a margin, unless the shot is meant to lose them (still)
     const f0 = typeof s.face === 'string' ? s.face : s.faceSeq ? s.faceSeq[0][1] : null;
@@ -183,8 +203,8 @@ export async function start({ story, words, env, W, H, root = '' }) {
     const prevS = shots[s.idx - 1], newPlace = prevS && prevS.place !== s.place, reveal = ['wide', 'aerial', 'low'].includes(cam) && (newPlace || !prevS);
     const zoomK = punch ? 0.88 : 1;
     const landing = main && s1.float < s0.float - 0.5;
-    if (!s.still && !landing && ['face', 'close', 'medium', 'two', 'group', 'wide', 'ots', 'low'].includes(cam) && staged.length) {
-      const tops = staged.filter((c) => cam === 'wide' || cam === 'two' || cam === 'group' || c === main).filter((c) => c.act !== 'lie').map((c) => c.C.root.position.y - O.y + poseDrop(c) + c.C.topY() + 0.12 * c.C.scaleK * c.tr.st.size);
+    if (!s.still && !s.cut && !landing && ['face', 'close', 'medium', 'two', 'group', 'wide', 'ots', 'low'].includes(cam) && staged.length) {
+      const tops = staged.filter((c) => cam === 'wide' || cam === 'two' || cam === 'group' || c === main).filter((c) => c.act !== 'lie' && c.act !== 'belly').map((c) => c.C.root.position.y - O.y + poseDrop(c) + c.C.topY() + 0.12 * c.C.scaleK * c.tr.st.size);
       if (tops.length) { const top = Math.max(...tops), lim = target.y + frameH * zoomK * 0.91 * (cam === 'face' ? 0.47 : 0.44); if (top > lim) { target.y += top - lim; camY += top - lim; } } }
     const push = 1 - Math.min(s.push || (reveal ? 0.16 : 0.09), te * (s.push ? s.push / 1.5 : reveal ? 0.06 : 0.035)) * (s.still ? 0 : 1); // slow push-in on every shot, stronger on a reveal
     dist = (frameH * push / 2) / Math.tan(fov * Math.PI / 360);
@@ -192,11 +212,12 @@ export async function start({ story, words, env, W, H, root = '' }) {
     let cx = target.x + camX + (punch ? 0 : drift + (cam === 'close' || cam === 'face' ? side * 0.35 * scl : 0)); // punch-ins stay centred on the face
     let cz = target.z + dist; let cy = camY;
     if (newPlace && s.whip !== false && !s.still && te < 0.2) cx += side * (1 - ease(te / 0.2)) * frameH * 0.55; // whip-pan into a new place
+    if (s.pitch !== undefined) { const a = s.pitch * Math.PI / 180; cz = target.z + dist * Math.cos(a); cy = target.y + dist * Math.sin(a); }
     if (s.orbit) { const a = s.orbit * Math.PI / 180, ox = cx - target.x, oz = cz - target.z; cx = target.x + ox * Math.cos(a) + oz * Math.sin(a); cz = target.z - ox * Math.sin(a) + oz * Math.cos(a); }
     if (cam === 'top') { cz = target.z + 3; cy = target.y + dist; }
     if (cam === 'aerial' && s.at && main) { const f = s.frame || 1; main.C.root.updateMatrixWorld(true); const bc = new THREE.Box3().setFromObject(main.C.root).getCenter(new THREE.Vector3()); const mx = bc.x, mz = bc.z; target.set(mx, main.C.root.position.y, mz); cz = mz + 60 * f * 0.55 - Math.min(te, 3) * 0.6; cy = target.y + 30 * f * 0.55 - Math.min(te, 3) * 0.4; cx = mx + drift * 2; }
     else if (cam === 'aerial') { cz = O.z + 26 - Math.min(te, 3) * 1.2; cy = 30 - Math.min(te, 3) * 0.8; cx = O.x + drift * 4; }
-    if (cam === 'low') { cy = O.y + 0.7; }
+    if (cam === 'low' && s.pitch === undefined) { cy = O.y + 0.7; }
     // punch-in at the start ("zoom" fx) and camera shake
     let shake = 0; if ((s.fx || []).includes('shake')) shake = Math.max(0, 1 - te / 0.6) * 0.25;
     const chP = seqChange(s, te), pun2 = chP && chP.dt >= 0 && ['shock', 'scared', 'mad', 'angry'].includes(chP.fe) ? 0.08 * ease(chP.dt / 0.14) : 0; camera.fov = fov * (punch ? 1 - 0.12 * ease(te / 0.16) : 1) * (1 - pun2); camera.updateProjectionMatrix();
@@ -274,8 +295,11 @@ export async function start({ story, words, env, W, H, root = '' }) {
     red: { hemi: ['#ff8a7a', '#3a0b0b', 0.75], sun: ['#ff5a40', 1.6], fog: ['#3a0b0b', 20, 140], exp: 1.0 },
     dark: { hemi: ['#3a3f55', '#111', 0.4], sun: ['#ffffff', 0.5], fog: ['#08080c', 10, 80], exp: 1.0 },
   };
+  let lastT = 0; // shot.sun: height of the sun now, or [from, to] (sunOver, sunAt, sunSteps = it climbs in jerks); it stays where the last shot left it
+  function sunAt(s, t) { let v = 0; for (const q of shots) { if (q.start > t + 1e-6) break; if (q.sun === undefined) continue; if (!Array.isArray(q.sun)) { v = q.sun; continue; } let k = Math.min(1, Math.max(0, (t - q.start - (q.sunAt || 0)) / (q.sunOver || (q.end - q.start) * 0.9))); if (q.sunSteps) { const n = k * q.sunSteps, f = Math.floor(n); k = Math.min(1, (f + ease((n - f) * 2.5)) / q.sunSteps); } v = q.sun[0] + (q.sun[1] - q.sun[0]) * k; } return v; }
   function setLight(s) {
     const P = places[s.place], O = P.origin; const m = MOOD[s.mood] || MOOD[P.time] || MOOD.day;
+    const sunU = P.group.userData.setSun && !s.mood ? sunAt(s, lastT) : null; if (P.group.userData.setSun) P.group.userData.setSun(sunU ?? 0);
     hemi.color.set(m.hemi[0]); hemi.groundColor.set(m.hemi[1]); hemi.intensity = m.hemi[2] * (P.indoor ? 0.95 : 1);
     sun.color.set(m.sun[0]); sun.intensity = m.sun[1] * (P.indoor ? 0.55 : 1);
     sun.position.set(O.x + 14, 30, O.z + 22); sun.target.position.set(O.x, 0, O.z - 2); fill.position.set(O.x - 20, 10, O.z + 30); fill.target.position.set(O.x, 2, O.z); fill.intensity = P.indoor ? 0.9 : 0.55;
@@ -283,13 +307,15 @@ export async function start({ story, words, env, W, H, root = '' }) {
     if (CLEAN) { const day = m === MOOD.day; scene.environmentIntensity = day ? (P.indoor ? 0.55 : 0.42) : 0.25; hemi.intensity *= day ? 0.3 : 0.8; if (day) { sun.color.set('#ffedd2'); sun.intensity = P.indoor ? 1.6 : 3.0; fill.intensity = 0.25; indoorLamp.intensity *= 0.35; } sun.position.set(O.x + 17, 30, O.z + 20);
       rim.intensity = day ? 0.9 : 0.6; rim.position.set(O.x - 16, 16, O.z - 20); rim.target.position.set(O.x, 3, O.z); }
     scene.fog = CLEAN && m === MOOD.day && !P.indoor ? new THREE.Fog('#d2ebff', 50, 380) : m.fog ? new THREE.Fog(m.fog[0], m.fog[1], m.fog[2]) : null; renderer.toneMappingExposure = m.exp * (CLEAN ? 1.07 : 1);
+    if (sunU !== null) { const u = sunU, k = Math.min(1, Math.max(0, (u - 0.05) / 0.45)), mx = (a, b) => a + (b - a) * k, [sc, hc, gc] = keyLerp([[0, '#9db2ff', '#8397d8', '#2c3560'], [0.18, '#ff9a7a', '#c79ad0', '#5a4a6a'], [0.32, '#ffbf7a', '#ffe0c0', '#6a6a50'], [0.55, '#ffedd2', '#d6ebff', '#5d7a3c'], [1, '#ffedd2', '#d6ebff', '#5d7a3c']], u);
+      sun.color.copy(sc); hemi.color.copy(hc); hemi.groundColor.copy(gc); sun.intensity = mx(1.5, P.indoor ? 1.6 : 3.0); hemi.intensity = mx(0.8, 0.3); scene.environmentIntensity = mx(0.2, 0.42); rim.intensity = mx(0.6, 0.9); rim.color.copy(u > 0.1 && u < 0.5 ? sc : new THREE.Color('#eaf4ff')); scene.fog = null; }
     renderer.domElement.style.filter = s.mood === 'memory' ? 'sepia(0.75) saturate(0.8) brightness(1.05)' : '';
   }
 
   // ---------- one frame ----------
   function seek(t) {
     t = Math.max(0, Math.min(DUR - 1e-3, t));
-    const s = shots.find((x) => t >= x.start && t < x.end) || shots[shots.length - 1], te = t - s.start;
+    const s = shots.find((x) => t >= x.start && t < x.end) || shots[shots.length - 1], te = t - s.start; lastT = t;
     if (!capCache.has(s.idx)) { let capY = s.cam === 'insert' || s.cam === 'sign' || (s.hold && ['close', 'medium', 'face'].includes(s.cam || 'medium')) ? 0.8 : s.cam === 'face' || s.cam === 'close' ? 0.83 : (story.captionY || 0.64);
       if (!['insert', 'sign'].includes(s.cam)) { const tq = s.start + Math.min(0.35, (s.end - s.start) / 2); for (const c of Object.values(models)) c.root.visible = false; const st = stage(s, tq); frameCam(s, st, tq); camera.updateMatrixWorld(true);
         const faceYs = st.map((c) => { const v = new THREE.Vector3(); c.C.root.updateMatrixWorld(true); c.C.P.head.getWorldPosition(v); v.y += 0.6 * c.C.scaleK; v.project(camera); return Math.abs(v.x) < 1 && v.y > -1.1 && v.y < 1.1 ? -v.y * 0.5 + 0.5 : -9; });
@@ -298,11 +324,15 @@ export async function start({ story, words, env, W, H, root = '' }) {
     for (const p of Object.values(places)) p.group.visible = false; places[s.place].group.visible = true;
     for (const c of Object.values(models)) c.root.visible = false; for (const [, v] of thingCache) v.g.visible = false;
     setLight(s); for (const c of (places[s.place].group.userData.clutter || [])) if (c) c.visible = !((s.crowd || 0) > 40); // street props never poke out of a big crowd
+    lightsOut(s, te);
     for (const e of places[s.place].extras) { const sf = s.extrasFace; applyPose(e.c, poseAt(s.extrasDo || e.act, t, e.seed).pose); e.bx ??= e.c.root.position.x; e.c.root.position.x = s.extrasFloat ? e.bx * 0.42 : e.bx; e.c.root.position.y = s.extrasFloat ? s.extrasFloat + Math.sin(t * 1.7 + e.seed) * 0.25 : 0; if (sf) e.c.setFace({ expr: sf }); e.c.root.visible = s.extras !== false; }
     popFx = null; const staged = stage(s, t); lastStaged = staged; lastShot = s; lastLabel = null;
     crowdPool.forEach((p, i) => { p.c.root.visible = false; if (i >= (s.crowd || 0)) return; const O2 = places[s.place].origin, NC = (s.crowd || 0) > 60 ? 17 : 9, row = Math.floor(i / NC), col = i % NC;
       p.c.root.position.set(O2.x + (col - (NC - 1) / 2) * 1.7 + (row % 2) * 0.85, 0, O2.z - 2.2 - row * 1.9); p.c.root.rotation.set(0, (hash('cr' + i) - 0.5) * 0.5, 0); p.c.root.visible = true;
-      applyPose(p.c, poseAt(s.extrasDo || ['cheer', 'wave', 'clap', 'idle'][i % 4], t - s.start + i * 0.13, p.seed).pose); p.c.setFace({ expr: s.extrasFace || ['happy', 'grin', 'smile', 'laugh'][i % 4], blink: blinkAt('c' + i, t) }); });
+      if (s.crowdLine) { const [x0, z0, x1, z1, ry = 0] = s.crowdLine, k = i / Math.max(1, s.crowd - 1); p.c.root.position.set(O2.x + x0 + (x1 - x0) * k, 0, O2.z + z0 + (z1 - z0) * k); p.c.root.rotation.y = ry * Math.PI / 180 + (hash('cr' + i) - 0.5) * 0.25; }
+      if (s.crowdGap) { const r2 = Math.floor(i / 7); p.c.root.position.set(O2.x + (i % 7 - 3) * s.crowdGap + (r2 % 2) * s.crowdGap / 2, 0, O2.z + (s.crowdZ ?? -3) - r2 * s.crowdGap); }
+      p.c.root.position.y = s.crowdY || 0; if (s.crowdThing) { const ct = thing({ thing: s.crowdThing, n: i }, 'crowd' + s.crowdThing); ct.g.visible = true; ct.g.position.copy(p.c.root.position); ct.g.position.y = 0; const tk = s.crowdTip ? ease((te - 0.25 - hash('tip' + i) * 0.5) / 0.35) : 0; ct.g.rotation.set(-tk * 1.5, 0, 0); if (s.crowdTip) { p.c.root.position.y *= 1 - tk; p.c.root.position.z += tk * 1.6; } }
+      applyPose(p.c, poseAt(s.crowdTip ? (te > 0.5 ? 'run' : 'sit') : s.extrasDo || ['cheer', 'wave', 'clap', 'idle'][i % 4], t - s.start + i * 0.13, p.seed).pose); p.c.setFace({ expr: s.extrasFace || ['happy', 'grin', 'smile', 'laugh'][i % 4], blink: blinkAt('c' + i, t) }); });
     // faces
     staged.forEach((c, i) => { let expr = (typeof s.face === 'object' && s.face) ? (s.face[c.name] || (i === 0 ? 'neutral' : c.tr.face || 'neutral')) : (i === 0 ? (s.face || c.tr.face || 'neutral') : (s.faces?.[c.name] || s.face || c.tr.face || 'neutral'));
       if (i === 0 && s.faceSeq) for (const [ft, fe] of s.faceSeq) if (t - s.start >= ft) expr = fe;
@@ -322,8 +352,9 @@ export async function start({ story, words, env, W, H, root = '' }) {
       if (th.o.pop) { const pt = th.o.popAt ?? 0.5, k2 = te - pt; if (k2 >= 0) { th.g.visible = false; if (k2 < 1.0) popFx = { p: th.g.position.clone(), k2, color: th.o.color || '#e8462f' }; } else th.g.scale.multiplyScalar(1 + 0.2 * ease((te - pt + 0.3) / 0.3)); }
     } }
     // things placed with the people (has)
-    [].concat(s.has || []).forEach((h, i) => { const th = thing(h, 'has' + s.idx); const o = th.o; th.g.visible = true; const at = o.at || [(i % 2 ? 1 : -1) * (2.2 + i * 0.6), 0.9]; th.g.position.set(O.x + at[0], o.y || 0, O.z + at[1]); th.g.rotation.y = o.ry || 0; th.g.scale.setScalar(o.scale || 1);
-      for (const c of staged) { const hp = c.C.root.position.clone(); hp.y += c.C.headY(); const tp = th.g.position.clone(); tp.y += (th.g.userData.cy || 0.5) * th.g.scale.x; if (Math.abs(tp.x - hp.x) < 1.0 * c.C.scaleK && Math.abs(tp.y - hp.y) < 1.1 * c.C.scaleK && tp.z > hp.z - 0.5) { th.g.position.y = Math.max(0, th.g.position.y - 2.2 * c.C.scaleK); th.g.position.x += (tp.x >= hp.x ? 1 : -1) * 0.9 * c.C.scaleK; } } });
+    [].concat(s.has || []).forEach((h, i) => { const th = thing(h, 'has' + s.idx); const o = th.o; th.g.visible = true; const at = o.at || [(i % 2 ? 1 : -1) * (2.2 + i * 0.6), 0.9]; th.g.position.set(O.x + at[0], o.y || 0, O.z + at[1]); th.g.rotation.y = o.ry || 0; th.g.scale.setScalar(o.scale || 1); th.g.rotation.z = (o.rz || 0) * Math.PI / 180; th.g.rotation.x = (o.rx || 0) * Math.PI / 180;
+      if (o.to) { const k = o.linear ? Math.min(1, Math.max(0, (te - (o.delay || 0)) / (o.over || 1))) : ease((te - (o.delay || 0)) / (o.over || 1)); th.g.position.x += (o.to[0] - at[0]) * k; th.g.position.z += (o.to[1] - at[1]) * k; th.g.position.y += ((o.toY ?? o.y ?? 0) - (o.y || 0)) * k + (o.hop || 0) * Math.sin(Math.PI * k); if (o.roll) th.g.rotation.z = -te * o.roll; if (o.tip) th.g.rotation.x = o.tip * k * Math.PI / 180; }
+      if (!o.fixed && !o.to) for (const c of staged) { const hp = c.C.root.position.clone(); hp.y += c.C.headY(); const tp = th.g.position.clone(); tp.y += (th.g.userData.cy || 0.5) * th.g.scale.x; if (Math.abs(tp.x - hp.x) < 1.0 * c.C.scaleK && Math.abs(tp.y - hp.y) < 1.1 * c.C.scaleK && tp.z > hp.z - 0.5) { th.g.position.y = Math.max(0, th.g.position.y - 2.2 * c.C.scaleK); th.g.position.x += (tp.x >= hp.x ? 1 : -1) * 0.9 * c.C.scaleK; } } });
     for (const p of placeProps) if (p.place === s.place) { p.t.g.visible = true; const at = p.at || [0, -3]; p.t.g.position.set(O.x + at[0], p.y || 0, O.z + at[1]); p.t.g.scale.setScalar(p.scale || 1); p.t.g.rotation.y = p.ry || 0; }
     // insert / sign: the thing alone, in front of the scene
     if (s.cam === 'insert' && s.thing) { const th = thingFor(s, 'ins'); th.g.visible = true; const sc = th.o.scale || 1; th.g.scale.setScalar(sc); th.g.userData.h = th.g.userData.h0 ??= th.g.userData.h; th.g.userData.h = th.g.userData.h0 * sc;
@@ -331,6 +362,8 @@ export async function start({ story, words, env, W, H, root = '' }) {
       if (th.o.pop) { const pt = th.o.popAt ?? 0.4; if (te >= pt) { th.g.visible = false; } else th.g.scale.setScalar(sc * (1 + 0.25 * ease((te - pt + 0.25) / 0.25))); }
       for (const c of staged) c.C.root.visible = !!s.keepPeople; }
     if (s.cam === 'sign' && s.sign) { const th = thingFor(s, 'sign'); th.g.visible = true; th.g.position.set(O.x + (s.signX ?? 0), 0, O.z + 2.0); th.g.rotation.set(0, 0, 0); for (const c of staged) c.C.root.visible = !!s.keepPeople; }
+    for (const v of thingCache.values()) if (v.g.visible && v.g.userData.tick) v.g.userData.tick(te, s.end - s.start);
+    drawShadows(s, t, staged);
     tether.visible = false;
     if (s.rope && staged[0]) { const tg = staged.find((q) => q.name === s.rope); if (tg) { const a = new THREE.Vector3(), b = new THREE.Vector3(); staged[0].C.root.updateMatrixWorld(true); tg.C.root.updateMatrixWorld(true);
       staged[0].C.P.armR.userData.hand.getWorldPosition(a); const ha = new THREE.Vector3(); staged[0].C.P.armL.userData.hand.getWorldPosition(ha); a.add(ha).multiplyScalar(0.5);
@@ -353,14 +386,15 @@ export async function start({ story, words, env, W, H, root = '' }) {
     if (popFx) { const { p, k2 } = popFx; bits.slice(0, 60).forEach((m, i) => { const a = hash('pa' + i) * Math.PI * 2, b = (hash('pb' + i) - 0.5) * 2, v = 2 + hash('pv' + i) * 3; m.visible = true; m.position.set(p.x + Math.cos(a) * v * 1.3 * k2, p.y + 0.1 + (Math.sin(a) * 0.5 + 0.3) * v * k2 - 9 * k2 * k2, p.z + 0.8 + b * v * k2 * 0.4); m.rotation.set(k2 * 9 * hash('r' + i), k2 * 7, i); m.material.color.set(popFx.color); m.scale.set(0.5, 0.5, 1); }); }
     if (fx.includes('poof') && te < 1.0) { const tgt = (s.cam === 'insert' && thingFor(s, 'ins')) ? thingFor(s, 'ins').g : staged[0]?.C.root; if (tgt) { const atFeet = !!(s.set && Object.values(s.set).some((v) => v && 'shoes' in v)); const onHead = !atFeet && ['close', 'face'].includes(s.cam) && staged[0]; const base = onHead ? new THREE.Vector3(tgt.position.x, tgt.position.y + staged[0].C.headY() - 1.5, tgt.position.z - 0.2) : tgt.position, h = s.cam === 'insert' ? (thingFor(s, 'ins').g.userData.h * tgt.scale.x) : atFeet ? 1.1 : onHead ? 3.4 : staged[0].C.height(), w = atFeet ? 1.5 : onHead ? 2.5 : Math.max(1.6, h * 0.45);
       puffs.forEach((m, i) => { const a = (i / puffs.length + hash('p' + i) * 0.04) * Math.PI * 2, r = (0.25 + 0.6 * hash('r' + i)) * w, k = ease(te / 0.3), fade = 1 - ease((te - 0.45) / 0.5); m.visible = fade > 0.01; m.position.set(base.x + Math.cos(a) * r * (0.5 + 0.7 * k), base.y + h * (0.15 + 0.85 * hash('y' + i)), base.z + 0.9 + Math.sin(a) * 0.4 * w); m.scale.setScalar(w * (0.35 + hash('s' + i) * 0.45) * (0.5 + 0.7 * k) * Math.max(0.3, fade)); m.material.opacity = 0.97 * fade; }); } }
-    const burst = (kind) => { bits.forEach((m, i) => { const seed = hash(kind + i); const x = (hash('x' + i) - 0.5) * 12, z = (hash('z' + i) - 0.5) * 6 + 1, sp = 2 + hash('v' + i) * 3; let y = 12 - ((te * sp + seed * 14) % 14); m.visible = true;
+    const burst = (kind) => { bits.forEach((m, i) => { const seed = scatter(i, 11); const x = (scatter(i, 12) - 0.5) * 12, z = (scatter(i, 13) - 0.5) * 6 + 1, sp = 2 + scatter(i, 14) * 3; let y = 12 - ((te * sp + seed * 14) % 14); m.visible = true;
       m.position.set(camera.position.x + x * 0.8, camera.position.y - 6 + y, camera.position.z - 9 + z); m.rotation.set(te * 5 * seed, te * 3, seed * 6);
       m.material.color.set(kind === 'money' ? '#3fae5a' : kind === 'hearts' ? '#ff4f7a' : ['#ff4f4f', '#ffd21f', '#4fa3ff', '#5ad15a', '#c35aff'][i % 5]); m.scale.set(kind === 'money' ? 2 : 0.8, kind === 'money' ? 2 : 0.8, 1); }); };
     if (fx.includes('rise')) bits.slice(0, 50).forEach((m, i) => { const sp = 14 + hash('r' + i) * 10, y = 9 - ((te * sp + hash('ry' + i) * 22) % 22), x = (hash('rx' + i) - 0.5) * 9, z = (hash('rz' + i) - 0.5) * 4; m.visible = true; m.position.set(camera.position.x + x, camera.position.y + y, camera.position.z - 12 + z); m.rotation.set(0, 0, 0); m.material.color.set('#ffffff'); m.scale.set(0.035, 4, 1); });
     if (fx.includes('wind')) bits.forEach((m, i) => { const sp = 9 + hash('w' + i) * 8; const x = ((te * sp + hash('wx' + i) * 30) % 30) - 15, y = (hash('wy' + i) - 0.3) * 14 + Math.sin(te * 3 + i) * 0.6, z = (hash('wz' + i) - 0.5) * 8; m.visible = true; m.position.set(camera.position.x + x, camera.position.y + y - 3, camera.position.z - 10 + z); m.rotation.set(te * 7 * hash('a' + i), te * 5, i); m.material.color.set(i % 3 === 0 ? '#ffffff' : ['#e8a23a', '#c8642a', '#9bc45a'][i % 3]); if (i % 3 === 0) { m.rotation.set(0, 0, 0); m.scale.set(9, 0.08, 1); } else m.scale.set(0.6, 0.6, 1); });
     if (s.cam === 'insert' && thingFor(s, 'ins')?.o.pop) { const th = thingFor(s, 'ins'), pt = th.o.popAt ?? 0.4, k = te - pt; if (k > 0 && k < 1.2) bits.slice(0, 60).forEach((m, i) => { const a = hash('pa' + i) * Math.PI * 2, b = (hash('pb' + i) - 0.5) * 2, v = 5 + hash('pv' + i) * 6; m.visible = true; m.position.set(th.g.position.x + Math.cos(a) * v * k, th.g.position.y + th.g.userData.cy * th.g.scale.x + Math.sin(a) * v * k - 4 * k * k, th.g.position.z + b * v * k * 0.4); m.rotation.set(k * 9 * hash('r' + i), k * 7, i); m.material.color.set(th.o.color || '#e8462f'); m.scale.set(0.9, 0.9, 1); }); }
     if (fx.includes('confetti')) burst('confetti'); if (fx.includes('money')) burst('money'); if (fx.includes('hearts')) burst('hearts');
-    if (fx.includes('rain')) rain.forEach((m, i) => { m.visible = true; const x = (hash('rx' + i) - 0.5) * 16, z = (hash('rz' + i) - 0.5) * 10; const y = 14 - ((te * 22 + hash('ry' + i) * 14) % 14); m.position.set(camera.position.x + x, camera.position.y - 7 + y, camera.position.z - 8 + z); });
+    if (fx.includes('snow')) bits.forEach((m, i) => { m.visible = true; const sp = 1.6 + scatter(i, 4) * 1.6, y = 13 - ((te * sp + 40 + scatter(i, 5) * 14) % 14), D = 7 + scatter(i, 6) * 16; m.position.set(camera.position.x + (scatter(i, 7) - 0.5) * D * 0.9 + Math.sin(te * 1.4 + i) * 0.3, camera.position.y - 7 + y, camera.position.z - D); m.rotation.set(0, 0, 0); m.material.color.set('#ffffff'); m.scale.set(0.16, 0.26, 1); });
+    if (fx.includes('rain')) rain.forEach((m, i) => { m.visible = true; const D = 7 + scatter(i, 2) * 14, y = 14 - ((te * 22 + scatter(i, 1) * 14) % 14); m.position.set(camera.position.x + (scatter(i, 3) - 0.5) * D * 0.9, camera.position.y - 7 + y, camera.position.z - D); });
     if (post) { const tg = s.cam === 'insert' || s.cam === 'sign' ? places[s.place].origin.z + 2.6 : staged[0] ? Math.min(...staged.map((c) => c.C.root.position.z)) : places[s.place].origin.z; post(scene, camera, Math.max(4, camera.position.z - tg), !['aerial', 'top'].includes(s.cam)); } else renderer.render(scene, camera);
     drawCaption(t, s); drawLabel(s, staged, t);
     if (fx.includes('flash') && te < 0.25) { cg.fillStyle = `rgba(255,255,255,${0.9 * (1 - te / 0.25)})`; cg.fillRect(0, 0, W, H); }

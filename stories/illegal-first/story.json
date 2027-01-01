@@ -1,0 +1,2575 @@
+{
+ "title": "In this town, it's illegal to be first",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "illegal",
+  "first",
+  "bread",
+  "you",
+  "tuesday",
+  "tie",
+  "jail",
+  "thirty",
+  "wait",
+  "good",
+  "sister",
+  "three",
+  "hat",
+  "pond",
+  "cracked",
+  "edge",
+  "mittens",
+  "went",
+  "belly",
+  "foot",
+  "somebody",
+  "mayor",
+  "everybody",
+  "arrest",
+  "whole",
+  "quiet",
+  "clap",
+  "locked",
+  "closed"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "sis": {
+   "kind": "baby",
+   "skin": "tan",
+   "shirt": "#ff8fb5",
+   "top": "jacket",
+   "pants": "#8a5ad6",
+   "shoes": "#e8402f",
+   "hair": "pigtails",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "hat": "bow",
+   "hatColor": "#ffd34d",
+   "print": "hearts",
+   "printColor": "#ffffff",
+   "inner": "#ffffff",
+   "acc": [
+    "scarf"
+   ],
+   "accColor": "#58c4e8"
+  },
+  "baker": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [
+    "moustache"
+   ],
+   "accColor": "#1c1210"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  },
+  "coach": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d8342c",
+   "top": "jersey",
+   "number": "1",
+   "pants": "#22252e",
+   "shoes": "#ffffff",
+   "hair": "short",
+   "hairColor": "#d9a441",
+   "persona": "smug",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#c9ccd3",
+   "hat": "cap",
+   "hatColor": "#d8342c"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "jogger": {
+   "kind": "kid",
+   "skin": "fair",
+   "shirt": "#3f8fe0",
+   "top": "jersey",
+   "inner": "#ffffff",
+   "pants": "#2b3550",
+   "shoes": "#e8462f",
+   "hair": "curly",
+   "hairColor": "#b5502a",
+   "persona": "sweet",
+   "glasses": true,
+   "number": "3"
+  },
+  "gramps": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "adult",
+   "hair": "bald",
+   "hairColor": "#e4e4e4",
+   "beard": "#f0f0f0",
+   "glasses": true,
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  }
+ },
+ "places": {
+  "bake": {
+   "kind": "street",
+   "extras": 0
+  },
+  "park": {
+   "kind": "park",
+   "extras": 0
+  },
+  "jail": {
+   "kind": "jail"
+  },
+  "home": {
+   "kind": "living"
+  },
+  "school": {
+   "kind": "hallway",
+   "banner": "LUNCH"
+  },
+  "pond": {
+   "kind": "pond",
+   "snow": true,
+   "extras": 0
+  },
+  "snow": {
+   "kind": "suburb",
+   "snow": true,
+   "extras": 0
+  },
+  "snownight": {
+   "kind": "suburb",
+   "snow": true,
+   "time": "night",
+   "extras": 0
+  },
+  "snowbake": {
+   "kind": "street",
+   "snow": true,
+   "extras": 0
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, it's illegal to be first.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "baker",
+      "coach",
+      "teacher"
+     ],
+     "face": "nervous",
+     "do": "shrug",
+     "place": "bake",
+     "acts": {
+      "coach": "openarms",
+      "teacher": "no"
+     },
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ],
+     "crowd": 14,
+     "crowdGap": 1.9,
+     "crowdZ": -0.6,
+     "extrasDo": "shrug",
+     "extrasFace": "nervous",
+     "pos": {
+      "baker": [
+       -1.7,
+       2.2
+      ],
+      "coach": [
+       1.9,
+       2.0
+      ],
+      "teacher": [
+       0.1,
+       1.0
+      ]
+     },
+     "frame": 0.72,
+     "look": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "cam": "medium",
+     "on": "illegal",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "do": "no",
+     "label": "ILLEGAL",
+     "labelColor": "#ff4040",
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So if you want bread, you stand outside the bakery with everybody else, going, after you, no, after you.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": {
+      "thing": "bread",
+      "n": 3
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "stand",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "do": "crossed",
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ],
+     "crowdLine": [
+      -1.6,
+      -2.2,
+      7,
+      3.5,
+      -60
+     ],
+     "crowd": 9,
+     "extrasDo": "idle",
+     "extrasFace": "bored",
+     "pos": {
+      "me": [
+       0.2,
+       1.4
+      ]
+     },
+     "frame": 0.75
+    },
+    {
+     "cam": "two",
+     "on": "after",
+     "who": [
+      "baker",
+      "coach"
+     ],
+     "face": {
+      "baker": "grin",
+      "coach": "grin"
+     },
+     "do": "give",
+     "acts": {
+      "coach": "openarms"
+     },
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ]
+    },
+    {
+     "cam": "two",
+     "on": "no",
+     "who": [
+      "teacher",
+      "mailman"
+     ],
+     "face": {
+      "teacher": "nervous",
+      "mailman": "happy"
+     },
+     "do": "give",
+     "acts": {
+      "mailman": "give"
+     },
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They've been out there since Tuesday.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "gramps"
+     ],
+     "face": "bored",
+     "do": "droop",
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "longbeard",
+       "at": [
+        0,
+        0.62
+       ],
+       "fixed": true
+      }
+     ],
+     "label": "TUESDAY",
+     "labelColor": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "say": "All our races end in a tie, because everybody stops at the line and waits.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "jogger",
+      "coach",
+      "cousin"
+     ],
+     "face": "determined",
+     "do": "run",
+     "pos": {
+      "jogger": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "cousin": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "run",
+      "cousin": "run"
+     },
+     "place": "park",
+     "has": [
+      {
+       "thing": "finish",
+       "at": [
+        0,
+        1.2
+       ],
+       "fixed": true
+      }
+     ],
+     "move": {
+      "jogger": [
+       -2,
+       -5,
+       -2,
+       0.4,
+       0.9
+      ],
+      "coach": [
+       0,
+       -6,
+       0,
+       0.1,
+       0.95
+      ],
+      "cousin": [
+       2,
+       -5,
+       2,
+       0.5,
+       0.9
+      ]
+     },
+     "frame": 0.85,
+     "look": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "cam": "group",
+     "on": "stops",
+     "who": [
+      "jogger",
+      "coach",
+      "cousin"
+     ],
+     "face": {
+      "jogger": "nervous",
+      "coach": "confused",
+      "cousin": "nervous"
+     },
+     "do": "run",
+     "pos": {
+      "jogger": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "cousin": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "run",
+      "cousin": "run"
+     },
+     "has": [
+      {
+       "thing": "finish",
+       "at": [
+        0,
+        1.2
+       ],
+       "fixed": true
+      }
+     ],
+     "move": {
+      "jogger": [
+       -2,
+       0.4,
+       -2,
+       0.4
+      ],
+      "coach": [
+       0,
+       0.1,
+       0,
+       0.1
+      ],
+      "cousin": [
+       2,
+       0.5,
+       2,
+       0.5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "My cousin went down a slide first once, and he got thirty days in jail.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "cousin"
+     ],
+     "face": "laugh",
+     "do": "handsup",
+     "has": [
+      {
+       "thing": "slide",
+       "at": [
+        0,
+        0
+       ],
+       "fixed": true,
+       "scale": 1.15
+      }
+     ],
+     "move": {
+      "cousin": [
+       0,
+       -1.6,
+       0,
+       5.2,
+       1.0,
+       0.15
+      ]
+     },
+     "y": {
+      "cousin": [
+       4.6,
+       0.3,
+       1.0,
+       0.15
+      ]
+     },
+     "lean": {
+      "cousin": [
+       -28,
+       0
+      ]
+     },
+     "frame": 0.72
+    },
+    {
+     "cam": "medium",
+     "on": "thirty",
+     "who": [
+      "cousin"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "laugh"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "place": "jail",
+     "has": [
+      {
+       "thing": "bars",
+       "at": [
+        0.6,
+        1.6
+       ],
+       "y": 8,
+       "to": [
+        0.6,
+        1.6
+       ],
+       "toY": 0,
+       "over": 0.22,
+       "delay": 0.25,
+       "fixed": true
+      }
+     ],
+     "label": "30 DAYS",
+     "labelColor": "#ffffff",
+     "sfx": "hit",
+     "sfxAt": 0.45,
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "So I learned to wait, and honestly, I got really good at it.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "place": "school",
+     "has": [
+      {
+       "thing": "door",
+       "at": [
+        1.5,
+        -0.4
+       ],
+       "fixed": true,
+       "scale": 1.25,
+       "ry": -1.1
+      }
+     ],
+     "crowdLine": [
+      -1.2,
+      -1.4,
+      -7,
+      -3.6,
+      40
+     ],
+     "crowd": 8,
+     "extrasDo": "walk",
+     "extrasFace": "smile",
+     "pos": {
+      "me": [
+       0.3,
+       1
+      ]
+     },
+     "frame": 0.72
+    },
+    {
+     "cam": "close",
+     "on": "honestly",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "The only person who never got it was my little sister. She's three. She just does things.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "sis"
+     ],
+     "face": "grin",
+     "do": "wave",
+     "place": "home"
+    },
+    {
+     "cam": "wide",
+     "on": "she's",
+     "who": [
+      "sis"
+     ],
+     "face": "thrilled",
+     "do": "eat",
+     "has": [
+      {
+       "thing": "teatable",
+       "at": [
+        1.0,
+        0.9
+       ],
+       "fixed": true,
+       "nopot": true,
+       "cups": []
+      },
+      {
+       "thing": "cake",
+       "at": [
+        1.0,
+        0.9
+       ],
+       "fixed": true,
+       "y": 2.4,
+       "scale": 0.6
+      }
+     ],
+     "pos": {
+      "sis": [
+       -0.5,
+       1.2
+      ]
+     },
+     "y": {
+      "sis": 1.5
+     },
+     "frame": 0.5,
+     "look": [
+      0.3,
+      -0.4
+     ],
+     "cut": true
+    },
+    {
+     "cam": "group",
+     "on": "does",
+     "who": [
+      "grandma",
+      "mailman",
+      "teacher"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "pos": {
+      "grandma": [
+       -1.9,
+       0.4
+      ],
+      "mailman": [
+       0.1,
+       -1.3
+      ],
+      "teacher": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "mailman": "handsup",
+      "teacher": "headhold"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So last winter, when the wind blew her hat out onto the pond, everybody looked at it, and nobody moved.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "sis"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       0.6,
+       "shock"
+      ]
+     ],
+     "do": "handsup",
+     "place": "pond",
+     "has": [
+      {
+       "thing": "hat",
+       "at": [
+        0,
+        -36.9
+       ],
+       "y": 3.0,
+       "to": [
+        1.9,
+        -32
+       ],
+       "toY": 1.5,
+       "over": 1.1,
+       "delay": 0.35,
+       "hop": 2.4,
+       "scale": 0.8,
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "sis": [
+       0,
+       -37.2
+      ]
+     },
+     "frame": 0.5,
+     "look": [
+      0,
+      -1.3
+     ],
+     "cut": true,
+     "fx": [
+      "wind"
+     ],
+     "orbit": -10
+    },
+    {
+     "cam": "insert",
+     "on": "hat",
+     "thing": {
+      "thing": "hat",
+      "spin": true,
+      "y": 0.1
+     },
+     "fx": [
+      "snow"
+     ]
+    },
+    {
+     "cam": "group",
+     "on": "everybody",
+     "who": [
+      "baker",
+      "coach",
+      "grandma",
+      "mailman"
+     ],
+     "face": "worried",
+     "do": "look",
+     "acts": {
+      "coach": "look",
+      "grandma": "wring",
+      "mailman": "crossed"
+     },
+     "pos": {
+      "baker": [
+       -2.3,
+       -37.2
+      ],
+      "coach": [
+       -0.7,
+       -37.7
+      ],
+      "grandma": [
+       0.9,
+       -37.2
+      ],
+      "mailman": [
+       2.4,
+       -37.800000000000004
+      ]
+     },
+     "crowd": 12,
+     "crowdGap": 1.9,
+     "crowdZ": -39.5,
+     "extrasFace": "worried",
+     "extrasDo": "idle",
+     "fx": [
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She just went out and got it.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "sis"
+     ],
+     "face": "determined",
+     "do": "walk",
+     "move": {
+      "sis": [
+       -1,
+       -34,
+       0,
+       -5,
+       2.6
+      ]
+     },
+     "moveEase": false,
+     "has": [
+      {
+       "thing": "hat",
+       "at": [
+        0,
+        -1.5
+       ],
+       "fixed": true
+      }
+     ],
+     "crowd": 14,
+     "crowdGap": 2.2,
+     "crowdZ": -38,
+     "extrasFace": "shock",
+     "extrasDo": "handsup",
+     "frame": 0.75,
+     "fx": [
+      "snow"
+     ]
+    },
+    {
+     "cam": "medium",
+     "on": "got",
+     "who": [
+      "sis"
+     ],
+     "face": "proud",
+     "do": "cheer",
+     "pos": {
+      "sis": [
+       0,
+       0
+      ]
+     },
+     "has": [
+      {
+       "thing": "hat",
+       "at": [
+        0,
+        0
+       ],
+       "y": 2.68,
+       "scale": 0.72,
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And on the way back, the ice cracked.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "sis"
+     ],
+     "face": "happy",
+     "do": "walk",
+     "move": {
+      "sis": [
+       0,
+       1,
+       0,
+       0,
+       1.2
+      ]
+     },
+     "turn": {
+      "sis": 160
+     },
+     "moveEase": false,
+     "frame": 0.5,
+     "pitch": 32,
+     "look": [
+      0,
+      -2.6
+     ],
+     "cut": true,
+     "fx": [
+      "snow"
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "ice",
+     "who": [
+      "sis"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ]
+     ],
+     "do": "scared",
+     "has": [
+      {
+       "thing": "crack",
+       "at": [
+        -4.2,
+        0.9
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "sis": [
+       0,
+       0.6
+      ]
+     },
+     "frame": 0.55,
+     "pitch": 48,
+     "look": [
+      0,
+      -3
+     ],
+     "cut": true,
+     "sfx": "hit"
+    },
+    {
+     "cam": "wide",
+     "on": "cracked",
+     "who": [
+      "sis"
+     ],
+     "face": "scared",
+     "do": "handsup",
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "y": {
+      "sis": [
+       0,
+       -1.15,
+       0.25
+      ]
+     },
+     "frame": 0.45,
+     "pitch": 28,
+     "look": [
+      0,
+      -3
+     ],
+     "cut": true,
+     "fx": [
+      "shake"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The whole town came running, and then every single one of them stopped at the edge.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "baker",
+      "coach",
+      "grandma"
+     ],
+     "face": "yell",
+     "do": "run",
+     "pos": {
+      "baker": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "grandma": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "run",
+      "grandma": "run"
+     },
+     "move": {
+      "baker": [
+       -2,
+       -44,
+       -1.9,
+       -37.2,
+       1.3
+      ],
+      "coach": [
+       0,
+       -46,
+       0,
+       -37.5,
+       1.4
+      ],
+      "grandma": [
+       2,
+       -44,
+       1.9,
+       -37.2,
+       1.35
+      ]
+     },
+     "crowd": 14,
+     "crowdGap": 2.1,
+     "crowdZ": -43,
+     "extrasDo": "run",
+     "extrasFace": "yell",
+     "frame": 0.8
+    },
+    {
+     "cam": "wide",
+     "on": "stopped",
+     "who": [
+      "baker",
+      "coach",
+      "grandma",
+      "mailman"
+     ],
+     "face": "scared",
+     "do": "droop",
+     "acts": {
+      "coach": "droop",
+      "grandma": "droop",
+      "mailman": "droop"
+     },
+     "pos": {
+      "baker": [
+       -2.3,
+       -35.7
+      ],
+      "coach": [
+       -0.75,
+       -35.7
+      ],
+      "grandma": [
+       0.8,
+       -35.7
+      ],
+      "mailman": [
+       2.3,
+       -35.7
+      ]
+     },
+     "frame": 0.36,
+     "look": [
+      0,
+      -3.2
+     ],
+     "cut": true,
+     "pitch": 14,
+     "sfx": "hit"
+    }
+   ]
+  },
+  {
+   "say": "The baker said, after you. The coach said, no, after you.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "baker"
+     ],
+     "face": "scared",
+     "do": "give",
+     "pos": {
+      "baker": [
+       0,
+       -37.2
+      ]
+     },
+     "crowd": 9,
+     "crowdGap": 1.9,
+     "crowdZ": -39.6,
+     "extrasDo": "idle",
+     "extrasFace": "worried"
+    },
+    {
+     "cam": "medium",
+     "on": "coach",
+     "who": [
+      "coach"
+     ],
+     "face": "scared",
+     "do": "give",
+     "pos": {
+      "coach": [
+       0,
+       -37.2
+      ]
+     },
+     "crowd": 9,
+     "crowdGap": 1.9,
+     "crowdZ": -39.6,
+     "extrasDo": "idle",
+     "extrasFace": "worried"
+    }
+   ]
+  },
+  {
+   "say": "They weren't being mean. They just didn't know how to do anything else.",
+   "shots": [
+    {
+     "cam": "group",
+     "who": [
+      "grandma",
+      "teacher",
+      "mailman"
+     ],
+     "face": {
+      "grandma": "worried",
+      "teacher": "scared",
+      "mailman": "sad"
+     },
+     "do": "wring",
+     "acts": {
+      "teacher": "wring",
+      "mailman": "droop"
+     },
+     "pos": {
+      "grandma": [
+       -2,
+       -37.2
+      ],
+      "teacher": [
+       0.1,
+       -37.800000000000004
+      ],
+      "mailman": [
+       2.1,
+       -37.2
+      ]
+     },
+     "turn": {
+      "grandma": 35,
+      "teacher": -30,
+      "mailman": -35
+     }
+    },
+    {
+     "cam": "close",
+     "on": "just",
+     "who": [
+      "grandma"
+     ],
+     "face": "sad",
+     "pos": {
+      "grandma": [
+       0,
+       -37.2
+      ]
+     },
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "And I was doing it too. I was waiting for somebody to go, and then I saw her mittens slip.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "baker"
+     ],
+     "face": {
+      "me": "worried",
+      "baker": "scared"
+     },
+     "do": "wring",
+     "acts": {
+      "baker": "wring"
+     },
+     "pos": {
+      "me": [
+       -1.1,
+       -36.900000000000006
+      ],
+      "baker": [
+       1.2,
+       -37.5
+      ]
+     }
+    },
+    {
+     "cam": "close",
+     "on": "waiting",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "pos": {
+      "me": [
+       0,
+       -37.2
+      ]
+     },
+     "gesture": false
+    },
+    {
+     "cam": "insert",
+     "on": "mittens",
+     "thing": {
+      "thing": "mittens",
+      "y": 0.35,
+      "fall": false
+     },
+     "keepPeople": false
+    },
+    {
+     "cam": "close",
+     "on": "slip",
+     "who": [
+      "sis"
+     ],
+     "face": "cry",
+     "do": "handsup",
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "y": {
+      "sis": [
+       -1.1,
+       -1.5,
+       0.5
+      ]
+     },
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "So I went.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "run",
+     "move": {
+      "me": [
+       0,
+       -37.7,
+       0,
+       -32.2,
+       0.9
+      ]
+     },
+     "moveEase": false,
+     "crowd": 14,
+     "crowdGap": 2.1,
+     "crowdZ": -38.5,
+     "extrasFace": "shock",
+     "extrasDo": "idle",
+     "frame": 0.62
+    }
+   ]
+  },
+  {
+   "say": "I slid out on my belly and grabbed her, but I wasn't strong enough to pull her out.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "face": {
+      "me": "determined",
+      "sis": "cry"
+     },
+     "do": "belly",
+     "acts": {
+      "sis": "handsup"
+     },
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "move": {
+      "me": [
+       0,
+       -9,
+       0,
+       -1.3,
+       0.9
+      ]
+     },
+     "pos": {
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "y": {
+      "sis": -1.15
+     },
+     "pitch": 42,
+     "orbit": 32,
+     "frame": 0.78,
+     "look": [
+      0,
+      -3.4,
+      4.2
+     ],
+     "cut": true
+    },
+    {
+     "cam": "wide",
+     "on": "grabbed",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "face": {
+      "me": "determined",
+      "sis": "cry"
+     },
+     "do": "belly",
+     "acts": {
+      "sis": "openarms"
+     },
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.3
+      ],
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "y": {
+      "sis": -1.15
+     },
+     "pitch": 24,
+     "orbit": 70,
+     "frame": 0.55,
+     "look": [
+      0,
+      -3.2,
+      5.0
+     ],
+     "cut": true
+    },
+    {
+     "cam": "face",
+     "on": "strong",
+     "who": [
+      "me"
+     ],
+     "face": "mad",
+     "do": "belly",
+     "pos": {
+      "me": [
+       0,
+       -1.5
+      ]
+     },
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "punch": false,
+     "pitch": 4,
+     "frame": 1.25
+    }
+   ]
+  },
+  {
+   "say": "Then somebody grabbed my foot. It was the baker.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "scared"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "do": "belly",
+     "pos": {
+      "me": [
+       0,
+       -1.5
+      ]
+     },
+     "pitch": 6,
+     "frame": 1.0,
+     "fx": [
+      "shake"
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "foot",
+     "who": [
+      "me",
+      "baker"
+     ],
+     "face": {
+      "me": "shock",
+      "baker": "determined"
+     },
+     "do": "belly",
+     "acts": {
+      "baker": "belly"
+     },
+     "pos": {
+      "me": [
+       0,
+       -1.5
+      ],
+      "baker": [
+       0.2,
+       -7.9
+      ]
+     },
+     "pitch": 40,
+     "orbit": 60,
+     "frame": 0.85,
+     "look": [
+      0,
+      -3.5,
+      -0.6
+     ],
+     "cut": true
+    }
+   ]
+  },
+  {
+   "say": "And when I looked back, the coach had his foot, and my grandma had the coach's, all the way back to the shore.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "baker",
+      "coach"
+     ],
+     "face": "determined",
+     "do": "belly",
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.5
+      ],
+      "baker": [
+       0.25,
+       -8.1
+      ],
+      "coach": [
+       -0.2,
+       -14.7
+      ],
+      "grandma": [
+       0.2,
+       -21.2
+      ],
+      "mailman": [
+       -0.15,
+       -27.8
+      ],
+      "teacher": [
+       0.1,
+       -34.4
+      ],
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "acts": {
+      "baker": "belly",
+      "coach": "belly",
+      "grandma": "belly",
+      "mailman": "belly",
+      "teacher": "belly",
+      "sis": "handsup"
+     },
+     "y": {
+      "sis": -1.15
+     },
+     "pitch": 32,
+     "orbit": 24,
+     "frame": 1.1,
+     "look": [
+      0,
+      -3.5,
+      -3
+     ],
+     "cut": true
+    },
+    {
+     "cam": "wide",
+     "on": "grandma",
+     "who": [
+      "me",
+      "baker",
+      "coach",
+      "grandma",
+      "mailman",
+      "teacher",
+      "sis"
+     ],
+     "face": "determined",
+     "do": "belly",
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.5
+      ],
+      "baker": [
+       0.25,
+       -8.1
+      ],
+      "coach": [
+       -0.2,
+       -14.7
+      ],
+      "grandma": [
+       0.2,
+       -21.2
+      ],
+      "mailman": [
+       -0.15,
+       -27.8
+      ],
+      "teacher": [
+       0.1,
+       -34.4
+      ],
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "acts": {
+      "baker": "belly",
+      "coach": "belly",
+      "grandma": "belly",
+      "mailman": "belly",
+      "teacher": "belly",
+      "sis": "handsup"
+     },
+     "y": {
+      "sis": -1.15
+     },
+     "pitch": 52,
+     "orbit": 18,
+     "frame": 2.1,
+     "look": [
+      0,
+      -3.5,
+      -10.5
+     ],
+     "cut": true,
+     "push": 0.12
+    }
+   ]
+  },
+  {
+   "say": "They'd all wanted to help. They just needed somebody to go first.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "baker"
+     ],
+     "face": "determined",
+     "do": "belly",
+     "pos": {
+      "baker": [
+       0,
+       -6
+      ]
+     },
+     "pitch": 6
+    },
+    {
+     "cam": "close",
+     "on": "help",
+     "who": [
+      "grandma"
+     ],
+     "face": "determined",
+     "do": "belly",
+     "pos": {
+      "grandma": [
+       0,
+       -6
+      ]
+     },
+     "pitch": 6
+    },
+    {
+     "cam": "wide",
+     "on": "somebody",
+     "who": [
+      "me",
+      "baker",
+      "coach",
+      "grandma",
+      "mailman",
+      "teacher",
+      "sis"
+     ],
+     "face": "mad",
+     "do": "belly",
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.5
+      ],
+      "baker": [
+       0.25,
+       -8.1
+      ],
+      "coach": [
+       -0.2,
+       -14.7
+      ],
+      "grandma": [
+       0.2,
+       -21.2
+      ],
+      "mailman": [
+       -0.15,
+       -27.8
+      ],
+      "teacher": [
+       0.1,
+       -34.4
+      ],
+      "sis": [
+       0,
+       4.3
+      ]
+     },
+     "acts": {
+      "baker": "belly",
+      "coach": "belly",
+      "grandma": "belly",
+      "mailman": "belly",
+      "teacher": "belly",
+      "sis": "handsup"
+     },
+     "y": {
+      "sis": -1.15
+     },
+     "pitch": 30,
+     "orbit": -22,
+     "frame": 1.15,
+     "look": [
+      0,
+      -3.5,
+      -2.5
+     ],
+     "cut": true,
+     "fx": [
+      "shake"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "We got her out, freezing, and crying, and still holding the hat.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "sis"
+     ],
+     "face": {
+      "me": "shock",
+      "sis": "cry"
+     },
+     "do": "hug",
+     "acts": {
+      "sis": "shiver"
+     },
+     "has": [
+      {
+       "thing": "hole",
+       "at": [
+        0,
+        4.1
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -0.7,
+       0
+      ]
+     },
+     "move": {
+      "sis": [
+       0.2,
+       4.3,
+       0.85,
+       0.5,
+       0.4
+      ]
+     },
+     "y": {
+      "sis": [
+       -1.1,
+       0,
+       0.35
+      ]
+     },
+     "turn": {
+      "me": 40,
+      "sis": -50
+     },
+     "frame": 0.6
+    },
+    {
+     "cam": "medium",
+     "on": "holding",
+     "who": [
+      "sis"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "cry"
+      ],
+      [
+       0.5,
+       "smile"
+      ]
+     ],
+     "do": "shiver",
+     "has": [
+      {
+       "thing": "hat",
+       "at": [
+        0,
+        0
+       ],
+       "y": 2.68,
+       "scale": 0.72,
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then the mayor walked up with his handcuffs, and asked who went first.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "do": "walk",
+     "move": {
+      "mayor": [
+       0,
+       -44,
+       0,
+       -38.5,
+       2
+      ]
+     },
+     "moveEase": false,
+     "frame": 0.72,
+     "fx": [
+      "snow"
+     ]
+    },
+    {
+     "cam": "insert",
+     "on": "handcuffs",
+     "thing": {
+      "thing": "handcuffs"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "who",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "pos": {
+      "mayor": [
+       0,
+       -38
+      ]
+     },
+     "gesture": false,
+     "fx": [
+      "snow"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I put my hand up. But then the baker said it was him, and my grandma said it was her, and pretty soon it was everybody.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "wave",
+     "place": "snow",
+     "fx": [
+      "snow"
+     ]
+    },
+    {
+     "cam": "medium",
+     "on": "baker",
+     "who": [
+      "baker"
+     ],
+     "face": "determined",
+     "do": "wave"
+    },
+    {
+     "cam": "medium",
+     "on": "grandma",
+     "who": [
+      "grandma"
+     ],
+     "face": "determined",
+     "do": "wave"
+    },
+    {
+     "cam": "wide",
+     "on": "everybody",
+     "who": [
+      "me",
+      "baker",
+      "grandma",
+      "coach"
+     ],
+     "face": "proud",
+     "do": "wave",
+     "pos": {
+      "me": [
+       -1.0,
+       0.8
+      ],
+      "baker": [
+       1.2,
+       1.0
+      ],
+      "grandma": [
+       -2.4,
+       -1.8
+      ],
+      "coach": [
+       2.5,
+       -1.8
+      ]
+     },
+     "acts": {
+      "baker": "wave",
+      "grandma": "wave",
+      "coach": "wave"
+     },
+     "crowd": 45,
+     "extrasDo": "wave",
+     "extrasFace": "determined",
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "So he had to arrest the whole town, and by dinnertime, he was the only one who wasn't in jail.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma",
+      "coach",
+      "baker"
+     ],
+     "face": "laugh",
+     "do": "dance",
+     "pos": {
+      "grandma": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "baker": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "cheer",
+      "baker": "dance"
+     },
+     "place": "jail",
+     "has": [
+      {
+       "thing": "bars",
+       "at": [
+        0,
+        2.6
+       ],
+       "fixed": true
+      }
+     ],
+     "crowd": 21,
+     "crowdGap": 1.9,
+     "crowdZ": -0.8,
+     "extrasDo": "dance",
+     "extrasFace": "laugh",
+     "frame": 0.72
+    },
+    {
+     "cam": "wide",
+     "on": "only",
+     "who": [
+      "mayor"
+     ],
+     "face": "bored",
+     "do": "droop",
+     "place": "snownight",
+     "fx": [
+      "snow"
+     ],
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "He stood out in the snow for a while, and then he asked if he could come in.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mayor"
+     ],
+     "face": "sad",
+     "do": "shiver",
+     "fx": [
+      "snow"
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "asked",
+     "who": [
+      "mayor"
+     ],
+     "face": "cute",
+     "fx": [
+      "snow"
+     ],
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "We said, after you.",
+   "shots": [
+    {
+     "cam": "group",
+     "on": "after",
+     "who": [
+      "me",
+      "baker",
+      "grandma"
+     ],
+     "face": "grin",
+     "do": "give",
+     "pos": {
+      "me": [
+       -1.9,
+       0.4
+      ],
+      "baker": [
+       0.1,
+       -1.3
+      ],
+      "grandma": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "baker": "give",
+      "grandma": "give"
+     },
+     "place": "jail",
+     "crowd": 21,
+     "crowdGap": 1.9,
+     "crowdZ": -1.4,
+     "extrasDo": "openarms",
+     "extrasFace": "grin"
+    }
+   ]
+  },
+  {
+   "say": "The next morning, he tore up the law, and it got really quiet, because nobody wanted to be the first to clap.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mayor"
+     ],
+     "face": "determined",
+     "do": "hold",
+     "place": "snow",
+     "hold": {
+      "thing": "note",
+      "text": "BE FIRST =\nJAIL",
+      "scale": 0.75,
+      "pop": true,
+      "popAt": 0.9,
+      "color": "#fff8dc"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "quiet",
+     "who": [
+      "grandma",
+      "teacher",
+      "coach"
+     ],
+     "face": "nervous",
+     "do": "look",
+     "pos": {
+      "grandma": [
+       -1.9,
+       0.4
+      ],
+      "teacher": [
+       0.1,
+       -1.3
+      ],
+      "coach": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "teacher": "look",
+      "coach": "look"
+     },
+     "crowd": 30,
+     "extrasDo": "look",
+     "extrasFace": "nervous",
+     "frame": 0.85
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "me"
+     ],
+     "face": "nervous",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "So my sister did.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "sis"
+     ],
+     "face": "proud",
+     "do": "clap"
+    },
+    {
+     "cam": "wide",
+     "on": "did",
+     "who": [
+      "sis",
+      "me",
+      "grandma",
+      "baker"
+     ],
+     "face": "laugh",
+     "do": "cheer",
+     "pos": {
+      "sis": [
+       -1.0,
+       0.8
+      ],
+      "me": [
+       1.2,
+       1.0
+      ],
+      "grandma": [
+       -2.4,
+       -1.8
+      ],
+      "baker": [
+       2.5,
+       -1.8
+      ]
+     },
+     "acts": {
+      "me": "cheer",
+      "grandma": "clap",
+      "baker": "cheer"
+     },
+     "crowd": 45,
+     "fx": [
+      "confetti"
+     ],
+     "frame": 0.95
+    }
+   ]
+  },
+  {
+   "say": "Then I walked right past that line at the bakery, to finally go in first.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "walk",
+     "place": "snowbake",
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ],
+     "move": {
+      "me": [
+       3.8,
+       2.6,
+       0,
+       -0.6,
+       2.0
+      ]
+     },
+     "moveEase": false,
+     "turn": {
+      "me": -130
+     },
+     "crowdLine": [
+      2.2,
+      -1.8,
+      9,
+      1.5,
+      -60
+     ],
+     "crowd": 9,
+     "extrasDo": "idle",
+     "extrasFace": "shock",
+     "frame": 0.8
+    },
+    {
+     "cam": "close",
+     "on": "finally",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "gesture": false,
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was locked. They've been closed since Tuesday.",
+   "pause": 0.6,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "grab",
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true,
+       "closed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -0.3,
+       -1.7
+      ]
+     },
+     "turn": {
+      "me": 165
+     },
+     "frame": 0.55,
+     "sfx": "hit",
+     "look": [
+      0.1,
+      -0.6
+     ]
+    },
+    {
+     "cam": "sign",
+     "on": "closed",
+     "sign": "CLOSED\nSINCE TUESDAY",
+     "signStyle": {
+      "bg": "#e8402f",
+      "ink": "#ffffff"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "tuesday",
+     "who": [
+      "me",
+      "baker",
+      "coach"
+     ],
+     "face": {
+      "me": "bored",
+      "baker": "shock",
+      "coach": "shock"
+     },
+     "do": "droop",
+     "acts": {
+      "baker": "peek",
+      "coach": "peek"
+     },
+     "has": [
+      {
+       "thing": "shopfront",
+       "at": [
+        -3.1,
+        -6.3
+       ],
+       "fixed": true,
+       "closed": true
+      }
+     ],
+     "crowdLine": [
+      2.4,
+      -1.2,
+      8,
+      1.5,
+      -50
+     ],
+     "crowd": 7,
+     "extrasDo": "peek",
+     "extrasFace": "shock",
+     "pos": {
+      "me": [
+       -0.9,
+       0.9
+      ],
+      "baker": [
+       1.3,
+       -0.3
+      ],
+      "coach": [
+       -2.6,
+       -0.8
+      ]
+     },
+     "frame": 0.66
+    }
+   ]
+  }
+ ],
+ "look": "clean"
+}

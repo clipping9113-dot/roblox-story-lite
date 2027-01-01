@@ -1,0 +1,2698 @@
+{
+ "title": "In this town, my dad's job is to hold a door shut",
+ "narrator": "me",
+ "music": "mystery",
+ "keys": [
+  "dad",
+  "door",
+  "shut",
+  "nine",
+  "years",
+  "nothing",
+  "tree",
+  "play",
+  "nine",
+  "storm",
+  "sick",
+  "inch",
+  "locked",
+  "push",
+  "knocked",
+  "hello",
+  "monster",
+  "you",
+  "never",
+  "two",
+  "three",
+  "street",
+  "soup",
+  "bench",
+  "goal",
+  "other",
+  "second",
+  "cried"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "dad": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#2f8f83",
+   "top": "",
+   "jacket": "#e9dcc0",
+   "pants": "#3d4f7a",
+   "shoes": "#7a4a2f",
+   "hair": "short",
+   "hairColor": "#3a2214",
+   "beard": "#3a2214",
+   "persona": "sweet",
+   "acc": [
+    "belt"
+   ],
+   "accColor": "#7a4a2f"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "kid2": {
+   "kind": "kid",
+   "skin": "fair",
+   "shirt": "#4a8af0",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#7a4a9a",
+   "jeans": true,
+   "shoes": "#ffd34d",
+   "hair": "fringe",
+   "hairColor": "#c9762e",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#e8402f",
+   "print": "lightning",
+   "printColor": "#ffffff"
+  },
+  "dad2": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d86a3a",
+   "top": "",
+   "jacket": "#7a5ad0",
+   "pants": "#3a5a4a",
+   "shoes": "#7a4a2f",
+   "hair": "short",
+   "hairColor": "#c9762e",
+   "beard": "#c9762e",
+   "persona": "sweet",
+   "acc": [
+    "belt"
+   ],
+   "accColor": "#7a4a2f"
+  },
+  "mom2": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#f0a04a",
+   "top": "dress",
+   "pants": "#f0a04a",
+   "shoes": "#7a4a2f",
+   "hair": "long",
+   "hairColor": "#c9762e",
+   "persona": "sweet",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#ffffff",
+   "cardigan": "#fff1dc"
+  }
+ },
+ "places": {
+  "day": {
+   "kind": "suburb",
+   "extras": 0,
+   "seed": 40
+  },
+  "night": {
+   "kind": "suburb",
+   "time": "night",
+   "extras": 0,
+   "seed": 40
+  },
+  "stage": {
+   "kind": "hall",
+   "windows": false,
+   "wall": "#5b6a94"
+  },
+  "dusk": {
+   "kind": "suburb",
+   "time": "dusk",
+   "extras": 0,
+   "seed": 40
+  },
+  "other": {
+   "kind": "suburb",
+   "extras": 0,
+   "seed": 77
+  },
+  "onight": {
+   "kind": "suburb",
+   "time": "night",
+   "extras": 0,
+   "seed": 77
+  },
+  "far": {
+   "kind": "suburb",
+   "time": "dusk",
+   "extras": 0,
+   "seed": 40
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, my dad's job is to hold a door shut.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad"
+     ],
+     "face": "determined",
+     "do": "droop",
+     "place": "day",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "thump": [
+        0.9,
+        1.25
+       ]
+      }
+     ],
+     "frame": 0.72,
+     "look": [
+      0,
+      0.3
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "hold",
+     "who": [
+      "dad"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "determined"
+      ],
+      [
+       0.55,
+       "shock"
+      ]
+     ],
+     "do": "droop",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "thump": [
+        0.5,
+        0.85,
+        1.2
+       ]
+      }
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.5,
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "It's just a door, with nothing behind it, and he's been leaning on it for nine years.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad"
+     ],
+     "face": "bored",
+     "do": "droop",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "orbit": 72,
+     "frame": 0.8,
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "nothing",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "do": "shrug",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -3.6
+      ]
+     },
+     "orbit": 180,
+     "frame": 0.62,
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "leaning",
+     "who": [
+      "dad"
+     ],
+     "face": "bored",
+     "do": "droop",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "label": "9 YEARS",
+     "labelColor": "#ffd21f",
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "He eats there and he sleeps there, because the one time he got up to stretch, it started to open.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "dad"
+     ],
+     "face": "happy",
+     "do": "eat",
+     "hold": {
+      "thing": "sandwich",
+      "scale": 0.5
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "sleeps",
+     "who": [
+      "dad"
+     ],
+     "face": "sleep",
+     "do": "sleep",
+     "place": "night",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "zzz",
+       "at": [
+        0.9,
+        0.9
+       ],
+       "fixed": true,
+       "y": 3.6
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.1
+      ]
+     },
+     "frame": 0.58,
+     "look": [
+      0,
+      -1.3
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "stretch",
+     "who": [
+      "dad"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       1.0,
+       "shock"
+      ]
+     ],
+     "do": "handsup",
+     "place": "day",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        0,
+        24
+       ],
+       "openAt": 0.55,
+       "openOver": 0.8,
+       "light": "#1b2238"
+      }
+     ],
+     "pos": {
+      "dad": [
+       1.1,
+       2.2
+      ]
+     },
+     "gesture": false,
+     "frame": 0.68,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So when I was a tree in the school play, he had to watch it over the phone. He still cried.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "openarms",
+     "place": "stage",
+     "has": [
+      {
+       "thing": "stage",
+       "at": [
+        0,
+        -3
+       ],
+       "fixed": true,
+       "w": 10
+      },
+      {
+       "thing": "treesuit",
+       "at": [
+        0,
+        -1.7
+       ],
+       "fixed": true,
+       "y": 0.8,
+       "scale": 0.78
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.55
+      ]
+     },
+     "y": {
+      "me": 0.8
+     },
+     "frame": 0.72,
+     "look": [
+      0,
+      -0.3
+     ],
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "phone",
+     "thing": {
+      "thing": "phone",
+      "text": "DAD",
+      "bg": "#2fae62"
+     },
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "cried",
+     "who": [
+      "dad"
+     ],
+     "face": "cry",
+     "do": "cry",
+     "place": "day",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I used to ask him what was on the other side. He'd say, I don't know, buddy, but it pushes back.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad",
+      "me"
+     ],
+     "face": {
+      "dad": "smile",
+      "me": "happy"
+     },
+     "do": "droop",
+     "acts": {
+      "me": "sit"
+     },
+     "place": "dusk",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "box",
+       "at": [
+        1.75,
+        0.7
+       ],
+       "fixed": true,
+       "scale": 0.55
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ],
+      "me": [
+       1.75,
+       0.75
+      ]
+     },
+     "turn": {
+      "me": -30,
+      "dad": 10
+     },
+     "y": {
+      "me": 0.35
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "frame": 0.68,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "other",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "gesture": false,
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       1.75,
+       0.9
+      ]
+     },
+     "turn": {
+      "me": -25
+     },
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "know",
+     "who": [
+      "dad"
+     ],
+     "face": "bored",
+     "do": "shrug",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "pushes",
+     "who": [
+      "dad"
+     ],
+     "face": "worried",
+     "gesture": false,
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "thump": [
+        0.35
+       ]
+      }
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.35,
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "And it did. Every night at nine, something shoved that door, and my dad shoved it right back.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": {
+      "thing": "timeclock",
+      "time": [
+       8.93,
+       9.0
+      ]
+     },
+     "place": "night",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "something",
+     "who": [
+      "dad"
+     ],
+     "face": "shock",
+     "do": "push",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        0,
+        13
+       ],
+       "openOver": 0.2,
+       "thump": [
+        0.02,
+        0.5
+       ],
+       "light": "#0a0d1c"
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       1.15
+      ]
+     },
+     "turn": {
+      "dad": 180
+     },
+     "move": {
+      "dad": [
+       0,
+       0.5,
+       0,
+       1.25,
+       0.25
+      ]
+     },
+     "orbit": 38,
+     "frame": 0.66,
+     "sfx": "hit",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "dad",
+     "who": [
+      "dad"
+     ],
+     "face": "determined",
+     "do": "push",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        13,
+        0
+       ],
+       "openAt": 0.25,
+       "openOver": 0.35,
+       "light": "#0a0d1c"
+      }
+     ],
+     "move": {
+      "dad": [
+       0,
+       1.25,
+       0,
+       0.5,
+       0.45,
+       0.15
+      ]
+     },
+     "turn": {
+      "dad": 180
+     },
+     "orbit": -42,
+     "frame": 0.66,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then one night, in a storm, I brought him his dinner, and he was shaking. He was really sick.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad"
+     ],
+     "face": "worried",
+     "do": "shiver",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "rain",
+      "flash"
+     ],
+     "frame": 0.8,
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "brought",
+     "who": [
+      "me"
+     ],
+     "face": "worried",
+     "hold": {
+      "thing": "lunchbox",
+      "scale": 0.7
+     },
+     "fx": [
+      "rain"
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "shaking",
+     "who": [
+      "dad"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       0.7,
+       "sad"
+      ]
+     ],
+     "do": "shiver",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "rain"
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "sick",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "fx": [
+      "rain"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I told him to come home. He said he couldn't, because if he let go, it would get me.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "dad"
+     ],
+     "face": {
+      "me": "worried",
+      "dad": "sad"
+     },
+     "do": "grab",
+     "acts": {
+      "dad": "shiver"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.75,
+       1.0
+      ],
+      "dad": [
+       0.25,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "turn": {
+      "me": 60,
+      "dad": -15
+     },
+     "fx": [
+      "rain"
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "couldn't",
+     "who": [
+      "dad"
+     ],
+     "face": "sad",
+     "do": "no",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "rain"
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "get",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "droop",
+     "fx": [
+      "rain"
+     ],
+     "push": 0.16,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "But he couldn't stand up anymore. He slid down into the mud, and the door opened an inch.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "dad"
+     ],
+     "face": "worried",
+     "do": "shiver",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "rain"
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "slid",
+     "who": [
+      "dad"
+     ],
+     "face": "sleep",
+     "do": "sleep",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.1
+      ]
+     },
+     "y": {
+      "dad": [
+       1.1,
+       0,
+       0.6
+      ]
+     },
+     "fx": [
+      "rain"
+     ],
+     "frame": 0.58,
+     "look": [
+      0,
+      -1.3
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.5,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "door",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "do": "scared",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        0,
+        20
+       ],
+       "openAt": 0.3,
+       "openOver": 0.9,
+       "light": "#05060c"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.9,
+       1.5
+      ]
+     },
+     "turn": {
+      "me": 125
+     },
+     "orbit": 24,
+     "frame": 0.8,
+     "look": [
+      1.1,
+      0.2
+     ],
+     "vignette": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I yelled for help, but everybody on our street just locked their windows.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "yell",
+     "do": "shout",
+     "pos": {
+      "me": [
+       0,
+       2
+      ]
+     },
+     "fx": [
+      "rain"
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "everybody",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "pos": {
+      "me": [
+       0,
+       1
+      ]
+     },
+     "turn": {
+      "me": 180
+     },
+     "lightsOut": 1.3,
+     "fx": [
+      "rain"
+     ],
+     "frame": 1.05,
+     "look": [
+      0,
+      2.2
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "locked",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "pos": {
+      "me": [
+       0,
+       2
+      ]
+     },
+     "dark": true,
+     "fx": [
+      "rain"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So I put my back against the door, the way he always did, and I pushed as hard as I could.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "droop",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        20,
+        0
+       ],
+       "openAt": 0.7,
+       "openOver": 0.4,
+       "light": "#05060c"
+      }
+     ],
+     "move": {
+      "me": [
+       1.8,
+       2.4,
+       0,
+       0.25,
+       0.7
+      ]
+     },
+     "lean": {
+      "me": [
+       -10,
+       0
+      ]
+     },
+     "dark": true,
+     "fx": [
+      "rain"
+     ],
+     "frame": 0.62,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "always",
+     "who": [
+      "me",
+      "dad"
+     ],
+     "face": {
+      "me": "determined",
+      "dad": "sleep"
+     },
+     "do": "droop",
+     "acts": {
+      "dad": "sleep"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       0.25
+      ],
+      "dad": [
+       2.6,
+       0.3
+      ]
+     },
+     "lean": {
+      "me": [
+       -10,
+       0
+      ]
+     },
+     "turn": {
+      "dad": -15
+     },
+     "dark": true,
+     "fx": [
+      "rain"
+     ],
+     "frame": 0.66,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "pushed",
+     "who": [
+      "me"
+     ],
+     "face": "mad",
+     "do": "fists",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "dark": true,
+     "fx": [
+      "rain"
+     ],
+     "pos": {
+      "me": [
+       0,
+       0.25
+      ]
+     },
+     "lean": {
+      "me": [
+       -10,
+       0
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I waited for it to push back. But this time, it knocked.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "shiver",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "dark": true,
+     "pos": {
+      "me": [
+       0,
+       0.25
+      ]
+     },
+     "lean": {
+      "me": [
+       -10,
+       0
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "knocked",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "scared"
+      ],
+      [
+       0.55,
+       "confused"
+      ]
+     ],
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "thump": [
+        0.05,
+        0.3,
+        0.55
+       ]
+      }
+     ],
+     "dark": true,
+     "sfx": "hit",
+     "gesture": false,
+     "pos": {
+      "me": [
+       0,
+       0.25
+      ]
+     },
+     "lean": {
+      "me": [
+       -10,
+       0
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Hello? Are you new?",
+   "speaker": "kid2",
+   "pause": 0.25,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        0,
+        20
+       ],
+       "openOver": 0.5,
+       "light": "#ffdf8a"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.7,
+       1.4
+      ]
+     },
+     "turn": {
+      "me": 115
+     },
+     "orbit": 24,
+     "dark": true,
+     "frame": 0.74,
+     "look": [
+      1.1,
+      0
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "It was a kid. I asked him if he was the monster, and he said, no, I thought you were.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "kid2"
+     ],
+     "face": "nervous",
+     "place": "onight",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "light": "#1b2238"
+      }
+     ],
+     "gesture": false,
+     "pos": {
+      "kid2": [
+       0,
+       0.6
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "asked",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "place": "night",
+     "dark": true,
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       0.6
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "thought",
+     "who": [
+      "kid2"
+     ],
+     "face": "scared",
+     "do": "point",
+     "place": "onight",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "kid2": [
+       0,
+       0.6
+      ]
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "He said his dad had been holding this door shut for nine years, and tonight he got too sick to stand.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad2"
+     ],
+     "face": "determined",
+     "do": "droop",
+     "place": "other",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad2": [
+       0,
+       0.42
+      ]
+     },
+     "lean": {
+      "dad2": [
+       -9,
+       0
+      ]
+     },
+     "frame": 0.68,
+     "label": "9 YEARS",
+     "labelColor": "#ffd21f",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "tonight",
+     "who": [
+      "dad2",
+      "kid2"
+     ],
+     "face": {
+      "dad2": "sleep",
+      "kid2": "worried"
+     },
+     "do": "sleep",
+     "acts": {
+      "kid2": "wring"
+     },
+     "place": "onight",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad2": [
+       0,
+       0.1
+      ],
+      "kid2": [
+       -1.9,
+       0.9
+      ]
+     },
+     "turn": {
+      "kid2": 40
+     },
+     "fx": [
+      "rain"
+     ],
+     "frame": 0.62,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I said, holding it shut from what?",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "gesture": false,
+     "place": "night",
+     "dark": true,
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       0.6
+      ]
+     },
+     "push": 0.14,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "He was quiet for a second. Then he said, from you.",
+   "pause": 0.5,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "kid2"
+     ],
+     "face": "nervous",
+     "do": "wring",
+     "place": "onight",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "kid2": [
+       0,
+       0.6
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "face",
+     "on": "from",
+     "who": [
+      "kid2"
+     ],
+     "face": "sad",
+     "pos": {
+      "kid2": [
+       0,
+       0.6
+      ]
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "And that's when I got it. Every time my dad pushed, his dad pushed back.",
+   "shots": [
+    {
+     "cam": "face",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "confused"
+      ],
+      [
+       0.8,
+       "shock"
+      ]
+     ],
+     "place": "night",
+     "dark": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "every",
+     "who": [
+      "dad",
+      "dad2"
+     ],
+     "face": {
+      "dad": "determined",
+      "dad2": "determined"
+     },
+     "do": "droop",
+     "acts": {
+      "dad2": "droop"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "thump": [
+        0.3,
+        0.8,
+        1.3,
+        1.8
+       ]
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.42
+      ],
+      "dad2": [
+       0,
+       -3.3
+      ]
+     },
+     "turn": {
+      "dad2": 180
+     },
+     "lean": {
+      "dad": [
+       -9,
+       0
+      ],
+      "dad2": [
+       -9,
+       0
+      ]
+     },
+     "orbit": 90,
+     "frame": 0.74,
+     "look": [
+      0,
+      -0.2,
+      -0.85
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.3,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "There was never any monster. Just two dads, trying to keep their kids safe.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad",
+      "dad2"
+     ],
+     "face": {
+      "dad": "sleep",
+      "dad2": "sleep"
+     },
+     "do": "sleep",
+     "acts": {
+      "dad2": "sleep"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "dad": [
+       0,
+       0.1
+      ],
+      "dad2": [
+       0,
+       -3.0
+      ]
+     },
+     "turn": {
+      "dad2": 180
+     },
+     "orbit": 90,
+     "frame": 0.72,
+     "look": [
+      0,
+      -0.9,
+      -0.6
+     ],
+     "push": 0.15,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "trying",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "pos": {
+      "me": [
+       0,
+       1
+      ]
+     },
+     "dark": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So we counted to three, and let go.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "kid2"
+     ],
+     "face": {
+      "me": "determined",
+      "kid2": "determined"
+     },
+     "do": "push",
+     "acts": {
+      "kid2": "push"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       0.7
+      ],
+      "kid2": [
+       0,
+       -3.6
+      ]
+     },
+     "turn": {
+      "me": 180,
+      "kid2": 0
+     },
+     "orbit": 90,
+     "frame": 0.68,
+     "look": [
+      0,
+      -0.7,
+      -1.1
+     ],
+     "labelSeq": [
+      [
+       0,
+       "1"
+      ],
+      [
+       0.4,
+       "2"
+      ],
+      [
+       0.75,
+       "3"
+      ]
+     ],
+     "label": "3",
+     "labelColor": "#ffd21f",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "let",
+     "who": [
+      "me",
+      "kid2"
+     ],
+     "face": {
+      "me": "worried",
+      "kid2": "worried"
+     },
+     "do": "shrug",
+     "acts": {
+      "kid2": "shrug"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       1.0
+      ],
+      "kid2": [
+       0,
+       -3.9
+      ]
+     },
+     "turn": {
+      "me": 180,
+      "kid2": 0
+     },
+     "orbit": 90,
+     "frame": 0.78,
+     "look": [
+      0,
+      -0.3,
+      -1.45
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "The door swung open, and there was a street just like mine, and a kid just like me.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "droop",
+     "place": "night",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": [
+        0,
+        105
+       ],
+       "openOver": 1.0,
+       "light": "#ffe9a8"
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       2.3
+      ]
+     },
+     "turn": {
+      "me": 180
+     },
+     "frame": 0.66,
+     "look": [
+      0,
+      0.6
+     ],
+     "fx": [
+      "flash"
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "street",
+     "who": [
+      "kid2"
+     ],
+     "face": "smile",
+     "do": "wave",
+     "place": "other",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": 105
+      }
+     ],
+     "pos": {
+      "kid2": [
+       0,
+       0.3
+      ]
+     },
+     "frame": 0.75,
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "kid",
+     "who": [
+      "me",
+      "kid2"
+     ],
+     "face": {
+      "me": "happy",
+      "kid2": "happy"
+     },
+     "do": "wave",
+     "acts": {
+      "kid2": "wave"
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "His mom brought soup, my grandma brought blankets, and by morning, both our dads were asleep on the same bench.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mom2"
+     ],
+     "face": "happy",
+     "hold": {
+      "thing": "cereal",
+      "color": "#e8402f",
+      "scale": 0.7
+     },
+     "place": "dusk",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": 105
+      }
+     ],
+     "pos": {
+      "mom2": [
+       0,
+       0.6
+      ]
+     },
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "grandma",
+     "who": [
+      "grandma"
+     ],
+     "face": "happy",
+     "hold": {
+      "thing": "gift",
+      "color": "#4a86dc",
+      "scale": 0.7
+     },
+     "pos": {
+      "grandma": [
+       0,
+       0.6
+      ]
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": 105
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "morning",
+     "who": [
+      "dad",
+      "dad2"
+     ],
+     "face": {
+      "dad": "sleep",
+      "dad2": "sleep"
+     },
+     "do": "sleep",
+     "acts": {
+      "dad2": "sleep"
+     },
+     "place": "day",
+     "has": [
+      {
+       "thing": "bench",
+       "at": [
+        0,
+        -0.6
+       ],
+       "fixed": true,
+       "w": 7
+      },
+      {
+       "thing": "blanket",
+       "at": [
+        0,
+        0.55
+       ],
+       "fixed": true,
+       "y": 2.15,
+       "w": 5.4
+      },
+      {
+       "thing": "zzz",
+       "at": [
+        0.4,
+        0.2
+       ],
+       "fixed": true,
+       "y": 5
+      }
+     ],
+     "pos": {
+      "dad": [
+       -1.25,
+       -0.5
+      ],
+      "dad2": [
+       1.25,
+       -0.5
+      ]
+     },
+     "y": {
+      "dad": 1.0,
+      "dad2": 1.0
+     },
+     "turn": {
+      "dad": 8,
+      "dad2": -8
+     },
+     "lean": {
+      "dad": [
+       0,
+       -4
+      ],
+      "dad2": [
+       0,
+       4
+      ]
+     },
+     "frame": 0.6,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Nobody holds the door anymore. We use it as a soccer goal.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "dad"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": 105
+      }
+     ],
+     "pos": {
+      "dad": [
+       2.9,
+       0.4
+      ]
+     },
+     "frame": 0.72,
+     "look": [
+      -1.3,
+      0
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "use",
+     "who": [
+      "me",
+      "kid2"
+     ],
+     "face": {
+      "me": "determined",
+      "kid2": "thrilled"
+     },
+     "do": "kick",
+     "acts": {
+      "kid2": "openarms"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -1.45
+       ],
+       "fixed": true,
+       "open": 105
+      },
+      {
+       "thing": "ball",
+       "at": [
+        -0.3,
+        1.6
+       ],
+       "to": [
+        0,
+        -6
+       ],
+       "toY": 1.4,
+       "over": 0.9,
+       "delay": 0.25,
+       "roll": 8,
+       "color": "#ffffff",
+       "scale": 0.7,
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -0.7,
+       2.3
+      ],
+      "kid2": [
+       0,
+       -2.6
+      ]
+     },
+     "turn": {
+      "me": 175,
+      "kid2": 0
+     },
+     "frame": 0.8,
+     "look": [
+      0,
+      0.4
+     ],
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "goal",
+     "who": [
+      "me",
+      "kid2"
+     ],
+     "face": {
+      "me": "laugh",
+      "kid2": "laugh"
+     },
+     "do": "cheer",
+     "acts": {
+      "kid2": "cheer"
+     },
+     "fx": [
+      "confetti"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "And when I was a tree again this year, my dad was in the front row. He cried even harder in person.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "happy",
+     "do": "openarms",
+     "place": "stage",
+     "has": [
+      {
+       "thing": "stage",
+       "at": [
+        0,
+        -3
+       ],
+       "fixed": true,
+       "w": 10
+      },
+      {
+       "thing": "treesuit",
+       "at": [
+        0,
+        -1.7
+       ],
+       "fixed": true,
+       "y": 0.8,
+       "scale": 0.78
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.55
+      ]
+     },
+     "y": {
+      "me": 0.8
+     },
+     "frame": 0.72,
+     "look": [
+      0,
+      -0.3
+     ],
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "dad",
+     "who": [
+      "dad",
+      "dad2"
+     ],
+     "face": {
+      "dad": "happy",
+      "dad2": "happy"
+     },
+     "do": "clap",
+     "acts": {
+      "dad2": "clap"
+     },
+     "crowd": 18,
+     "extrasDo": "clap",
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "cried",
+     "who": [
+      "dad",
+      "dad2"
+     ],
+     "face": {
+      "dad": "cry",
+      "dad2": "cry"
+     },
+     "do": "cry",
+     "acts": {
+      "dad2": "cry"
+     },
+     "crowd": 18,
+     "extrasDo": "clap",
+     "extrasFace": "smile",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "On the way home, the other kid said, so who's holding the other one?",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "kid2",
+      "me"
+     ],
+     "face": {
+      "kid2": "happy",
+      "me": "laugh"
+     },
+     "do": "talk",
+     "place": "dusk",
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "who's",
+     "who": [
+      "kid2"
+     ],
+     "face": "confused",
+     "do": "point",
+     "toward": "right",
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "other",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "laugh"
+      ],
+      [
+       0.35,
+       "shock"
+      ]
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I said, what other one?",
+   "pause": 0.35,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "kid2"
+     ],
+     "face": {
+      "me": "scared",
+      "kid2": "scared"
+     },
+     "do": "droop",
+     "acts": {
+      "kid2": "droop"
+     },
+     "has": [
+      {
+       "thing": "freedoor",
+       "at": [
+        0,
+        -9
+       ],
+       "fixed": true,
+       "scale": 1.5,
+       "color": "#3a2a5a",
+       "thump": [
+        0.25,
+        0.6,
+        1.0,
+        1.5,
+        1.9
+       ]
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.6,
+       1.5
+      ],
+      "kid2": [
+       1.5,
+       1.7
+      ]
+     },
+     "turn": {
+      "me": 170,
+      "kid2": 190
+     },
+     "frame": 0.85,
+     "look": [
+      0,
+      0.8
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.25,
+     "fx": [
+      "shake"
+     ],
+     "mood": "night",
+     "extras": false
+    }
+   ]
+  }
+ ],
+ "look": "clean"
+}
