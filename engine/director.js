@@ -175,6 +175,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
     let target, frameH, camY, camX = 0, fov = 30, dist, tilt = 0;
     let mx = main ? main.C.root.position.x : O.x, mz = main ? main.C.root.position.z : O.z;
     if (main?.act === 'belly' && ['close', 'face', 'medium'].includes(cam)) { main.C.root.updateMatrixWorld(true); const v = new THREE.Vector3(); main.C.P.head.getWorldPosition(v); mx = v.x; mz = v.z; } // lying down: the head is far from the feet
+    else if (main && ['close', 'face'].includes(cam)) { main.C.root.updateMatrixWorld(true); mx = main.C.P.head.getWorldPosition(new THREE.Vector3()).x; } // weight on one leg tips the head sideways: keep it centred
     const s0 = main ? traitsAt(main.name, s.start + 0.07).st : null, s1 = main ? traitsAt(main.name, s.end - 0.001).st : null;
     const fol = ease((te - 0.75) / 0.5), fsz = main ? (s1.size < s0.size ? s0.size + (s1.size - s0.size) * fol : Math.max(s0.size, s1.size)) : 1, fneck = main ? Math.max(s0.neck, s1.neck) : 0;
     const SITL = { sit: -1.1, sleep: -1.1 }, poseDrop = (c) => (SITL[c.act] || 0) * c.C.scaleK; // sitting lowers the head: frame where it really is

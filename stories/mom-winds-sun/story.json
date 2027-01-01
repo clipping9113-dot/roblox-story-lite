@@ -1680,10 +1680,6 @@
      "turn": {
       "me": 0
      },
-     "look": [
-      -0.33,
-      0
-     ],
      "gesture": false,
      "extras": false
     }
@@ -2491,7 +2487,7 @@
       0.33,
       0.36
      ],
-     "push": 0.12,
+     "frame": 1.2,
      "gesture": false,
      "extras": false
     },
