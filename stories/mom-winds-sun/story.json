@@ -1,1 +1,2891 @@
-{"title": "In This Town, My Mom Winds Up the Sun", "narrator": "me", "lines": [{"say": "In this town, my mom winds up the sun."}, {"say": "Every morning at five, she goes up to a shed on the hill, and she turns a big crank two hundred times, until it's day."}, {"say": "If she sneezes, we get Tuesday twice. And if she's mad at my dad, it stays noon until he says sorry."}, {"say": "But most days she gets it right, so nobody ever thinks about it."}, {"say": "I didn't either. I'd eat my breakfast in the sunshine, and she'd be asleep in her chair right across from me."}, {"say": "Then one night it snowed, and I heard her fall on the front steps."}, {"say": "Her arm was broken, and she was still trying to get her boot on, because the sun was going to be late."}, {"say": "So I told her to stay there, and I ran up the hill to do it myself."}, {"say": "The crank was bigger than me. I hung on it with my whole body, and the sun came up about an inch."}, {"say": "Then my hands slipped, and it went right back down."}, {"say": "I kept trying. But six o'clock came, and then seven, and it was still night, and it was getting colder."}, {"say": "Then I saw flashlights coming up the hill. The whole town was there, and the mayor said, where's your mother?"}, {"say": "I said, she's hurt. She's come up here every day for eleven years, and nobody ever said thank you."}, {"say": "And then I realized I hadn't either."}, {"say": "Nobody knew what to say. So the baker just put down his flashlight, and took the crank."}, {"say": "He did one turn, and the coach did the next one, and they lined up down the hill, two hundred people for two hundred turns."}, {"say": "And while I was watching them, I noticed something. There's no window. The crank faces a wall."}, {"say": "My mom had made four thousand sunrises, and she'd never seen one."}, {"say": "So I ran home, put her on my sled, and pulled her up the other side of the hill, where you can see everything."}, {"say": "The sky went pink, and then orange, and then the whole town turned gold."}, {"say": "She didn't say anything for a long time. Then she said, it does that every day?"}, {"say": "I said, no. You do that every day."}, {"say": "Now everybody takes a turn, so my mom gets to sleep in. But she gets up anyway, just to watch."}, {"say": "Then yesterday, it was the mayor's turn, and he wound it the wrong way."}, {"say": "So now it's yesterday again, and guess who had to go fix it."}]}
+{
+ "title": "In this town, my mom winds up the sun",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "mom",
+  "winds",
+  "sun",
+  "morning",
+  "five",
+  "crank",
+  "hundred",
+  "day",
+  "tuesday",
+  "noon",
+  "sorry",
+  "nobody",
+  "breakfast",
+  "asleep",
+  "snowed",
+  "fall",
+  "broken",
+  "boot",
+  "late",
+  "hill",
+  "inch",
+  "slipped",
+  "night",
+  "seven",
+  "colder",
+  "flashlights",
+  "mayor",
+  "mother",
+  "hurt",
+  "thank",
+  "either",
+  "baker",
+  "took",
+  "turn",
+  "window",
+  "wall",
+  "thousand",
+  "never",
+  "sled",
+  "pink",
+  "orange",
+  "gold",
+  "every",
+  "you",
+  "sleep",
+  "watch",
+  "wrong",
+  "yesterday",
+  "fix"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "mom": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#e8b93a",
+   "top": "overalls",
+   "bib": "#4a6fb0",
+   "pants": "#4a6fb0",
+   "shoes": "#7a4a2f",
+   "hair": "ponytail",
+   "hairColor": "#3a2214",
+   "persona": "sweet",
+   "acc": [
+    "scarf"
+   ],
+   "accColor": "#e8503f"
+  },
+  "dad": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#2f8f83",
+   "top": "",
+   "jacket": "#e9dcc0",
+   "pants": "#3d4f7a",
+   "shoes": "#7a4a2f",
+   "hair": "short",
+   "hairColor": "#3a2214",
+   "beard": "#3a2214",
+   "persona": "sweet",
+   "acc": [
+    "belt"
+   ],
+   "accColor": "#7a4a2f"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "baker": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [
+    "moustache"
+   ],
+   "accColor": "#1c1210"
+  },
+  "coach": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d8342c",
+   "top": "jersey",
+   "number": "1",
+   "pants": "#22252e",
+   "shoes": "#ffffff",
+   "hair": "short",
+   "hairColor": "#d9a441",
+   "persona": "smug",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#c9ccd3",
+   "hat": "cap",
+   "hatColor": "#d8342c"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  }
+ },
+ "places": {
+  "hill": {
+   "kind": "hilltop",
+   "sky": "live",
+   "sunX": 45,
+   "sunRange": 330
+  },
+  "snow": {
+   "kind": "hilltop",
+   "sky": "live",
+   "snow": true,
+   "sunX": 45,
+   "sunRange": 330
+  },
+  "view": {
+   "kind": "hilltop",
+   "sky": "live",
+   "snow": true,
+   "sunX": 0,
+   "sunLow": -60
+  },
+  "yard": {
+   "kind": "suburb",
+   "extras": 0
+  },
+  "kit": {
+   "kind": "kitchen"
+  },
+  "bed": {
+   "kind": "bedroom",
+   "time": "night"
+  },
+  "sn": {
+   "kind": "suburb",
+   "time": "night",
+   "snow": true,
+   "extras": 0
+  },
+  "sd": {
+   "kind": "suburb",
+   "snow": true,
+   "extras": 0
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, my mom winds up the sun.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.6
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "extras": false,
+     "place": "hill",
+     "sun": [
+      0,
+      0.34
+     ],
+     "sunSteps": 5,
+     "sunOver": 2.0,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "sun",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.6
+      }
+     ],
+     "extras": false,
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "Every morning at five, she goes up to a shed on the hill, and she turns a big crank two hundred times, until it's day.",
+   "shots": [
+    {
+     "cam": "insert",
+     "sun": 0,
+     "thing": {
+      "thing": "timeclock",
+      "time": 5
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "goes",
+     "who": [
+      "mom"
+     ],
+     "face": "sleep",
+     "do": "walk",
+     "move": {
+      "mom": [
+       4.6,
+       1.6,
+       1.0,
+       0.8,
+       2
+      ]
+     },
+     "turn": {
+      "mom": -75
+     },
+     "moveEase": false,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0
+      }
+     ],
+     "frame": 0.9,
+     "look": [
+      0,
+      0.6
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "turns",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 1.1
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "frame": 0.6,
+     "look": [
+      -0.6,
+      0.3
+     ],
+     "sun": [
+      0,
+      0.3
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "until",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 1.1
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "extras": false,
+     "sun": [
+      0.3,
+      0.75
+     ],
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "If she sneezes, we get Tuesday twice. And if she's mad at my dad, it stays noon until he says sorry.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mom"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.45,
+       "shock"
+      ]
+     ],
+     "do": "headhold",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "sun": [
+      0.7,
+      0.1
+     ],
+     "sunAt": 0.45,
+     "sunOver": 0.25,
+     "sfx": "hit",
+     "sfxAt": 0.45,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "tuesday",
+     "sun": 0.7,
+     "thing": {
+      "thing": "calendar",
+      "text": "TUE",
+      "text2": "TUE",
+      "flipAt": 0.5
+     }
+    },
+    {
+     "cam": "medium",
+     "on": "mad",
+     "who": [
+      "mom"
+     ],
+     "face": "mad",
+     "do": "crossed",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "noon",
+     "who": [
+      "dad"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.6,
+       "sad"
+      ]
+     ],
+     "do": "hold",
+     "place": "yard",
+     "hold": {
+      "thing": "card",
+      "text": "SORRY",
+      "scale": 0.52
+     },
+     "set": {
+      "dad": {
+       "red": 1
+      }
+     },
+     "instant": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "But most days she gets it right, so nobody ever thinks about it.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mailman",
+      "teacher",
+      "grandma"
+     ],
+     "face": {
+      "mailman": "happy",
+      "teacher": "smile",
+      "grandma": "happy"
+     },
+     "do": "walk",
+     "pos": {
+      "mailman": [
+       -1.9,
+       0.4
+      ],
+      "teacher": [
+       0.1,
+       -1.3
+      ],
+      "grandma": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "teacher": "walk",
+      "grandma": "walk"
+     },
+     "place": "yard",
+     "move": {
+      "mailman": [
+       -4,
+       1.5,
+       1.5,
+       1.5,
+       3
+      ],
+      "teacher": [
+       3.4,
+       0.4,
+       -2.2,
+       0.4,
+       3
+      ],
+      "grandma": [
+       1.4,
+       -0.8,
+       2.6,
+       -0.8,
+       3
+      ]
+     },
+     "turn": {
+      "mailman": 70,
+      "teacher": -70,
+      "grandma": 50
+     },
+     "moveEase": false,
+     "frame": 0.9,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "baker"
+     ],
+     "face": "bored",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I didn't either. I'd eat my breakfast in the sunshine, and she'd be asleep in her chair right across from me.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "happy",
+     "do": "hold",
+     "place": "kit",
+     "hold": {
+      "thing": "cereal",
+      "scale": 0.7
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "she'd",
+     "who": [
+      "me",
+      "mom"
+     ],
+     "face": {
+      "me": "happy",
+      "mom": "sleep"
+     },
+     "do": "eat",
+     "acts": {
+      "mom": "sleep"
+     },
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        1.9,
+        0.2
+       ],
+       "fixed": true,
+       "ry": -0.6
+      },
+      {
+       "thing": "teatable",
+       "at": [
+        -0.1,
+        0.5
+       ],
+       "fixed": true,
+       "nopot": true,
+       "cups": []
+      },
+      {
+       "thing": "cereal",
+       "at": [
+        -0.5,
+        0.7
+       ],
+       "fixed": true,
+       "y": 2.4,
+       "scale": 0.6
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.9,
+       0.2
+      ],
+      "mom": [
+       1.9,
+       0.3
+      ]
+     },
+     "turn": {
+      "me": 35,
+      "mom": -30
+     },
+     "y": {
+      "mom": 0.3
+     },
+     "frame": 0.8,
+     "look": [
+      0,
+      -0.1
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "asleep",
+     "who": [
+      "mom"
+     ],
+     "face": "sleep",
+     "label": "ZZZ",
+     "labelColor": "#ffffff",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "Then one night it snowed, and I heard her fall on the front steps.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mom"
+     ],
+     "face": "sleep",
+     "do": "walk",
+     "place": "sn",
+     "dark": true,
+     "move": {
+      "mom": [
+       0,
+       -1.5,
+       0,
+       1.5,
+       2
+      ]
+     },
+     "moveEase": false,
+     "fx": [
+      "snow"
+     ],
+     "frame": 0.85,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "fall",
+     "who": [
+      "mom"
+     ],
+     "face": "shock",
+     "do": "fall",
+     "dark": true,
+     "pos": {
+      "mom": [
+       0,
+       1.2
+      ]
+     },
+     "fx": [
+      "snow"
+     ],
+     "frame": 0.7,
+     "sfx": "hit",
+     "sfxAt": 0.35,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "front",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sleep"
+      ],
+      [
+       0.3,
+       "shock"
+      ]
+     ],
+     "place": "bed",
+     "dark": true,
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "Her arm was broken, and she was still trying to get her boot on, because the sun was going to be late.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mom"
+     ],
+     "face": "cry",
+     "do": "sit",
+     "place": "sn",
+     "dark": true,
+     "y": {
+      "mom": -0.65
+     },
+     "turn": {
+      "mom": 25
+     },
+     "has": [
+      {
+       "thing": "boot",
+       "at": [
+        -1.9,
+        1.9
+       ],
+       "fixed": true,
+       "pair": false
+      }
+     ],
+     "fx": [
+      "snow"
+     ],
+     "frame": 0.66,
+     "look": [
+      0,
+      -0.9
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "still",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "dark": true,
+     "fx": [
+      "snow"
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "boot",
+     "dark": true,
+     "thing": {
+      "thing": "boot",
+      "pair": false
+     }
+    },
+    {
+     "cam": "two",
+     "on": "late",
+     "who": [
+      "me",
+      "mom"
+     ],
+     "face": {
+      "me": "scared",
+      "mom": "nervous"
+     },
+     "do": "wring",
+     "acts": {
+      "mom": "droop"
+     },
+     "dark": true,
+     "fx": [
+      "snow"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So I told her to stay there, and I ran up the hill to do it myself.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "point",
+     "dark": true,
+     "fx": [
+      "snow"
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "ran",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "run",
+     "place": "snow",
+     "sun": 0,
+     "dark": true,
+     "move": {
+      "me": [
+       4.5,
+       7,
+       1.5,
+       1.5,
+       2
+      ]
+     },
+     "turn": {
+      "me": -150
+     },
+     "moveEase": false,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0
+      }
+     ],
+     "fx": [
+      "snow"
+     ],
+     "frame": 1.15,
+     "look": [
+      0,
+      0.6
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "myself",
+     "who": [
+      "me"
+     ],
+     "face": "nervous",
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "The crank was bigger than me. I hung on it with my whole body, and the sun came up about an inch.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "look",
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0
+      }
+     ],
+     "pos": {
+      "me": [
+       -0.7,
+       0.2
+      ]
+     },
+     "turn": {
+      "me": -80
+     },
+     "frame": 0.72,
+     "look": [
+      -0.9,
+      0.5
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "hung",
+     "who": [
+      "me"
+     ],
+     "face": "mad",
+     "do": "pull",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.12
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.5,
+       0.2
+      ]
+     },
+     "turn": {
+      "me": -90
+     },
+     "y": {
+      "me": [
+       0,
+       0.9,
+       0.3
+      ]
+     },
+     "frame": 0.72,
+     "look": [
+      -0.3,
+      0.2
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "sun",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.1
+      }
+     ],
+     "pos": {
+      "me": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "me": -90
+     },
+     "extras": false,
+     "sun": [
+      0,
+      0.13
+     ],
+     "sunSteps": 2,
+     "frame": 1.0,
+     "look": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then my hands slipped, and it went right back down.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "fall",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": -1.6
+      }
+     ],
+     "pos": {
+      "me": [
+       0.6,
+       0.4
+      ]
+     },
+     "turn": {
+      "me": -70
+     },
+     "sun": [
+      0.13,
+      0
+     ],
+     "sunAt": 0.25,
+     "sunOver": 0.6,
+     "frame": 0.8,
+     "look": [
+      -0.6,
+      0.2
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.3,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "right",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I kept trying. But six o'clock came, and then seven, and it was still night, and it was getting colder.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "mad",
+     "do": "crank",
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.05
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.4,
+       0.0
+      ]
+     },
+     "turn": {
+      "me": -90
+     },
+     "frame": 0.72,
+     "look": [
+      -0.3,
+      0.2
+     ],
+     "fx": [
+      "snow"
+     ],
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "six",
+     "thing": {
+      "thing": "timeclock",
+      "time": [
+       6,
+       7
+      ]
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "still",
+     "who": [
+      "grandma",
+      "mailman"
+     ],
+     "face": "nervous",
+     "do": "shiver",
+     "acts": {
+      "mailman": "shiver"
+     },
+     "place": "sn",
+     "dark": true,
+     "fx": [
+      "snow"
+     ],
+     "frame": 0.85,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "getting",
+     "dark": true,
+     "thing": {
+      "thing": "icicle"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "colder",
+     "who": [
+      "me"
+     ],
+     "face": "cry",
+     "do": "shiver",
+     "place": "snow",
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "fx": [
+      "snow"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then I saw flashlights coming up the hill. The whole town was there, and the mayor said, where's your mother?",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.4,
+       "shock"
+      ]
+     ],
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "flashlights",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "look",
+     "dark": true,
+     "has": [
+      {
+       "thing": "lights",
+       "at": [
+        0.5,
+        -5.5
+       ],
+       "fixed": true,
+       "n": 26
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.6,
+       2.6
+      ]
+     },
+     "turn": {
+      "me": 165
+     },
+     "frame": 1.1,
+     "look": [
+      1.2,
+      0
+     ],
+     "extras": false
+    },
+    {
+     "cam": "group",
+     "on": "whole",
+     "who": [
+      "mayor",
+      "coach",
+      "baker"
+     ],
+     "face": {
+      "mayor": "mad",
+      "coach": "mad",
+      "baker": "mad"
+     },
+     "do": "crossed",
+     "pos": {
+      "mayor": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "baker": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "hips",
+      "baker": "crossed"
+     },
+     "dark": true,
+     "crowd": 28,
+     "extrasDo": "idle",
+     "extrasFace": "mad"
+    },
+    {
+     "cam": "close",
+     "on": "where's",
+     "who": [
+      "mayor"
+     ],
+     "face": "mad",
+     "dark": true,
+     "crowd": 14,
+     "extrasFace": "mad",
+     "extrasDo": "idle",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "I said, she's hurt. She's come up here every day for eleven years, and nobody ever said thank you.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "fists",
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "she's",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "place": "hill",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.8
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "sun": [
+      0.05,
+      0.4
+     ],
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ],
+     "label": "11 YEARS",
+     "labelColor": "#ffd21f",
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "nobody",
+     "who": [
+      "me"
+     ],
+     "face": "cry",
+     "place": "snow",
+     "sun": 0,
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "group",
+     "on": "thank",
+     "who": [
+      "mayor",
+      "coach",
+      "baker"
+     ],
+     "face": {
+      "mayor": "shock",
+      "coach": "sad",
+      "baker": "sad"
+     },
+     "do": "droop",
+     "pos": {
+      "mayor": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "baker": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "droop",
+      "baker": "droop"
+     },
+     "dark": true,
+     "crowd": 28,
+     "extrasDo": "droop",
+     "extrasFace": "sad"
+    }
+   ]
+  },
+  {
+   "say": "And then I realized I hadn't either.",
+   "pause": 0.45,
+   "shots": [
+    {
+     "cam": "face",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "mad"
+      ],
+      [
+       0.7,
+       "sad"
+      ]
+     ],
+     "dark": true,
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "push": 0.14,
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Nobody knew what to say. So the baker just put down his flashlight, and took the crank.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor",
+      "coach",
+      "grandma"
+     ],
+     "face": "sad",
+     "do": "look",
+     "pos": {
+      "mayor": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "grandma": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "wring",
+      "grandma": "droop"
+     },
+     "dark": true,
+     "crowd": 28,
+     "extrasDo": "droop",
+     "extrasFace": "sad",
+     "frame": 0.85
+    },
+    {
+     "cam": "medium",
+     "on": "baker",
+     "who": [
+      "baker"
+     ],
+     "face": "sad",
+     "do": "hold",
+     "dark": true,
+     "hold": {
+      "thing": "flashlight",
+      "scale": 0.9
+     },
+     "crowd": 14,
+     "extrasDo": "droop",
+     "extrasFace": "sad"
+    },
+    {
+     "cam": "wide",
+     "on": "took",
+     "who": [
+      "baker"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.5
+      }
+     ],
+     "pos": {
+      "baker": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "baker": -90
+     },
+     "extras": false,
+     "sun": [
+      0,
+      0.08
+     ],
+     "sunSteps": 1,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He did one turn, and the coach did the next one, and they lined up down the hill, two hundred people for two hundred turns.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "baker"
+     ],
+     "face": "determined",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.6
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "coach",
+     "who": [
+      "coach"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.9
+      }
+     ],
+     "pos": {
+      "coach": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "coach": -90
+     },
+     "extras": false,
+     "sun": [
+      0.08,
+      0.13
+     ],
+     "sunSteps": 1,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "lined",
+     "who": [
+      "grandma",
+      "teacher",
+      "mailman"
+     ],
+     "face": "proud",
+     "do": "fists",
+     "acts": {
+      "teacher": "clap",
+      "mailman": "fistpump"
+     },
+     "pos": {
+      "grandma": [
+       -1.7,
+       2.2
+      ],
+      "teacher": [
+       0.3,
+       1.6
+      ],
+      "mailman": [
+       2.3,
+       1.0
+      ]
+     },
+     "crowdLine": [
+      2.5,
+      -0.4,
+      9,
+      -6,
+      -35
+     ],
+     "crowd": 24,
+     "extrasDo": "clap",
+     "extrasFace": "happy",
+     "frame": 0.95
+    },
+    {
+     "cam": "wide",
+     "on": "people",
+     "who": [
+      "grandma"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 1.0
+      }
+     ],
+     "pos": {
+      "grandma": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "grandma": -90
+     },
+     "extras": false,
+     "sun": [
+      0.13,
+      0.17
+     ],
+     "sunSteps": 2,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "turns",
+     "who": [
+      "teacher"
+     ],
+     "face": "thrilled",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 1.2
+      }
+     ],
+     "pos": {
+      "teacher": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "teacher": -90
+     },
+     "extras": false,
+     "sun": [
+      0.17,
+      0.2
+     ],
+     "sunSteps": 2,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And while I was watching them, I noticed something. There's no window. The crank faces a wall.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "do": "clap",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "noticed",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "smile"
+      ],
+      [
+       0.5,
+       "confused"
+      ]
+     ],
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "there's",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "do": "look",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0
+      }
+     ],
+     "pos": {
+      "me": [
+       0.6,
+       0.9
+      ]
+     },
+     "turn": {
+      "me": -90
+     },
+     "orbit": 62,
+     "frame": 0.9,
+     "look": [
+      -2.2,
+      0.4
+     ],
+     "extras": false
+    },
+    {
+     "cam": "face",
+     "on": "wall",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "My mom had made four thousand sunrises, and she'd never seen one.",
+   "pause": 0.35,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.7
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "extras": false,
+     "place": "hill",
+     "sun": [
+      0.05,
+      0.4
+     ],
+     "label": "4,000",
+     "labelColor": "#ffd21f",
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "never",
+     "who": [
+      "mom"
+     ],
+     "face": "bored",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.7
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "sun": 0.3,
+     "frame": 0.55,
+     "look": [
+      -0.5,
+      0.2
+     ],
+     "push": 0.14,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So I ran home, put her on my sled, and pulled her up the other side of the hill, where you can see everything.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "run",
+     "place": "sn",
+     "dark": true,
+     "move": {
+      "me": [
+       3,
+       0,
+       -2.5,
+       1,
+       1.5
+      ]
+     },
+     "turn": {
+      "me": -80
+     },
+     "moveEase": false,
+     "frame": 0.85,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "sled",
+     "who": [
+      "mom",
+      "me"
+     ],
+     "face": {
+      "mom": "confused",
+      "me": "happy"
+     },
+     "do": "sit",
+     "acts": {
+      "me": "push"
+     },
+     "dark": true,
+     "has": [
+      {
+       "thing": "sled",
+       "at": [
+        0.5,
+        0.8
+       ],
+       "fixed": true,
+       "ry": 1.5708
+      },
+      {
+       "thing": "blanket",
+       "at": [
+        0.9,
+        1.75
+       ],
+       "fixed": true,
+       "y": 1.45,
+       "w": 2.2
+      }
+     ],
+     "pos": {
+      "mom": [
+       0.2,
+       0.8
+      ],
+      "me": [
+       -2.9,
+       0.8
+      ]
+     },
+     "turn": {
+      "mom": 60,
+      "me": 90
+     },
+     "y": {
+      "mom": 0.2
+     },
+     "frame": 0.8,
+     "look": [
+      0.6,
+      -0.4
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "pulled",
+     "who": [
+      "me",
+      "mom"
+     ],
+     "face": {
+      "me": "determined",
+      "mom": "shock"
+     },
+     "do": "run",
+     "acts": {
+      "mom": "sit"
+     },
+     "place": "snow",
+     "sun": 0.12,
+     "has": [
+      {
+       "thing": "sled",
+       "at": [
+        -3.2,
+        1.4
+       ],
+       "to": [
+        -0.6,
+        1.4
+       ],
+       "over": 2.2,
+       "linear": true,
+       "ry": 1.5708,
+       "fixed": true
+      }
+     ],
+     "move": {
+      "me": [
+       0.6,
+       1.4,
+       3.2,
+       1.4,
+       2.2
+      ],
+      "mom": [
+       -3.4,
+       1.4,
+       -0.8,
+       1.4,
+       2.2
+      ]
+     },
+     "moveEase": false,
+     "turn": {
+      "me": 90,
+      "mom": 75
+     },
+     "y": {
+      "mom": 0.2
+     },
+     "frame": 1.0,
+     "look": [
+      0,
+      0.2
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "The sky went pink, and then orange, and then the whole town turned gold.",
+   "pause": 0.8,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mom",
+      "me"
+     ],
+     "face": "shock",
+     "do": "idle",
+     "place": "view",
+     "pos": {
+      "mom": [
+       1.1,
+       -0.4
+      ],
+      "me": [
+       -1.1,
+       -0.2
+      ]
+     },
+     "turn": {
+      "mom": 180,
+      "me": 180
+     },
+     "sun": [
+      0.1,
+      0.17
+     ],
+     "frame": 1.0,
+     "look": [
+      0,
+      1.3
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "orange",
+     "who": [
+      "mom"
+     ],
+     "face": "shock",
+     "sun": [
+      0.17,
+      0.22
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "whole",
+     "who": [
+      "mom",
+      "me"
+     ],
+     "face": "love",
+     "do": "idle",
+     "pos": {
+      "mom": [
+       1.1,
+       -0.4
+      ],
+      "me": [
+       -1.1,
+       -0.2
+      ]
+     },
+     "turn": {
+      "mom": 180,
+      "me": 180
+     },
+     "sun": [
+      0.2,
+      0.33
+     ],
+     "frame": 1.35,
+     "look": [
+      0,
+      2.2
+     ],
+     "push": 0.12,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "She didn't say anything for a long time. Then she said, it does that every day?",
+   "shots": [
+    {
+     "cam": "face",
+     "who": [
+      "mom"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       1.1,
+       "cry"
+      ]
+     ],
+     "sun": [
+      0.33,
+      0.36
+     ],
+     "push": 0.12,
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "said",
+     "who": [
+      "mom",
+      "me"
+     ],
+     "face": {
+      "mom": "love",
+      "me": "smile"
+     },
+     "do": "look",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I said, no. You do that every day.",
+   "pause": 0.5,
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "turn": {
+      "me": 25
+     },
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "you",
+     "who": [
+      "mom",
+      "me"
+     ],
+     "face": {
+      "mom": "cry",
+      "me": "happy"
+     },
+     "do": "hug",
+     "acts": {
+      "me": "hug"
+     },
+     "turn": {
+      "mom": -50,
+      "me": 50
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Now everybody takes a turn, so my mom gets to sleep in. But she gets up anyway, just to watch.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mailman"
+     ],
+     "face": "happy",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.8
+      }
+     ],
+     "pos": {
+      "mailman": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mailman": -90
+     },
+     "extras": false,
+     "place": "hill",
+     "sun": [
+      0.05,
+      0.25
+     ],
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "sleep",
+     "who": [
+      "mom"
+     ],
+     "face": "sleep",
+     "place": "bed",
+     "label": "ZZZ",
+     "labelColor": "#ffffff",
+     "gesture": false
+    },
+    {
+     "cam": "insert",
+     "on": "gets",
+     "place": "hill",
+     "thing": {
+      "thing": "card",
+      "text": "THANK YOU"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "watch",
+     "who": [
+      "mom"
+     ],
+     "face": "love",
+     "do": "hold",
+     "place": "view",
+     "hold": {
+      "thing": "teacup",
+      "scale": 0.5
+     },
+     "pos": {
+      "mom": [
+       0,
+       0.5
+      ]
+     },
+     "turn": {
+      "mom": 205
+     },
+     "sun": [
+      0.18,
+      0.33
+     ],
+     "frame": 0.95,
+     "look": [
+      0,
+      1.0
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then yesterday, it was the mayor's turn, and he wound it the wrong way.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.8
+      }
+     ],
+     "pos": {
+      "mayor": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mayor": -90
+     },
+     "extras": false,
+     "place": "hill",
+     "sun": 0.5,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "mayor's",
+     "who": [
+      "mayor"
+     ],
+     "face": "proud",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.6
+      }
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "wrong",
+     "who": [
+      "mayor"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "proud"
+      ],
+      [
+       0.8,
+       "shock"
+      ]
+     ],
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": -1.6
+      }
+     ],
+     "pos": {
+      "mayor": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mayor": -90
+     },
+     "extras": false,
+     "sun": [
+      0.5,
+      0
+     ],
+     "sunOver": 1.0,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So now it's yesterday again, and guess who had to go fix it.",
+   "pause": 0.7,
+   "shots": [
+    {
+     "cam": "insert",
+     "sun": 0,
+     "thing": {
+      "thing": "calendar",
+      "text": "TUE",
+      "text2": "MON",
+      "flipAt": 0.5
+     }
+    },
+    {
+     "cam": "medium",
+     "on": "guess",
+     "who": [
+      "mom"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "bored"
+      ],
+      [
+       0.7,
+       "determined"
+      ]
+     ],
+     "do": "hips",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "fix",
+     "who": [
+      "mom"
+     ],
+     "face": "determined",
+     "do": "crank",
+     "has": [
+      {
+       "thing": "shed",
+       "at": [
+        0,
+        -0.2
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "crank",
+       "at": [
+        -3.0,
+        0
+       ],
+       "fixed": true,
+       "ry": 1.5708,
+       "speed": 0.6
+      }
+     ],
+     "pos": {
+      "mom": [
+       -0.95,
+       0.0
+      ]
+     },
+     "turn": {
+      "mom": -90
+     },
+     "extras": false,
+     "sun": [
+      0,
+      0.34
+     ],
+     "sunSteps": 5,
+     "sunOver": 1.8,
+     "frame": 0.95,
+     "look": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  }
+ ],
+ "look": "clean"
+}

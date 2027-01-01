@@ -1,1 +1,2378 @@
-{"title": "In This Town, You Only Get to Sit Down Once a Year", "narrator": "me", "lines": [{"say": "In this town, you only get to sit down once a year."}, {"say": "There's one gold chair, and when it's your turn, you get ten minutes in it."}, {"say": "The rest of the year, you stand. We eat standing up, and we sleep standing up, like horses."}, {"say": "So I'd been planning my ten minutes all year. First, I was going to sit. Then, I was going to keep sitting."}, {"say": "But my grandma never used hers. Every year they'd call her name, and every year she'd say, not today. Save it for me."}, {"say": "She did that for ten years. I asked her what she was saving it for, and she said, I'll know when I see it."}, {"say": "Then my day finally came. I was at the front of the line, and right behind me, my grandma's knees gave out."}, {"say": "I caught her. She told me she was fine, but she couldn't stand back up."}, {"say": "And the chair was right there. I'd waited a whole year, and I'm not going to lie, I thought about it."}, {"say": "Then I said, Grandma, take mine."}, {"say": "She sat down, and she let out the longest sigh I've ever heard."}, {"say": "But ten minutes goes fast. The mayor hated to say it, but her time was up."}, {"say": "Then the lady behind me said, she can have mine."}, {"say": "And the mailman behind her said, mine too, and it went all the way down the line."}, {"say": "Three hundred people gave my grandma their ten minutes. That's fifty hours."}, {"say": "So she rested, until she started to look like herself again. And then she saw somebody at the very end of the line, and she stood up."}, {"say": "It was a new mom, with a baby who only slept if she rocked him. She'd been on her feet for six months."}, {"say": "Grandma walked her up to the chair, and said, this is what I was saving it for."}, {"say": "Because when my mom was a baby, Grandma rocked her every night, standing up, and nobody ever gave her a chair."}, {"say": "The new mom was asleep before she could say thank you, and the whole town stood there, trying not to make a sound."}, {"say": "Then the mayor whispered, why do we only have one chair?"}, {"say": "We all looked at the carpenter. He said, nobody ever asked me for two."}, {"say": "So we asked. And by Sunday, for the first time ever, the whole town sat down together."}, {"say": "It lasted about a minute. Then somebody noticed the gold one was empty."}, {"say": "So now there's a line again, and a new rule."}]}
+{
+ "title": "In this town, you only get to sit down once a year",
+ "narrator": "me",
+ "music": "happy",
+ "keys": [
+  "sit",
+  "once",
+  "year",
+  "gold",
+  "chair",
+  "ten",
+  "minutes",
+  "stand",
+  "sleep",
+  "horses",
+  "planning",
+  "sitting",
+  "grandma",
+  "today",
+  "save",
+  "ten",
+  "know",
+  "day",
+  "knees",
+  "caught",
+  "wait",
+  "thought",
+  "take",
+  "sigh",
+  "time",
+  "mine",
+  "mailman",
+  "line",
+  "three",
+  "hundred",
+  "fifty",
+  "hours",
+  "rested",
+  "stood",
+  "mom",
+  "baby",
+  "months",
+  "saving",
+  "rocked",
+  "nobody",
+  "asleep",
+  "sound",
+  "one",
+  "carpenter",
+  "two",
+  "sunday",
+  "together",
+  "minute",
+  "empty",
+  "rule"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "mailman": {
+   "kind": "adult",
+   "skin": "tan",
+   "shirt": "#4a86c8",
+   "top": "uniform",
+   "pants": "#27406b",
+   "shoes": "#1c1c22",
+   "hair": "short",
+   "hairColor": "#2a1c12",
+   "hat": "cap",
+   "hatColor": "#27406b",
+   "persona": "goofy",
+   "acc": [
+    "moustache",
+    "bag"
+   ],
+   "accColor": "#8b5a3c"
+  },
+  "coach": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d8342c",
+   "top": "jersey",
+   "number": "1",
+   "pants": "#22252e",
+   "shoes": "#ffffff",
+   "hair": "short",
+   "hairColor": "#d9a441",
+   "persona": "smug",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#c9ccd3",
+   "hat": "cap",
+   "hatColor": "#d8342c"
+  },
+  "baker": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [
+    "moustache"
+   ],
+   "accColor": "#1c1210"
+  },
+  "carpenter": {
+   "kind": "tall",
+   "skin": "brown",
+   "shirt": "#e8703a",
+   "print": "flannel",
+   "printColor": "#7a2f1a",
+   "top": "",
+   "pants": "#4a5f8a",
+   "jeans": true,
+   "shoes": "#8a5a3c",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "beard": "#1c1210",
+   "persona": "sweet",
+   "acc": [
+    "belt"
+   ],
+   "accColor": "#8a5a3c",
+   "hat": "beanie",
+   "hatColor": "#3a7a5a"
+  },
+  "newmom": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#58b09c",
+   "top": "hoodie",
+   "pants": "#8a93a8",
+   "shoes": "#ffffff",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "persona": "sweet"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "grandma0": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "bun",
+   "hairColor": "#6b4226",
+   "glasses": false,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#f2b8d0"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "gramps": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "adult",
+   "hair": "bald",
+   "hairColor": "#e4e4e4",
+   "beard": "#f0f0f0",
+   "glasses": true,
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  }
+ },
+ "places": {
+  "sq": {
+   "kind": "square",
+   "extras": 0
+  },
+  "sqn": {
+   "kind": "square",
+   "time": "night",
+   "extras": 0
+  },
+  "bed": {
+   "kind": "bedroom",
+   "time": "night"
+  },
+  "kit": {
+   "kind": "kitchen"
+  },
+  "home": {
+   "kind": "living"
+  },
+  "mem": {
+   "kind": "kitchen",
+   "time": "night"
+  },
+  "st": {
+   "kind": "street",
+   "extras": 0
+  },
+  "park": {
+   "kind": "park",
+   "extras": 0
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, you only get to sit down once a year.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": "sleep",
+     "do": "doze",
+     "place": "sqn",
+     "acts": {
+      "grandma": "doze"
+     },
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      },
+      {
+       "thing": "glowspot",
+       "at": [
+        0,
+        -1.0
+       ],
+       "fixed": true,
+       "y": 0.1,
+       "rx": -90,
+       "w": 13
+      }
+     ],
+     "pos": {
+      "me": [
+       -2.9,
+       1.6
+      ],
+      "grandma": [
+       2.9,
+       1.5
+      ]
+     },
+     "crowd": 21,
+     "crowdGap": 2.1,
+     "crowdZ": -5,
+     "extrasDo": "doze",
+     "extrasFace": "sleep",
+     "frame": 1.08,
+     "look": [
+      0,
+      0.3
+     ],
+     "dark": true
+    },
+    {
+     "cam": "close",
+     "on": "once",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sleep"
+      ],
+      [
+       0.5,
+       "bored"
+      ]
+     ],
+     "do": "doze",
+     "label": "ZZZ",
+     "labelColor": "#ffffff",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "There's one gold chair, and when it's your turn, you get ten minutes in it.",
+   "shots": [
+    {
+     "cam": "insert",
+     "place": "sq",
+     "thing": {
+      "thing": "goldchair",
+      "rope2": true,
+      "y": 0
+     }
+    },
+    {
+     "cam": "two",
+     "on": "when",
+     "who": [
+      "me",
+      "cousin"
+     ],
+     "face": {
+      "me": "love",
+      "cousin": "love"
+     },
+     "do": "look",
+     "acts": {
+      "cousin": "look"
+     },
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "ten",
+     "thing": {
+      "thing": "timeclock",
+      "time": 0.17
+     }
+    }
+   ]
+  },
+  {
+   "say": "The rest of the year, you stand. We eat standing up, and we sleep standing up, like horses.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "grandma",
+      "cousin"
+     ],
+     "face": {
+      "me": "bored",
+      "grandma": "smile",
+      "cousin": "bored"
+     },
+     "do": "idle",
+     "pos": {
+      "me": [
+       -1.9,
+       0.4
+      ],
+      "grandma": [
+       0.1,
+       -1.3
+      ],
+      "cousin": [
+       2.0,
+       0.5
+      ]
+     },
+     "place": "kit",
+     "has": [],
+     "frame": 0.72
+    },
+    {
+     "cam": "two",
+     "on": "eat",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": {
+      "me": "happy",
+      "grandma": "happy"
+     },
+     "do": "eat",
+     "acts": {
+      "grandma": "eat"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "sleep",
+     "who": [
+      "me",
+      "grandma",
+      "cousin",
+      "gramps"
+     ],
+     "face": "sleep",
+     "do": "doze",
+     "acts": {
+      "grandma": "doze",
+      "cousin": "doze",
+      "gramps": "doze"
+     },
+     "place": "bed",
+     "dark": true,
+     "pos": {
+      "me": [
+       -0.9,
+       -0.2
+      ],
+      "grandma": [
+       1.1,
+       -0.3
+      ],
+      "cousin": [
+       -2.9,
+       -0.2
+      ],
+      "gramps": [
+       3.1,
+       -0.3
+      ]
+     },
+     "frame": 0.95
+    },
+    {
+     "cam": "wide",
+     "on": "horses",
+     "who": [
+      "me",
+      "grandma",
+      "cousin",
+      "gramps"
+     ],
+     "face": {
+      "me": "sleep",
+      "grandma": "sleep",
+      "cousin": "sleep",
+      "gramps": "shock"
+     },
+     "do": "doze",
+     "acts": {
+      "grandma": "doze",
+      "cousin": "doze",
+      "gramps": "fall"
+     },
+     "place": "bed",
+     "dark": true,
+     "pos": {
+      "me": [
+       -0.9,
+       -0.2
+      ],
+      "grandma": [
+       1.1,
+       -0.3
+      ],
+      "cousin": [
+       -2.9,
+       -0.2
+      ],
+      "gramps": [
+       3.1,
+       -0.3
+      ]
+     },
+     "frame": 0.95,
+     "sfx": "hit",
+     "sfxAt": 0.45
+    }
+   ]
+  },
+  {
+   "say": "So I'd been planning my ten minutes all year. First, I was going to sit. Then, I was going to keep sitting.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "hold",
+     "place": "kit",
+     "hold": {
+      "thing": "drawing",
+      "scale": 0.62
+     }
+    },
+    {
+     "cam": "insert",
+     "on": "first",
+     "thing": {
+      "thing": "drawing"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "sit",
+     "who": [
+      "me"
+     ],
+     "face": "thrilled",
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "keep",
+     "who": [
+      "me"
+     ],
+     "face": "love",
+     "do": "sit",
+     "place": "sq",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "me": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "me": 1.72
+     },
+     "orbit": 26,
+     "frame": 0.72,
+     "look": [
+      0,
+      0.3
+     ],
+     "fx": [
+      "hearts"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "But my grandma never used hers. Every year they'd call her name, and every year she'd say, not today. Save it for me.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "grandma"
+     ],
+     "face": "smile",
+     "do": "wave",
+     "place": "sq",
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "call",
+     "who": [
+      "mayor"
+     ],
+     "face": "happy",
+     "do": "shout",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "every",
+     "who": [
+      "grandma"
+     ],
+     "face": "smile",
+     "do": "walk",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "move": {
+      "grandma": [
+       -3.2,
+       1.9,
+       3.0,
+       1.9,
+       3
+      ]
+     },
+     "moveEase": false,
+     "turn": {
+      "grandma": 70
+     },
+     "frame": 0.8,
+     "look": [
+      0,
+      0.2
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "today",
+     "who": [
+      "grandma"
+     ],
+     "face": "smile",
+     "do": "no",
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "save",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "She did that for ten years. I asked her what she was saving it for, and she said, I'll know when I see it.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma"
+     ],
+     "face": "nervous",
+     "do": "droop",
+     "place": "kit",
+     "has": [
+      {
+       "thing": "calendar",
+       "at": [
+        2.3,
+        0.6
+       ],
+       "fixed": true,
+       "text": "YEAR 10",
+       "scale": 0.8,
+       "y": 1.9
+      }
+     ],
+     "frame": 0.8,
+     "look": [
+      1.0,
+      0
+     ]
+    },
+    {
+     "cam": "two",
+     "on": "asked",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": {
+      "me": "confused",
+      "grandma": "smile"
+     },
+     "do": "shrug"
+    },
+    {
+     "cam": "close",
+     "on": "know",
+     "who": [
+      "grandma"
+     ],
+     "face": "happy",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "Then my day finally came. I was at the front of the line, and right behind me, my grandma's knees gave out.",
+   "shots": [
+    {
+     "cam": "sign",
+     "place": "sq",
+     "sign": "TODAY'S SEAT:\nME!",
+     "signStyle": {
+      "bg": "#ffc933",
+      "ink": "#3a2214"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "front",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": {
+      "me": "thrilled",
+      "grandma": "happy"
+     },
+     "do": "fists",
+     "acts": {
+      "grandma": "clap"
+     },
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      },
+      {
+       "thing": "bigclock",
+       "at": [
+        4.0,
+        -3.4
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.9,
+       2.6
+      ],
+      "grandma": [
+       2.1,
+       2.2
+      ]
+     },
+     "turn": {
+      "me": 150
+     },
+     "frame": 0.9,
+     "look": [
+      0,
+      0.4
+     ],
+     "crowdLine": [
+      1.6,
+      -2.6,
+      15,
+      -13,
+      -25
+     ],
+     "crowd": 14,
+     "extrasDo": "idle",
+     "extrasFace": "bored"
+    },
+    {
+     "cam": "close",
+     "on": "behind",
+     "who": [
+      "me"
+     ],
+     "face": "love",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "knees",
+     "who": [
+      "grandma",
+      "me"
+     ],
+     "face": {
+      "grandma": "shock",
+      "me": "shock"
+     },
+     "do": "droop",
+     "acts": {
+      "me": "handsup"
+     },
+     "pos": {
+      "grandma": [
+       0.9,
+       1.2
+      ],
+      "me": [
+       -1.9,
+       1.3
+      ]
+     },
+     "lean": {
+      "grandma": [
+       14,
+       16
+      ]
+     },
+     "y": {
+      "grandma": [
+       0,
+       -0.75,
+       0.35,
+       0.3
+      ]
+     },
+     "turn": {
+      "me": 50
+     },
+     "frame": 0.84,
+     "look": [
+      0.1,
+      -0.4
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.5,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I caught her. She told me she was fine, but she couldn't stand back up.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": {
+      "me": "worried",
+      "grandma": "nervous"
+     },
+     "do": "hug",
+     "acts": {
+      "grandma": "sit"
+     },
+     "pos": {
+      "me": [
+       -1.25,
+       0.7
+      ],
+      "grandma": [
+       0.45,
+       0.9
+      ]
+     },
+     "turn": {
+      "me": 60,
+      "grandma": -10
+     },
+     "y": {
+      "grandma": -0.7
+     },
+     "frame": 0.68,
+     "look": [
+      0.1,
+      -0.9
+     ],
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "fine",
+     "who": [
+      "grandma"
+     ],
+     "face": "nervous",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "couldn't",
+     "who": [
+      "grandma",
+      "me"
+     ],
+     "face": {
+      "grandma": "sad",
+      "me": "worried"
+     },
+     "do": "sit",
+     "acts": {
+      "me": "wring"
+     },
+     "pos": {
+      "grandma": [
+       0.7,
+       0.9
+      ],
+      "me": [
+       -1.4,
+       0.7
+      ]
+     },
+     "turn": {
+      "me": 50
+     },
+     "y": {
+      "grandma": [
+       -0.7,
+       -0.35,
+       0.5,
+       0.1
+      ]
+     },
+     "frame": 0.68,
+     "look": [
+      0.1,
+      -0.9
+     ],
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "And the chair was right there. I'd waited a whole year, and I'm not going to lie, I thought about it.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": {
+      "thing": "goldchair",
+      "y": 0
+     }
+    },
+    {
+     "cam": "close",
+     "on": "waited",
+     "who": [
+      "me"
+     ],
+     "face": "love",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "whole",
+     "who": [
+      "grandma"
+     ],
+     "face": "nervous",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "face",
+     "on": "thought",
+     "who": [
+      "me"
+     ],
+     "face": "nervous",
+     "push": 0.14,
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then I said, Grandma, take mine.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": {
+      "me": "determined",
+      "grandma": "shock"
+     },
+     "do": "give",
+     "acts": {
+      "grandma": "sit"
+     },
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -2.0,
+       2.0
+      ],
+      "grandma": [
+       1.5,
+       2.2
+      ]
+     },
+     "turn": {
+      "me": 55,
+      "grandma": -25
+     },
+     "y": {
+      "grandma": -0.7
+     },
+     "frame": 0.8,
+     "look": [
+      0,
+      0.1
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "take",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "She sat down, and she let out the longest sigh I've ever heard.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.9,
+       "love"
+      ]
+     ],
+     "do": "sit",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      },
+      {
+       "thing": "bigclock",
+       "at": [
+        4.0,
+        -3.4
+       ],
+       "fixed": true
+      }
+     ],
+     "orbit": 26,
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": [
+       2.3,
+       1.72,
+       0.45,
+       0.1
+      ]
+     },
+     "frame": 0.72,
+     "look": [
+      0,
+      0.2
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "longest",
+     "who": [
+      "grandma"
+     ],
+     "face": "sleep",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": 1.72
+     },
+     "orbit": 26,
+     "label": "AAAHHH",
+     "labelColor": "#ffffff",
+     "fx": [
+      "wind"
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "group",
+     "on": "ever",
+     "who": [
+      "me",
+      "mailman",
+      "coach"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "pos": {
+      "me": [
+       -1.9,
+       0.4
+      ],
+      "mailman": [
+       0.1,
+       -1.3
+      ],
+      "coach": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "mailman": "headhold",
+      "coach": "handsup"
+     },
+     "fx": [
+      "wind"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "But ten minutes goes fast. The mayor hated to say it, but her time was up.",
+   "shots": [
+    {
+     "cam": "insert",
+     "thing": {
+      "thing": "bigclock",
+      "speed": 9,
+      "y": 0,
+      "scale": 0.55
+     }
+    },
+    {
+     "cam": "medium",
+     "on": "mayor",
+     "who": [
+      "mayor"
+     ],
+     "face": "sad",
+     "do": "hold",
+     "hold": {
+      "thing": "bell",
+      "scale": 0.6
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "time",
+     "who": [
+      "grandma"
+     ],
+     "face": "sad",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": 1.72
+     },
+     "orbit": 26,
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then the lady behind me said, she can have mine.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "teacher"
+     ],
+     "face": "bored",
+     "do": "wave",
+     "crowd": 14,
+     "crowdGap": 2,
+     "crowdZ": -4,
+     "extrasDo": "idle",
+     "extrasFace": "bored"
+    },
+    {
+     "cam": "close",
+     "on": "have",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "And the mailman behind her said, mine too, and it went all the way down the line.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "mailman"
+     ],
+     "face": "smile",
+     "do": "wave",
+     "crowd": 14,
+     "crowdGap": 2,
+     "crowdZ": -4,
+     "extrasDo": "idle",
+     "extrasFace": "smile"
+    },
+    {
+     "cam": "group",
+     "on": "went",
+     "who": [
+      "baker",
+      "coach",
+      "gramps"
+     ],
+     "face": "smile",
+     "do": "wave",
+     "pos": {
+      "baker": [
+       -1.9,
+       0.4
+      ],
+      "coach": [
+       0.1,
+       -1.3
+      ],
+      "gramps": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "coach": "wave",
+      "gramps": "wave"
+     },
+     "crowd": 14,
+     "crowdGap": 2,
+     "crowdZ": -4,
+     "extrasDo": "wave",
+     "extrasFace": "smile"
+    },
+    {
+     "cam": "wide",
+     "on": "way",
+     "who": [
+      "teacher",
+      "mailman"
+     ],
+     "face": "happy",
+     "do": "wave",
+     "acts": {
+      "mailman": "wave"
+     },
+     "place": "st",
+     "pos": {
+      "teacher": [
+       -1.6,
+       2.4
+      ],
+      "mailman": [
+       1.0,
+       1.4
+      ]
+     },
+     "crowdLine": [
+      -1.8,
+      -0.8,
+      7,
+      -22,
+      -20
+     ],
+     "crowd": 40,
+     "extrasDo": "wave",
+     "extrasFace": "happy",
+     "frame": 1.0,
+     "look": [
+      0.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Three hundred people gave my grandma their ten minutes. That's fifty hours.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma"
+     ],
+     "face": "cry",
+     "do": "sit",
+     "place": "sq",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": 1.72
+     },
+     "orbit": 26,
+     "crowd": 45,
+     "crowdGap": 2.1,
+     "crowdZ": -5,
+     "extrasDo": "wave",
+     "extrasFace": "happy",
+     "frame": 1.0,
+     "look": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "cam": "medium",
+     "on": "gave",
+     "who": [
+      "mayor"
+     ],
+     "face": "confused",
+     "do": "think",
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "fifty",
+     "thing": {
+      "thing": "calculator",
+      "text": "50 HRS"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So she rested, until she started to look like herself again. And then she saw somebody at the very end of the line, and she stood up.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma"
+     ],
+     "face": "sleep",
+     "do": "sit",
+     "place": "sqn",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      },
+      {
+       "thing": "bigclock",
+       "at": [
+        4.0,
+        -3.4
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": 1.72
+     },
+     "orbit": 26,
+     "frame": 0.76,
+     "look": [
+      0,
+      0.3
+     ],
+     "label": "ZZZ",
+     "labelColor": "#ffffff",
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "herself",
+     "who": [
+      "grandma"
+     ],
+     "face": "happy",
+     "place": "sq",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": 1.72
+     },
+     "orbit": 26,
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "saw",
+     "who": [
+      "grandma"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       0.5,
+       "shock"
+      ]
+     ],
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "grandma": 1.72
+     },
+     "orbit": 26,
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "stood",
+     "who": [
+      "grandma"
+     ],
+     "face": "determined",
+     "do": "hips",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       0,
+       1.0
+      ]
+     },
+     "frame": 0.72,
+     "look": [
+      0,
+      0.2
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "It was a new mom, with a baby who only slept if she rocked him. She'd been on her feet for six months.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "newmom"
+     ],
+     "face": "sleep",
+     "do": "hold",
+     "hold": {
+      "thing": "swaddle",
+      "scale": 0.95
+     },
+     "frame": 0.6,
+     "look": [
+      0,
+      0.1
+     ],
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "rocked",
+     "who": [
+      "newmom"
+     ],
+     "face": "worried",
+     "do": "hold",
+     "hold": {
+      "thing": "swaddle",
+      "scale": 0.95
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "she'd",
+     "who": [
+      "newmom"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "bored"
+      ],
+      [
+       0.8,
+       "sleep"
+      ]
+     ],
+     "label": "6 MONTHS",
+     "labelColor": "#ffd21f",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Grandma walked her up to the chair, and said, this is what I was saving it for.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma",
+      "newmom"
+     ],
+     "face": {
+      "grandma": "happy",
+      "newmom": "shock"
+     },
+     "do": "give",
+     "acts": {
+      "newmom": "hug"
+     },
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      }
+     ],
+     "pos": {
+      "grandma": [
+       -1.9,
+       1.9
+      ],
+      "newmom": [
+       1.7,
+       1.9
+      ]
+     },
+     "turn": {
+      "grandma": 45,
+      "newmom": -40
+     },
+     "frame": 0.82,
+     "look": [
+      0,
+      0.2
+     ],
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "this",
+     "who": [
+      "grandma"
+     ],
+     "face": "happy",
+     "do": "hold",
+     "hold": {
+      "thing": "tickets",
+      "n": 10,
+      "scale": 0.62
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "saving",
+     "who": [
+      "newmom"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       0.5,
+       "cry"
+      ]
+     ],
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Because when my mom was a baby, Grandma rocked her every night, standing up, and nobody ever gave her a chair.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "grandma0"
+     ],
+     "face": "worried",
+     "do": "hold",
+     "place": "mem",
+     "dark": true,
+     "hold": {
+      "thing": "swaddle",
+      "scale": 0.95,
+      "color": "#a8d8ff",
+      "skin": "#d9a06b"
+     },
+     "frame": 0.6,
+     "look": [
+      0,
+      0.1
+     ],
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "every",
+     "who": [
+      "grandma0"
+     ],
+     "face": "sad",
+     "dark": true,
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "nobody",
+     "who": [
+      "grandma0"
+     ],
+     "face": "sleep",
+     "do": "hold",
+     "dark": true,
+     "hold": {
+      "thing": "swaddle",
+      "scale": 0.95,
+      "color": "#a8d8ff",
+      "skin": "#d9a06b"
+     },
+     "frame": 1.0,
+     "look": [
+      0,
+      0.5
+     ],
+     "push": -0.1,
+     "vignette": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "The new mom was asleep before she could say thank you, and the whole town stood there, trying not to make a sound.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "newmom"
+     ],
+     "face": "sleep",
+     "do": "sit",
+     "place": "sq",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      },
+      {
+       "thing": "swaddle",
+       "at": [
+        0.1,
+        0.15
+       ],
+       "fixed": true,
+       "y": 3.55,
+       "scale": 0.95
+      }
+     ],
+     "pos": {
+      "newmom": [
+       0,
+       -1.05
+      ]
+     },
+     "y": {
+      "newmom": 1.72
+     },
+     "orbit": 26,
+     "frame": 0.7,
+     "look": [
+      0,
+      0.2
+     ],
+     "label": "ZZZ",
+     "labelColor": "#ffffff",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "whole",
+     "who": [
+      "me",
+      "grandma",
+      "mayor"
+     ],
+     "face": {
+      "me": "nervous",
+      "grandma": "love",
+      "mayor": "nervous"
+     },
+     "do": "look",
+     "pos": {
+      "me": [
+       -1.9,
+       0.4
+      ],
+      "grandma": [
+       0.1,
+       -1.3
+      ],
+      "mayor": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "grandma": "clap",
+      "mayor": "look"
+     },
+     "crowd": 35,
+     "extrasDo": "look",
+     "extrasFace": "nervous",
+     "frame": 0.9
+    },
+    {
+     "cam": "close",
+     "on": "sound",
+     "who": [
+      "me"
+     ],
+     "face": "worried",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then the mayor whispered, why do we only have one chair?",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "mayor"
+     ],
+     "face": "worried",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "one",
+     "thing": {
+      "thing": "goldchair",
+      "y": 0
+     }
+    },
+    {
+     "cam": "group",
+     "on": "chair",
+     "who": [
+      "me",
+      "grandma",
+      "mailman"
+     ],
+     "face": "confused",
+     "do": "look",
+     "pos": {
+      "me": [
+       -1.9,
+       0.4
+      ],
+      "grandma": [
+       0.1,
+       -1.3
+      ],
+      "mailman": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "grandma": "think",
+      "mailman": "shrug"
+     },
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "We all looked at the carpenter. He said, nobody ever asked me for two.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "carpenter"
+     ],
+     "face": "nervous",
+     "do": "droop",
+     "crowd": 35,
+     "extrasDo": "look",
+     "extrasFace": "confused",
+     "frame": 0.8
+    },
+    {
+     "cam": "medium",
+     "on": "nobody",
+     "who": [
+      "carpenter"
+     ],
+     "face": "confused",
+     "do": "shrug",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So we asked. And by Sunday, for the first time ever, the whole town sat down together.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "carpenter"
+     ],
+     "face": "happy",
+     "do": "hold",
+     "place": "st",
+     "hold": {
+      "thing": "hammer",
+      "scale": 0.6
+     },
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        1.9,
+        -0.8
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        -1.9,
+        -0.9
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        2.1,
+        -0.9
+       ],
+       "fixed": true,
+       "y": 2.3,
+       "rz": 180
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "sunday",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": "love",
+     "do": "sit",
+     "acts": {
+      "grandma": "sit"
+     },
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        -1.2,
+        1.4
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        1.4,
+        1.4
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.2,
+       1.5
+      ],
+      "grandma": [
+       1.4,
+       1.5
+      ]
+     },
+     "y": {
+      "me": 0.95,
+      "grandma": 0.85
+     },
+     "crowd": 35,
+     "crowdGap": 2.5,
+     "crowdZ": -2,
+     "crowdY": 0.85,
+     "crowdThing": "chair",
+     "extrasDo": "sit",
+     "extrasFace": "love",
+     "frame": 1.0,
+     "look": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "cam": "close",
+     "on": "together",
+     "who": [
+      "me"
+     ],
+     "face": "sleep",
+     "label": "AAAHHH",
+     "labelColor": "#ffffff",
+     "fx": [
+      "wind"
+     ],
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "It lasted about a minute. Then somebody noticed the gold one was empty.",
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "baker",
+      "coach"
+     ],
+     "face": "love",
+     "do": "sit",
+     "acts": {
+      "coach": "sit"
+     },
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        -1.3,
+        0.3
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        1.3,
+        0.3
+       ],
+       "fixed": true
+      }
+     ],
+     "pos": {
+      "baker": [
+       -1.3,
+       0.4
+      ],
+      "coach": [
+       1.3,
+       0.4
+      ]
+     },
+     "y": {
+      "baker": 0.85,
+      "coach": 0.85
+     },
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "somebody",
+     "who": [
+      "cousin"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sleep"
+      ],
+      [
+       0.4,
+       "shock"
+      ]
+     ],
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "gold",
+     "place": "sq",
+     "thing": {
+      "thing": "goldchair",
+      "y": 0
+     },
+     "fx": [
+      "flash"
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "empty",
+     "who": [
+      "me",
+      "cousin"
+     ],
+     "face": "thrilled",
+     "do": "run",
+     "acts": {
+      "cousin": "run"
+     },
+     "place": "st",
+     "move": {
+      "me": [
+       -1.3,
+       1,
+       -1.6,
+       6,
+       1.2,
+       0.3
+      ],
+      "cousin": [
+       1.3,
+       1,
+       1.6,
+       6,
+       1.2,
+       0.3
+      ]
+     },
+     "crowd": 35,
+     "crowdGap": 2.5,
+     "crowdZ": -2,
+     "crowdY": 0.85,
+     "crowdThing": "chair",
+     "crowdTip": true,
+     "extrasFace": "thrilled",
+     "frame": 1.05,
+     "sfx": "hit",
+     "sfxAt": 0.5
+    }
+   ]
+  },
+  {
+   "say": "So now there's a line again, and a new rule.",
+   "pause": 0.7,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": {
+      "me": "bored",
+      "grandma": "smile"
+     },
+     "do": "crossed",
+     "acts": {
+      "grandma": "idle"
+     },
+     "pos": {
+      "me": [
+       -1.6,
+       2.4
+      ],
+      "grandma": [
+       1.0,
+       1.4
+      ]
+     },
+     "crowdLine": [
+      -1.8,
+      -0.8,
+      7,
+      -22,
+      -20
+     ],
+     "crowd": 40,
+     "extrasDo": "idle",
+     "extrasFace": "bored",
+     "frame": 1.0,
+     "look": [
+      0.4,
+      0.6
+     ]
+    },
+    {
+     "cam": "sign",
+     "on": "new",
+     "place": "sq",
+     "sign": "SIT ONCE\nA YEAR",
+     "signStyle": {
+      "bg": "#ffc933",
+      "ink": "#3a2214"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "rule",
+     "who": [
+      "me",
+      "grandma"
+     ],
+     "face": "sleep",
+     "do": "doze",
+     "acts": {
+      "grandma": "doze"
+     },
+     "place": "sqn",
+     "has": [
+      {
+       "thing": "goldchair",
+       "at": [
+        0,
+        -1.2
+       ],
+       "fixed": true,
+       "rope2": true
+      },
+      {
+       "thing": "glowspot",
+       "at": [
+        0,
+        -1.0
+       ],
+       "fixed": true,
+       "y": 0.1,
+       "rx": -90,
+       "w": 13
+      }
+     ],
+     "pos": {
+      "me": [
+       -2.9,
+       1.6
+      ],
+      "grandma": [
+       2.9,
+       1.5
+      ]
+     },
+     "crowd": 21,
+     "crowdGap": 2.1,
+     "crowdZ": -5,
+     "extrasDo": "doze",
+     "extrasFace": "sleep",
+     "frame": 1.08,
+     "look": [
+      0,
+      0.3
+     ],
+     "dark": true
+    }
+   ]
+  }
+ ],
+ "look": "clean"
+}

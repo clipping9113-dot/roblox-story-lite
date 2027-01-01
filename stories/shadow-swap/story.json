@@ -1,1 +1,2940 @@
-{"title": "In This Town, You Swap Shadows When You Turn 10", "narrator": "me", "lines": [{"say": "In this town, when you turn ten, you swap shadows with a stranger."}, {"say": "You never find out who it is, but from then on, your shadow does whatever they're doing."}, {"say": "So our baker's shadow does ballet. The mayor's scratches its ear with its foot, so we're pretty sure he got a dog."}, {"say": "I stayed up till midnight to get mine. I looked down, and it pulled up a chair, and sat."}, {"say": "It sat there the next day, too, and the day after that, all by itself."}, {"say": "Every day at noon, it put out two cups of tea, like somebody was coming. But nobody ever came."}, {"say": "At first I was mad, because my cousin got a skateboarder. But the longer I watched it, the worse I felt."}, {"say": "So one day, I took my lunch and sat down on the floor right next to it."}, {"say": "It couldn't hear me, but I told it jokes anyway, and we had lunch like that all year."}, {"say": "Then one night, I saw it get up, reach for something, and fall."}, {"say": "It didn't get back up. It just lifted one hand."}, {"say": "And I realized that somewhere, a real person was lying on a real floor."}, {"say": "I didn't know where. But then my shadow started to stretch, out the door and down the street, like it was showing me the way."}, {"say": "So I ran after it, all the way up the hill, to a house everybody said was empty."}, {"say": "And there was an old lady on the kitchen floor, lying just like my shadow."}, {"say": "I called the doctor, and I held her hand until he got there."}, {"say": "When she opened her eyes, she looked at me, and she said, oh, it's you."}, {"say": "I said, you know me? And she pointed at the floor."}, {"say": "Her shadow was a kid, holding somebody's hand. It was mine."}, {"say": "The whole time I'd been watching her, she'd been watching me."}, {"say": "She said, I always put out two cups, just in case. And then one day, you came and sat down."}, {"say": "She's better now, and we still have lunch every day. Only now I go up there, and I get to drink the tea."}, {"say": "It's really bad tea."}, {"say": "And when she goes to bingo, I do cartwheels in my yard, so she's got the best shadow in the room."}, {"say": "My best friend turns ten tomorrow, and he's hoping he gets somebody famous."}, {"say": "I told him, I hope you get somebody who sits."}]}
+{
+ "title": "In this town, you swap shadows when you turn 10",
+ "narrator": "me",
+ "music": "mystery",
+ "keys": [
+  "ten",
+  "swap",
+  "shadows",
+  "stranger",
+  "never",
+  "whatever",
+  "ballet",
+  "scratches",
+  "dog",
+  "midnight",
+  "chair",
+  "sat",
+  "alone",
+  "two",
+  "cups",
+  "tea",
+  "nobody",
+  "mad",
+  "skateboarder",
+  "worse",
+  "lunch",
+  "floor",
+  "jokes",
+  "fall",
+  "hand",
+  "real",
+  "stretch",
+  "hill",
+  "empty",
+  "lady",
+  "doctor",
+  "you",
+  "kid",
+  "mine",
+  "watching",
+  "bad",
+  "cartwheels",
+  "shadow",
+  "famous",
+  "sits"
+ ],
+ "cast": {
+  "me": {
+   "kind": "kid",
+   "skin": "tan",
+   "shirt": "#ff7a2f",
+   "top": "hoodie",
+   "hood": true,
+   "pants": "#3a5a9a",
+   "jeans": true,
+   "shoes": "#e8262f",
+   "hair": "fringe",
+   "hairColor": "#3a2214",
+   "persona": "goofy",
+   "freckles": true,
+   "acc": [
+    "backpack"
+   ],
+   "accColor": "#2fae62",
+   "print": "lightning",
+   "printColor": "#ffd34d"
+  },
+  "bday": {
+   "kind": "kid",
+   "skin": "brown",
+   "shirt": "#8a5ad6",
+   "top": "overalls",
+   "bib": "#5a7fd0",
+   "pants": "#5a7fd0",
+   "shoes": "#ffd34d",
+   "hair": "ponytail",
+   "hairColor": "#1c1210",
+   "persona": "sweet",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#ffcc22",
+   "print": "stars",
+   "printColor": "#ffe27a"
+  },
+  "friend": {
+   "kind": "kid",
+   "skin": "brown",
+   "shirt": "#e8485a",
+   "top": "stripes",
+   "stripe": "#fff1e0",
+   "pants": "#33415f",
+   "shoes": "#4a8af0",
+   "hair": "curly",
+   "hairColor": "#1c1210",
+   "persona": "goofy",
+   "glasses": true
+  },
+  "baker": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#e58b3a",
+   "top": "apron",
+   "pants": "#ffffff",
+   "shoes": "#5a3a20",
+   "hair": "short",
+   "hairColor": "#1c1210",
+   "hat": "chef",
+   "persona": "goofy",
+   "acc": [
+    "moustache"
+   ],
+   "accColor": "#1c1210"
+  },
+  "mayor": {
+   "kind": "tall",
+   "skin": "fair",
+   "shirt": "#27408b",
+   "top": "suit",
+   "tie": "#c8202f",
+   "pants": "#27408b",
+   "shoes": "#7a3f1c",
+   "hair": "swoop",
+   "hairColor": "#8c8c94",
+   "hat": "tophat",
+   "hatColor": "#1f2233",
+   "persona": "smug",
+   "acc": [
+    "moustache",
+    "badge"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "cousin": {
+   "kind": "kid",
+   "skin": "dark",
+   "shirt": "#2f9be0",
+   "top": "jersey",
+   "number": "7",
+   "pants": "#22252e",
+   "shoes": "#7be03f",
+   "hair": "curly",
+   "hairColor": "#17100c",
+   "persona": "cool",
+   "acc": [
+    "headphones"
+   ],
+   "accColor": "#ffd34d"
+  },
+  "grandma": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#b07cc6",
+   "top": "dress",
+   "pants": "#d8b8e2",
+   "shoes": "#2f9be0",
+   "hair": "grandma",
+   "hairColor": "#e4e4e4",
+   "glasses": true,
+   "persona": "sweet",
+   "print": "flowers",
+   "printColor": "#f3d1f7",
+   "cardigan": "#d9a6e8"
+  },
+  "teacher": {
+   "kind": "adult",
+   "skin": "brown",
+   "shirt": "#2fae8a",
+   "top": "dress",
+   "pants": "#22333b",
+   "shoes": "#8a3ffc",
+   "hair": "bun",
+   "hairColor": "#1c1210",
+   "glasses": true,
+   "persona": "smug",
+   "acc": [
+    "earrings",
+    "necklace"
+   ],
+   "accColor": "#ffcc22"
+  },
+  "oldlady": {
+   "kind": "adult",
+   "skin": "light",
+   "shirt": "#8fc1e8",
+   "top": "dress",
+   "pants": "#8fc1e8",
+   "shoes": "#8a5a3c",
+   "hair": "bun",
+   "hairColor": "#f0f0f4",
+   "persona": "sweet",
+   "print": "dots",
+   "printColor": "#ffffff",
+   "cardigan": "#f2a0a8",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#fff6e0"
+  },
+  "coach": {
+   "kind": "adult",
+   "skin": "fair",
+   "shirt": "#d8342c",
+   "top": "jersey",
+   "number": "1",
+   "pants": "#22252e",
+   "shoes": "#ffffff",
+   "hair": "short",
+   "hairColor": "#d9a441",
+   "persona": "smug",
+   "acc": [
+    "necklace"
+   ],
+   "accColor": "#c9ccd3",
+   "hat": "cap",
+   "hatColor": "#d8342c"
+  },
+  "gramps": {
+   "skin": "tan",
+   "shirt": "#7a5a3a",
+   "print": "flannel",
+   "printColor": "#d9b27a",
+   "pants": "#4a4a52",
+   "shoes": "#3a2214",
+   "persona": "sweet",
+   "kind": "adult",
+   "hair": "bald",
+   "hairColor": "#e4e4e4",
+   "beard": "#f0f0f0",
+   "glasses": true,
+   "acc": [
+    "suspenders"
+   ],
+   "accColor": "#2b2b2b"
+  }
+ },
+ "places": {
+  "party": {
+   "kind": "living"
+  },
+  "yard": {
+   "kind": "suburb",
+   "extras": 0
+  },
+  "bake": {
+   "kind": "street",
+   "extras": 0
+  },
+  "sq": {
+   "kind": "square",
+   "extras": 0
+  },
+  "bed": {
+   "kind": "bedroom",
+   "time": "night"
+  },
+  "rain": {
+   "kind": "suburb",
+   "time": "storm",
+   "extras": 0
+  },
+  "snow": {
+   "kind": "suburb",
+   "snow": true,
+   "extras": 0
+  },
+  "dusk": {
+   "kind": "suburb",
+   "time": "dusk",
+   "extras": 0
+  },
+  "caf": {
+   "kind": "cafeteria"
+  },
+  "night": {
+   "kind": "suburb",
+   "time": "night",
+   "extras": 0
+  },
+  "hill": {
+   "kind": "hill",
+   "time": "night",
+   "extras": 0
+  },
+  "kn": {
+   "kind": "kitchen",
+   "time": "night"
+  },
+  "kit": {
+   "kind": "kitchen"
+  },
+  "bingo": {
+   "kind": "hall",
+   "banner": "BINGO NIGHT"
+  },
+  "sick": {
+   "kind": "bedroom"
+  }
+ },
+ "props": [],
+ "lines": [
+  {
+   "say": "In this town, when you turn ten, you swap shadows with a stranger.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "bday",
+      "friend",
+      "me"
+     ],
+     "face": {
+      "bday": "happy",
+      "friend": "grin",
+      "me": "happy"
+     },
+     "do": "clap",
+     "acts": {
+      "friend": "clap",
+      "me": "clap"
+     },
+     "place": "party",
+     "has": [
+      {
+       "thing": "teatable",
+       "at": [
+        0,
+        1.5
+       ],
+       "fixed": true,
+       "nopot": true,
+       "cups": []
+      },
+      {
+       "thing": "cake",
+       "at": [
+        0,
+        1.6
+       ],
+       "fixed": true,
+       "y": 2.4,
+       "scale": 0.5
+      }
+     ],
+     "pos": {
+      "bday": [
+       0,
+       -0.1
+      ],
+      "friend": [
+       -2.1,
+       -0.5
+      ],
+      "me": [
+       2.1,
+       -0.5
+      ]
+     },
+     "frame": 0.8,
+     "look": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "cam": "wide",
+     "on": "swap",
+     "who": [
+      "bday"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "happy"
+      ],
+      [
+       0.7,
+       "shock"
+      ]
+     ],
+     "do": "look",
+     "shadow": [
+      {
+       "at": [
+        2.4,
+        0.2
+       ],
+       "things": [],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "coach",
+       "do": "wave"
+      }
+     ],
+     "pos": {
+      "bday": [
+       -1.2,
+       2
+      ]
+     },
+     "frame": 0.88,
+     "look": [
+      1.3,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "say": "You never find out who it is, but from then on, your shadow does whatever they're doing.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "bday"
+     ],
+     "face": "confused",
+     "do": "shrug",
+     "place": "yard",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "shadow",
+     "who": [
+      "bday"
+     ],
+     "face": "nervous",
+     "do": "idle",
+     "shadow": [
+      {
+       "at": [
+        3.1,
+        0.2
+       ],
+       "things": [
+        {
+         "thing": "jumprope",
+         "at": [
+          0,
+          0
+         ]
+        }
+       ],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "coach",
+       "do": "jump"
+      }
+     ],
+     "pos": {
+      "bday": [
+       -1.6,
+       1
+      ]
+     },
+     "frame": 0.95,
+     "look": [
+      1.6,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So our baker's shadow does ballet. The mayor's scratches its ear with its foot, so we're pretty sure he got a dog.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "baker"
+     ],
+     "face": "determined",
+     "do": "push",
+     "place": "bake",
+     "has": [
+      {
+       "thing": "teatable",
+       "at": [
+        0,
+        1.4
+       ],
+       "fixed": true,
+       "nopot": true,
+       "cups": []
+      },
+      {
+       "thing": "bread",
+       "at": [
+        0,
+        1.4
+       ],
+       "fixed": true,
+       "y": 2.4,
+       "n": 1,
+       "scale": 0.5
+      }
+     ],
+     "shadow": [
+      {
+       "at": [
+        3.0,
+        0.2
+       ],
+       "things": [],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "teacher",
+       "do": "spin"
+      }
+     ],
+     "frame": 0.95,
+     "look": [
+      1.5,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "ballet",
+     "who": [
+      "baker"
+     ],
+     "face": "proud",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "mayor's",
+     "who": [
+      "mayor"
+     ],
+     "face": "nervous",
+     "do": "look",
+     "place": "sq",
+     "shadow": [
+      {
+       "at": [
+        3.3,
+        0
+       ],
+       "things": [
+        {
+         "thing": "dog",
+         "at": [
+          0,
+          0
+         ],
+         "scale": 1.5,
+         "hop": 0.35,
+         "ry": 0.25
+        }
+       ],
+       "dir": [
+        0.14,
+        -1.25
+       ]
+      }
+     ],
+     "frame": 0.95,
+     "look": [
+      1.6,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "pretty",
+     "who": [
+      "mayor"
+     ],
+     "face": "bored",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "dog",
+     "thing": {
+      "thing": "dog"
+     },
+     "frame": 1.55
+    }
+   ]
+  },
+  {
+   "say": "I stayed up till midnight to get mine. I looked down, and it pulled up a chair, and sat.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "thrilled",
+     "do": "fists",
+     "place": "bed"
+    },
+    {
+     "cam": "insert",
+     "on": "midnight",
+     "thing": {
+      "thing": "clock"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "looked",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "thrilled"
+      ],
+      [
+       0.5,
+       "confused"
+      ]
+     ],
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "pulled",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "do": "look",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708,
+         "from": 0.35
+        }
+       ],
+       "turn": 90,
+       "y": 0.85,
+       "seq": [
+        [
+         0,
+         "idle"
+        ],
+        [
+         0.75,
+         "sit"
+        ]
+       ],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "idle"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.7,
+       2
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "say": "It sat there the next day, too, and the day after that, all by itself.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "do": "crossed",
+     "place": "yard",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "too",
+     "who": [
+      "me"
+     ],
+     "face": "bored",
+     "do": "hold",
+     "place": "rain",
+     "hold": {
+      "thing": "umbrella"
+     },
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "shadowColor": "#2b3d55",
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "fx": [
+      "rain"
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "after",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "shiver",
+     "place": "snow",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "shadowColor": "#7f9cc4",
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "fx": [
+      "snow"
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "itself",
+     "who": [
+      "me"
+     ],
+     "face": "worried",
+     "fx": [
+      "snow"
+     ],
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Every day at noon, it put out two cups of tea, like somebody was coming. But nobody ever came.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "do": "look",
+     "place": "yard",
+     "shadow": [
+      {
+       "at": [
+        2.3,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        },
+        {
+         "thing": "teatable",
+         "at": [
+          2.3,
+          0
+         ],
+         "cups": [
+          -0.8,
+          0.8
+         ],
+         "r": 1.5
+        },
+        {
+         "thing": "chair",
+         "at": [
+          4.6,
+          0
+         ],
+         "ry": -1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "pos": {
+      "me": [
+       -3.2,
+       1
+      ]
+     },
+     "turn": {
+      "me": 40
+     },
+     "frame": 1.34,
+     "look": [
+      3.35,
+      -4.8
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "two",
+     "thing": {
+      "thing": "teacup"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "somebody",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "gesture": false,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "nobody",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "look",
+     "place": "dusk",
+     "shadow": [
+      {
+       "at": [
+        2.3,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        },
+        {
+         "thing": "teatable",
+         "at": [
+          2.3,
+          0
+         ],
+         "cups": [
+          -0.8,
+          0.8
+         ],
+         "r": 1.5
+        },
+        {
+         "thing": "chair",
+         "at": [
+          4.6,
+          0
+         ],
+         "ry": -1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "shadowColor": "#5a4a63",
+     "pos": {
+      "me": [
+       -3.2,
+       1
+      ]
+     },
+     "turn": {
+      "me": 40
+     },
+     "frame": 1.34,
+     "look": [
+      3.35,
+      -4.8
+     ],
+     "push": 0.14,
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "At first I was mad, because my cousin got a skateboarder. But the longer I watched it, the worse I felt.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "mad",
+     "do": "crossed",
+     "place": "yard",
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "cousin",
+     "who": [
+      "cousin"
+     ],
+     "face": "proud",
+     "do": "hips",
+     "shadow": [
+      {
+       "at": [
+        3.0,
+        0.2
+       ],
+       "things": [
+        {
+         "thing": "skateboard",
+         "at": [
+          0,
+          -0.1
+         ],
+         "hop": 1.3
+        }
+       ],
+       "turn": 40,
+       "y": 0.6,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "bday",
+       "do": "handsup"
+      }
+     ],
+     "frame": 0.95,
+     "look": [
+      1.5,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "two",
+     "on": "skateboarder",
+     "who": [
+      "me",
+      "cousin"
+     ],
+     "face": {
+      "me": "mad",
+      "cousin": "laugh"
+     },
+     "do": "crossed",
+     "acts": {
+      "cousin": "dance"
+     },
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "longer",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "do": "droop",
+     "place": "dusk",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "shadowColor": "#5a4a63",
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "worse",
+     "who": [
+      "me"
+     ],
+     "face": "sad",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So one day, I took my lunch and sat down on the floor right next to it.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "hold",
+     "place": "caf",
+     "hold": {
+      "thing": "lunchbox",
+      "scale": 0.7
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "sat",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "do": "sit",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.7,
+       2.6
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "has": [
+      {
+       "thing": "lunchbox",
+       "at": [
+        -2.6,
+        4.2
+       ],
+       "fixed": true,
+       "scale": 0.6
+      }
+     ],
+     "y": {
+      "me": -0.62
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "It couldn't hear me, but I told it jokes anyway, and we had lunch like that all year.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "happy",
+     "place": "caf",
+     "turn": {
+      "me": 35
+     },
+     "gesture": false
+    },
+    {
+     "cam": "medium",
+     "on": "jokes",
+     "who": [
+      "me"
+     ],
+     "face": "laugh",
+     "do": "laugh"
+    },
+    {
+     "cam": "wide",
+     "on": "lunch",
+     "who": [
+      "me"
+     ],
+     "face": "laugh",
+     "do": "sit",
+     "place": "yard",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "y": {
+      "me": -0.62
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "year",
+     "who": [
+      "me"
+     ],
+     "face": "happy",
+     "do": "sit",
+     "place": "snow",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "shadowColor": "#7f9cc4",
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "y": {
+      "me": -0.62
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "fx": [
+      "snow"
+     ],
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "Then one night, I saw it get up, reach for something, and fall.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "smile",
+     "do": "idle",
+     "place": "bed",
+     "shadow": [
+      {
+       "at": [
+        3.2,
+        0.2
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          -1.2,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "turn": 20,
+       "seq": [
+        [
+         0,
+         "idle"
+        ],
+        [
+         1.0,
+         "pointup"
+        ]
+       ],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "idle"
+      }
+     ],
+     "shadowColor": "#120f30",
+     "dark": true,
+     "pos": {
+      "me": [
+       -1.7,
+       2
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 0.92,
+     "look": [
+      1.9,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true
+    },
+    {
+     "cam": "wide",
+     "on": "something",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "confused"
+      ],
+      [
+       0.9,
+       "shock"
+      ]
+     ],
+     "do": "look",
+     "shadow": [
+      {
+       "at": [
+        2.2,
+        0.2
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          -1.2,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "turn": 20,
+       "tip": {
+        "at": 0.55,
+        "over": 0.35
+       },
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "pointup"
+      }
+     ],
+     "shadowColor": "#120f30",
+     "dark": true,
+     "pos": {
+      "me": [
+       -2.6,
+       2
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "frame": 1.12,
+     "look": [
+      2.9,
+      -4.2
+     ],
+     "sfx": "hit",
+     "sfxAt": 0.85,
+     "pitch": 46,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "say": "It didn't get back up. It just lifted one hand.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "just",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "sit",
+     "shadow": [
+      {
+       "at": [
+        1.5,
+        -0.2
+       ],
+       "things": [],
+       "turn": 10,
+       "tip": {
+        "at": -2,
+        "over": 0.3
+       },
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "wave"
+      }
+     ],
+     "shadowColor": "#120f30",
+     "dark": true,
+     "pos": {
+      "me": [
+       -2.6,
+       2
+      ]
+     },
+     "turn": {
+      "me": 40
+     },
+     "y": {
+      "me": -0.62
+     },
+     "frame": 1.02,
+     "look": [
+      2.8,
+      -4.4
+     ],
+     "pitch": 50,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "say": "And I realized that somewhere, a real person was lying on a real floor.",
+   "shots": [
+    {
+     "cam": "face",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "confused"
+      ],
+      [
+       0.9,
+       "shock"
+      ]
+     ],
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "lying",
+     "who": [
+      "oldlady"
+     ],
+     "face": "sad",
+     "do": "lie",
+     "place": "kn",
+     "dark": true,
+     "turn": {
+      "oldlady": -90
+     },
+     "pos": {
+      "oldlady": [
+       -2.6,
+       2.5
+      ]
+     },
+     "frame": 0.72,
+     "look": [
+      2.6,
+      -3.3
+     ],
+     "pitch": 38,
+     "cut": true,
+     "vignette": true,
+     "mood": "night",
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I didn't know where. But then my shadow started to stretch, out the door and down the street, like it was showing me the way.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "worried",
+     "do": "wring",
+     "place": "bed"
+    },
+    {
+     "cam": "wide",
+     "on": "started",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "look",
+     "place": "night",
+     "shadow": [
+      {
+       "who": "oldlady",
+       "do": "point",
+       "at": [
+        -0.2,
+        0
+       ],
+       "things": [],
+       "stretch": [
+        0.8,
+        3.2
+       ],
+       "dir": [
+        0,
+        -1.3
+       ],
+       "rot": 90,
+       "stretchAt": 0.1,
+       "stretchOver": 1.5
+      }
+     ],
+     "pos": {
+      "me": [
+       2,
+       -7.6
+      ]
+     },
+     "frame": 1.0,
+     "look": [
+      0,
+      -1.5
+     ],
+     "pitch": 26,
+     "turn": {
+      "me": -90
+     },
+     "orbit": 90,
+     "dark": true,
+     "shadowColor": "#050a18",
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "down",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "idle",
+     "shadow": [
+      {
+       "who": "oldlady",
+       "do": "point",
+       "at": [
+        -0.2,
+        0
+       ],
+       "things": [],
+       "stretch": [
+        3.2,
+        14
+       ],
+       "dir": [
+        0,
+        -1.3
+       ],
+       "rot": 90,
+       "stretchOver": 1.6
+      }
+     ],
+     "pos": {
+      "me": [
+       2,
+       -7.6
+      ]
+     },
+     "frame": 1.35,
+     "look": [
+      0,
+      -1.2
+     ],
+     "pitch": 30,
+     "turn": {
+      "me": -90
+     },
+     "orbit": 90,
+     "dark": true,
+     "shadowColor": "#050a18",
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "showing",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "gesture": false,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "So I ran after it, all the way up the hill, to a house everybody said was empty.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "determined",
+     "do": "run",
+     "move": {
+      "me": [
+       4,
+       -7.6,
+       -8,
+       -7.6,
+       2
+      ]
+     },
+     "moveEase": false,
+     "shadow": [
+      {
+       "who": "oldlady",
+       "do": "point",
+       "at": [
+        -0.2,
+        0
+       ],
+       "things": [],
+       "stretch": 14,
+       "dir": [
+        0,
+        -1.3
+       ],
+       "rot": 90
+      }
+     ],
+     "frame": 1.0,
+     "look": [
+      0,
+      -1.5
+     ],
+     "pitch": 22,
+     "turn": {
+      "me": -90
+     },
+     "orbit": 90,
+     "dark": true,
+     "shadowColor": "#050a18",
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "way",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "run",
+     "place": "hill",
+     "dark": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "house",
+     "who": [
+      "me"
+     ],
+     "face": "nervous",
+     "do": "droop",
+     "has": [
+      {
+       "thing": "house",
+       "at": [
+        1.8,
+        -10
+       ],
+       "fixed": true,
+       "scale": 1.15,
+       "rz": 0.07
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.2,
+       1.5
+      ]
+     },
+     "turn": {
+      "me": 165
+     },
+     "frame": 1.1,
+     "look": [
+      1.2,
+      -0.2
+     ],
+     "dark": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "And there was an old lady on the kitchen floor, lying just like my shadow.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "shock",
+     "do": "handsup",
+     "place": "kn",
+     "dark": true
+    },
+    {
+     "cam": "wide",
+     "on": "kitchen",
+     "who": [
+      "me",
+      "oldlady"
+     ],
+     "face": {
+      "oldlady": "sad",
+      "me": "shock"
+     },
+     "do": "headhold",
+     "turn": {
+      "oldlady": -90,
+      "me": -10
+     },
+     "acts": {
+      "oldlady": "lie"
+     },
+     "pos": {
+      "oldlady": [
+       -2.6,
+       6.2
+      ],
+      "me": [
+       -2.4,
+       2.2
+      ]
+     },
+     "shadow": [
+      {
+       "at": [
+        0.3,
+        0.9
+       ],
+       "things": [],
+       "of": "me",
+       "tip": {
+        "at": -2,
+        "over": 0.3
+       },
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "wave"
+      }
+     ],
+     "shadowColor": "#120f30",
+     "frame": 1.1,
+     "look": [
+      2.6,
+      -5.0
+     ],
+     "dark": true,
+     "pitch": 52,
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I called the doctor, and I held her hand until he got there.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "me"
+     ],
+     "face": "scared",
+     "do": "hold",
+     "hold": {
+      "thing": "phone"
+     },
+     "place": "kn",
+     "dark": true
+    },
+    {
+     "cam": "wide",
+     "on": "held",
+     "who": [
+      "me",
+      "oldlady"
+     ],
+     "face": {
+      "me": "sad",
+      "oldlady": "sleep"
+     },
+     "do": "sit",
+     "acts": {
+      "oldlady": "lie"
+     },
+     "pos": {
+      "oldlady": [
+       -3.0,
+       3.2
+      ],
+      "me": [
+       1.3,
+       1.0
+      ]
+     },
+     "turn": {
+      "oldlady": -90,
+      "me": -5
+     },
+     "y": {
+      "me": -0.62
+     },
+     "dark": true,
+     "frame": 1.0,
+     "look": [
+      1.2,
+      -2.8
+     ],
+     "pitch": 34,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "until",
+     "who": [
+      "me"
+     ],
+     "face": "cry",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "When she opened her eyes, she looked at me, and she said, oh, it's you.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "oldlady"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sleep"
+      ],
+      [
+       0.9,
+       "confused"
+      ]
+     ],
+     "place": "sick",
+     "gesture": false
+    },
+    {
+     "cam": "two",
+     "on": "looked",
+     "who": [
+      "oldlady",
+      "me"
+     ],
+     "face": {
+      "oldlady": "smile",
+      "me": "worried"
+     },
+     "do": "idle"
+    },
+    {
+     "cam": "face",
+     "on": "it's",
+     "who": [
+      "oldlady"
+     ],
+     "face": "happy",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "I said, you know me? And she pointed at the floor.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "face": "confused",
+     "gesture": false
+    },
+    {
+     "cam": "medium",
+     "on": "pointed",
+     "who": [
+      "oldlady"
+     ],
+     "face": "smile",
+     "do": "point"
+    }
+   ]
+  },
+  {
+   "say": "Her shadow was a kid, holding somebody's hand. It was mine.",
+   "pause": 0.35,
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "oldlady",
+      "me"
+     ],
+     "face": {
+      "oldlady": "happy",
+      "me": "shock"
+     },
+     "do": "give",
+     "acts": {
+      "me": "give"
+     },
+     "place": "kit",
+     "pos": {
+      "oldlady": [
+       -2.4,
+       3
+      ],
+      "me": [
+       0.7,
+       3.0
+      ]
+     },
+     "turn": {
+      "oldlady": 70,
+      "me": -70
+     },
+     "shadow": [
+      {
+       "at": [
+        5.5,
+        0
+       ],
+       "things": [],
+       "of": "oldlady",
+       "turn": -75,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "me",
+       "do": "give"
+      }
+     ],
+     "frame": 1.16,
+     "look": [
+      1.2,
+      -4.4
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "close",
+     "on": "somebody's",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "confused"
+      ],
+      [
+       0.5,
+       "shook"
+      ]
+     ],
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "mine",
+     "who": [
+      "me",
+      "oldlady"
+     ],
+     "face": {
+      "me": "shock",
+      "oldlady": "laugh"
+     },
+     "do": "wave",
+     "acts": {
+      "oldlady": "clap"
+     },
+     "pos": {
+      "oldlady": [
+       -2.6,
+       3
+      ],
+      "me": [
+       2.9,
+       3.6
+      ]
+     },
+     "shadow": [
+      {
+       "at": [
+        2.7,
+        0
+       ],
+       "things": [],
+       "of": "oldlady",
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "me",
+       "do": "wave"
+      }
+     ],
+     "frame": 1.12,
+     "look": [
+      0.1,
+      -4.4
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "The whole time I'd been watching her, she'd been watching me.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "me"
+     ],
+     "face": "laugh",
+     "do": "sit",
+     "place": "yard",
+     "shadow": [
+      {
+       "at": [
+        2.5,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "pos": {
+      "me": [
+       -1.7,
+       1
+      ]
+     },
+     "turn": {
+      "me": 35
+     },
+     "y": {
+      "me": -0.62
+     },
+     "frame": 0.88,
+     "look": [
+      1.75,
+      -4.2
+     ],
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "she'd",
+     "who": [
+      "oldlady"
+     ],
+     "face": "laugh",
+     "do": "clap",
+     "place": "kit",
+     "shadow": [
+      {
+       "at": [
+        3.1,
+        0.2
+       ],
+       "things": [],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "me",
+       "do": "dance"
+      }
+     ],
+     "pos": {
+      "oldlady": [
+       -1.6,
+       3
+      ]
+     },
+     "turn": {
+      "oldlady": 30
+     },
+     "frame": 0.92,
+     "look": [
+      1.6,
+      -4.2
+     ],
+     "extras": false,
+     "pitch": 46,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "say": "She said, I always put out two cups, just in case. And then one day, you came and sat down.",
+   "shots": [
+    {
+     "cam": "wide",
+     "who": [
+      "oldlady"
+     ],
+     "face": "sad",
+     "do": "sit",
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        -1.9,
+        0.2
+       ],
+       "fixed": true,
+       "ry": 1.5708
+      },
+      {
+       "thing": "teatable",
+       "at": [
+        0.1,
+        0.3
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        2.1,
+        0.2
+       ],
+       "fixed": true,
+       "ry": -1.5708
+      }
+     ],
+     "pos": {
+      "oldlady": [
+       -1.9,
+       0.25
+      ],
+      "me": [
+       2.0,
+       0.25
+      ]
+     },
+     "turn": {
+      "oldlady": 62
+     },
+     "y": {
+      "oldlady": 0.85
+     },
+     "frame": 0.84,
+     "look": [
+      1.9,
+      -1.6
+     ],
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "cups",
+     "thing": {
+      "thing": "teacup"
+     }
+    },
+    {
+     "cam": "close",
+     "on": "case",
+     "who": [
+      "oldlady"
+     ],
+     "face": "sad",
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "one",
+     "who": [
+      "oldlady"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "sad"
+      ],
+      [
+       0.9,
+       "happy"
+      ]
+     ],
+     "do": "sit",
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        -1.9,
+        0.2
+       ],
+       "fixed": true,
+       "ry": 1.5708
+      },
+      {
+       "thing": "teatable",
+       "at": [
+        0.1,
+        0.3
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        2.1,
+        0.2
+       ],
+       "fixed": true,
+       "ry": -1.5708
+      }
+     ],
+     "pos": {
+      "oldlady": [
+       -1.9,
+       0.25
+      ],
+      "me": [
+       2.0,
+       0.25
+      ]
+     },
+     "turn": {
+      "oldlady": 62
+     },
+     "y": {
+      "oldlady": 0.85
+     },
+     "shadow": [
+      {
+       "at": [
+        4.3,
+        1.6
+       ],
+       "things": [],
+       "turn": -60,
+       "dir": [
+        0.2,
+        -1.2
+       ],
+       "y": 0.85,
+       "seq": [
+        [
+         0,
+         "idle"
+        ],
+        [
+         1.0,
+         "sit"
+        ]
+       ],
+       "who": "me",
+       "do": "idle"
+      }
+     ],
+     "frame": 1.02,
+     "look": [
+      2.2,
+      -3.4
+     ],
+     "extras": false,
+     "pitch": 46,
+     "cut": true
+    },
+    {
+     "cam": "face",
+     "on": "down",
+     "who": [
+      "oldlady"
+     ],
+     "face": "love",
+     "gesture": false
+    }
+   ]
+  },
+  {
+   "say": "She's better now, and we still have lunch every day. Only now I go up there, and I get to drink the tea.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "oldlady"
+     ],
+     "face": "grin",
+     "do": "wave"
+    },
+    {
+     "cam": "wide",
+     "on": "lunch",
+     "who": [
+      "oldlady",
+      "me"
+     ],
+     "face": {
+      "oldlady": "laugh",
+      "me": "laugh"
+     },
+     "do": "sit",
+     "acts": {
+      "me": "sit"
+     },
+     "has": [
+      {
+       "thing": "chair",
+       "at": [
+        -1.9,
+        0.2
+       ],
+       "fixed": true,
+       "ry": 1.5708
+      },
+      {
+       "thing": "teatable",
+       "at": [
+        0.1,
+        0.3
+       ],
+       "fixed": true
+      },
+      {
+       "thing": "chair",
+       "at": [
+        2.1,
+        0.2
+       ],
+       "fixed": true,
+       "ry": -1.5708
+      }
+     ],
+     "pos": {
+      "oldlady": [
+       -1.9,
+       0.25
+      ],
+      "me": [
+       2.0,
+       0.25
+      ]
+     },
+     "turn": {
+      "oldlady": 62,
+      "me": -62
+     },
+     "y": {
+      "oldlady": 0.85,
+      "me": 0.95
+     },
+     "frame": 0.86,
+     "look": [
+      0,
+      -1.5
+     ],
+     "extras": false
+    },
+    {
+     "cam": "medium",
+     "on": "go",
+     "who": [
+      "me"
+     ],
+     "face": "proud",
+     "do": "wave",
+     "place": "hill",
+     "has": [
+      {
+       "thing": "house",
+       "at": [
+        1.8,
+        -10
+       ],
+       "fixed": true,
+       "scale": 1.15,
+       "rz": 0.07
+      }
+     ],
+     "extras": false
+    },
+    {
+     "cam": "insert",
+     "on": "drink",
+     "thing": {
+      "thing": "teacup"
+     },
+     "place": "kit"
+    }
+   ]
+  },
+  {
+   "say": "It's really bad tea.",
+   "shots": [
+    {
+     "cam": "close",
+     "who": [
+      "me"
+     ],
+     "faceSeq": [
+      [
+       0,
+       "nervous"
+      ],
+      [
+       0.6,
+       "cry"
+      ]
+     ],
+     "do": "hold",
+     "hold": {
+      "thing": "teacup",
+      "scale": 0.55
+     },
+     "place": "kit"
+    }
+   ]
+  },
+  {
+   "say": "And when she goes to bingo, I do cartwheels in my yard, so she's got the best shadow in the room.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "oldlady"
+     ],
+     "face": "smile",
+     "do": "hold",
+     "place": "bingo",
+     "hold": {
+      "thing": "card",
+      "text": "BINGO",
+      "scale": 0.8
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "cartwheels",
+     "who": [
+      "me"
+     ],
+     "face": "thrilled",
+     "do": "cartwheel",
+     "place": "yard",
+     "move": {
+      "me": [
+       -2.0,
+       0,
+       1.2,
+       0,
+       2.2
+      ]
+     },
+     "moveEase": false,
+     "frame": 0.98,
+     "look": [
+      0,
+      -0.9
+     ],
+     "cut": true,
+     "extras": false
+    },
+    {
+     "cam": "wide",
+     "on": "she's",
+     "who": [
+      "oldlady"
+     ],
+     "face": "proud",
+     "do": "hold",
+     "place": "bingo",
+     "hold": {
+      "thing": "card",
+      "text": "BINGO",
+      "scale": 0.7
+     },
+     "shadow": [
+      {
+       "at": [
+        3.3,
+        0
+       ],
+       "things": [],
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "me",
+       "do": "cartwheel"
+      }
+     ],
+     "pos": {
+      "oldlady": [
+       -1.7,
+       3.5
+      ]
+     },
+     "crowdLine": [
+      -6,
+      -5.2,
+      6,
+      -5.2,
+      0
+     ],
+     "crowd": 8,
+     "extrasDo": "cheer",
+     "extrasFace": "thrilled",
+     "frame": 1.0,
+     "look": [
+      1.7,
+      -4.0
+     ],
+     "pitch": 46,
+     "cut": true
+    },
+    {
+     "cam": "group",
+     "on": "best",
+     "who": [
+      "gramps",
+      "grandma",
+      "teacher"
+     ],
+     "face": "thrilled",
+     "do": "cheer",
+     "pos": {
+      "gramps": [
+       -1.9,
+       0.4
+      ],
+      "grandma": [
+       0.1,
+       -1.3
+      ],
+      "teacher": [
+       2.0,
+       0.5
+      ]
+     },
+     "acts": {
+      "grandma": "clap",
+      "teacher": "cheer"
+     }
+    }
+   ]
+  },
+  {
+   "say": "My best friend turns ten tomorrow, and he's hoping he gets somebody famous.",
+   "shots": [
+    {
+     "cam": "medium",
+     "who": [
+      "friend"
+     ],
+     "face": "thrilled",
+     "do": "fists",
+     "place": "party",
+     "has": []
+    },
+    {
+     "cam": "insert",
+     "on": "tomorrow",
+     "thing": {
+      "thing": "cake"
+     }
+    },
+    {
+     "cam": "wide",
+     "on": "famous",
+     "who": [
+      "friend"
+     ],
+     "face": "thrilled",
+     "do": "look",
+     "frame": 0.72,
+     "pitch": 30,
+     "look": [
+      0,
+      -1.6
+     ],
+     "cut": true,
+     "extras": false
+    }
+   ]
+  },
+  {
+   "say": "I told him, I hope you get somebody who sits.",
+   "pause": 0.7,
+   "shots": [
+    {
+     "cam": "two",
+     "who": [
+      "me",
+      "friend"
+     ],
+     "face": {
+      "me": "smile",
+      "friend": "happy"
+     },
+     "do": "talk"
+    },
+    {
+     "cam": "close",
+     "on": "hope",
+     "who": [
+      "friend"
+     ],
+     "face": "confused",
+     "gesture": false
+    },
+    {
+     "cam": "wide",
+     "on": "sits",
+     "who": [
+      "me"
+     ],
+     "face": "love",
+     "do": "look",
+     "place": "yard",
+     "shadow": [
+      {
+       "at": [
+        2.3,
+        0.3
+       ],
+       "things": [
+        {
+         "thing": "chair",
+         "at": [
+          0,
+          0
+         ],
+         "ry": 1.5708
+        },
+        {
+         "thing": "teatable",
+         "at": [
+          2.3,
+          0
+         ],
+         "cups": [
+          -0.8,
+          0.8
+         ],
+         "r": 1.5
+        },
+        {
+         "thing": "chair",
+         "at": [
+          4.6,
+          0
+         ],
+         "ry": -1.5708
+        }
+       ],
+       "y": 0.85,
+       "turn": 90,
+       "dir": [
+        0.14,
+        -1.25
+       ],
+       "who": "oldlady",
+       "do": "sit"
+      }
+     ],
+     "pos": {
+      "me": [
+       -3.2,
+       1
+      ]
+     },
+     "turn": {
+      "me": 40
+     },
+     "frame": 1.34,
+     "look": [
+      3.35,
+      -4.8
+     ],
+     "push": 0.1,
+     "pitch": 46,
+     "cut": true,
+     "extras": false
+    }
+   ]
+  }
+ ],
+ "look": "clean"
+}

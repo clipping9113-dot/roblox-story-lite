@@ -6,7 +6,7 @@
 import { chromium } from 'playwright';
 import { spawnSync } from 'node:child_process';
 import { resolve, join, relative, dirname } from 'node:path';
-import { mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync, existsSync, renameSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const SKILL = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -56,14 +56,14 @@ await probe.b.close();
 
 // video: frames split across workers, one ffmpeg encode
 const fps = +(opt.fps || 30), workers = +(opt.workers || 3), N = Math.ceil(DUR * fps), tmp = join(OUT, '.frames');
-rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
+if (!opt.resume) rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true }); // --resume=1 draws only the frames that are missing
 let done = 0;
 await Promise.all(Array.from({ length: workers }, async (_, w) => {
   const { b, p } = await open();
-  for (let i = w; i < N; i += workers) { await grab(p, i / fps, join(tmp, `f_${String(i).padStart(5, '0')}.jpg`), 93); if (++done % fps === 0) process.stdout.write(`\rrendering ${Math.round(done / N * 100)}% (${(done / fps).toFixed(0)}s of ${DUR.toFixed(0)}s)`); }
+  for (let i = w; i < N; i += workers) { const f = join(tmp, `f_${String(i).padStart(5, '0')}.jpg`); if (!existsSync(f)) { await grab(p, i / fps, f + '.part', 93); renameSync(f + '.part', f); } if (++done % fps === 0) process.stdout.write(`\rrendering ${Math.round(done / N * 100)}% (${(done / fps).toFixed(0)}s of ${DUR.toFixed(0)}s)`); }
   await b.close();
 }));
 const pic = join(OUT, 'picture.mp4');
 const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', join(tmp, 'f_%05d.jpg'), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '17', '-preset', 'medium', '-movflags', '+faststart', pic], { stdio: 'inherit' });
-if (r.status === 0) rmSync(tmp, { recursive: true, force: true });
+if (r.status === 0 && !opt.resume) rmSync(tmp, { recursive: true, force: true });
 console.log(`\rpicture -> ${pic}: ${N} frames in ${((Date.now() - t0) / 1000).toFixed(0)} s`);

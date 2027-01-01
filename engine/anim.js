@@ -3,7 +3,7 @@
 const ease = (x) => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
 const S = Math.sin;
 export const ACTIONS = ['idle', 'talk', 'wave', 'point', 'cheer', 'shrug', 'facepalm', 'cry', 'laugh', 'jump', 'walk', 'run', 'think',
-  'scared', 'clap', 'dance', 'nod', 'no', 'fall', 'sit', 'hold', 'give', 'hug', 'stomp', 'flex', 'bow', 'knock', 'look', 'peek', 'scream', 'sleep', 'carry', 'type', 'eat', 'throw', 'grab', 'shiver', 'float', 'holdside', 'lie', 'climb', 'pull', 'shout', 'squeeze', 'catch', 'hips', 'crossed', 'rub', 'fistpump', 'headhold', 'openarms', 'pointup', 'handsup', 'fists', 'droop', 'chin', 'wring', 'belly', 'doze', 'crank', 'push', 'kick', 'spin'];
+  'scared', 'clap', 'dance', 'nod', 'no', 'fall', 'sit', 'hold', 'give', 'hug', 'stomp', 'flex', 'bow', 'knock', 'look', 'peek', 'scream', 'sleep', 'carry', 'type', 'eat', 'throw', 'grab', 'shiver', 'float', 'holdside', 'lie', 'climb', 'pull', 'shout', 'squeeze', 'catch', 'hips', 'crossed', 'rub', 'fistpump', 'headhold', 'openarms', 'pointup', 'handsup', 'fists', 'droop', 'chin', 'wring', 'belly', 'doze', 'crank', 'push', 'kick', 'spin', 'cartwheel'];
 
 function idle(te, seed) {
   const b = S(te * 2.1 + seed) * 2.2, w = S(te * 0.9 + seed * 2);
@@ -65,6 +65,7 @@ export function poseAt(action, te, seed = 0, o = {}) {
     case 'crank': { const a = te * (o.turns || 0.9) * Math.PI * 2; p.armL = [92 + S(a) * 24, -14 + Math.cos(a) * 10]; p.armR = [92 + S(a) * 24, -14 - Math.cos(a) * 10]; p.torso = [10 - S(a) * 9, Math.cos(a) * 8, 0]; p.head = [8, 0, 0]; p.legL = [12]; p.legR = [-14]; break; }
     case 'push': { const k = S(te * 9) * 2; p.armL = mix(p.armL, [88 + k, -4]); p.armR = mix(p.armR, [88 - k, -4]); p.torso = [14 + k, 0, 0]; p.head = [-6, 0, 0]; p.legL = [-26 + k]; p.legR = [22 - k]; break; }
     case 'kick': { const k = ease((te % 1.1) / 0.3) - ease(((te % 1.1) - 0.4) / 0.4); p.legR = [75 * k]; p.armL = [-30 * k, 20]; p.armR = [20, 25]; p.torso[0] = -8 * k; break; }
+    case 'cartwheel': { p.armL = [172, 28]; p.armR = [172, 28]; p.legL = [0, 32]; p.legR = [0, 32]; break; }
     case 'spin': { p.armL = [160, -12]; p.armR = [160, -12]; p.legR = [0, 0]; p.legL = [30, 38]; p.lift = 0.12; break; } // ballet
     case 'holdside': p.armR = mix(p.armR, [38, 4]); break;
     case 'hug': p.armL = mix(p.armL, [90, -40]); p.armR = mix(p.armR, [90, -40]); p.torso[0] = 6; break;
