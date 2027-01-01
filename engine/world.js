@@ -278,7 +278,7 @@ OUT.pond = (g, o, R) => { outdoorBase(g, o, R); const ice = new THREE.Mesh(new T
   for (let i = 0; i < 16; i++) { const l = plane(g, 0.07, 2 + R() * 4, mat('#e6f7ff'), (R() - 0.5) * 26, 0.03, -28 + R() * 30); l.rotation.z = R() * 3; }
   for (let i = -3; i <= 3; i++) house(g, i * 13, -58, { R, night: o.night }); for (let i = 0; i < 30; i++) { const x = (R() - 0.5) * 120, z = -42 - R() * 40; tree(g, x, z, 0.8 + R() * 0.7, R); } for (const x of [-25, 25, -31, 32]) tree(g, x, -16 + R() * 10, 1.1, R); };
 // a hilltop above the town: the ground falls away at z = -7 and the roofs sit far below
-OUT.hilltop = (g, o, R) => { const gm = SNOW ? mat('#eef5fc') : mat('#63bf55'); const top = new THREE.Mesh(new THREE.SphereGeometry(40, 64, 32), gm); top.scale.set(1.5, 0.35, 0.75); top.position.set(0, -14, 14); top.receiveShadow = true; g.add(top);
+OUT.hilltop = (g, o, R) => { const gm = SNOW ? mat('#eef5fc') : mat('#63bf55'); const top = new THREE.Mesh(new THREE.SphereGeometry(40, 64, 32), gm); top.scale.set(1.5, 0.35, 0.75); top.position.set(0, -14, 14); top.receiveShadow = true; g.add(top); const flat = new THREE.Mesh(new THREE.CylinderGeometry(24, 30, 7, 96), gm); flat.scale.z = 0.56; flat.position.set(0, -3.5, 10); flat.receiveShadow = true; g.add(flat); // level ground to stand on
   const low = plane(g, 1600, 900, gm, 0, -26, -430); low.receiveShadow = false; const t = new THREE.Group(); t.position.set(0, -26, 0); g.add(t); for (let r = 0; r < 6; r++) for (let i = -7; i <= 7; i++) { house(t, i * 15 + (r % 2) * 7 + R() * 3, -62 - r * 22, { R, night: o.night, rot: (R() - 0.5) * 0.3 }); if (R() < 0.5) tree(t, i * 15 + 7, -54 - r * 22, 1.1, R); } };
 
 // a sky whose sun can be moved: group.userData.setSun(u), 0 = night, 0.25 = sunrise, 0.6 = full day

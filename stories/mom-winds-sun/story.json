@@ -1476,7 +1476,8 @@
      "dark": true,
      "crowd": 28,
      "extrasDo": "idle",
-     "extrasFace": "mad"
+     "extrasFace": "mad",
+     "frame": 1.15
     },
     {
      "cam": "close",
@@ -1635,7 +1636,8 @@
      "dark": true,
      "crowd": 28,
      "extrasDo": "droop",
-     "extrasFace": "sad"
+     "extrasFace": "sad",
+     "frame": 1.15
     }
    ]
   },
@@ -1644,7 +1646,7 @@
    "pause": 0.45,
    "shots": [
     {
-     "cam": "face",
+     "cam": "close",
      "who": [
       "me"
      ],
@@ -1669,7 +1671,19 @@
        "fixed": true
       }
      ],
-     "push": 0.14,
+     "pos": {
+      "me": [
+       0,
+       0
+      ]
+     },
+     "turn": {
+      "me": 0
+     },
+     "look": [
+      -0.33,
+      0
+     ],
      "gesture": false,
      "extras": false
     }
@@ -2273,16 +2287,6 @@
        ],
        "fixed": true,
        "ry": 1.5708
-      },
-      {
-       "thing": "blanket",
-       "at": [
-        0.9,
-        1.75
-       ],
-       "fixed": true,
-       "y": 1.45,
-       "w": 2.2
       }
      ],
      "pos": {
@@ -2492,7 +2496,7 @@
      "extras": false
     },
     {
-     "cam": "two",
+     "cam": "wide",
      "on": "said",
      "who": [
       "mom",
@@ -2503,6 +2507,25 @@
       "me": "smile"
      },
      "do": "look",
+     "pos": {
+      "mom": [
+       -1.15,
+       0
+      ],
+      "me": [
+       1.25,
+       0.2
+      ]
+     },
+     "turn": {
+      "mom": 20,
+      "me": -35
+     },
+     "frame": 0.62,
+     "look": [
+      0,
+      0.2
+     ],
      "extras": false
     }
    ]
@@ -2524,7 +2547,7 @@
      "extras": false
     },
     {
-     "cam": "two",
+     "cam": "wide",
      "on": "you",
      "who": [
       "mom",
@@ -2538,10 +2561,26 @@
      "acts": {
       "me": "hug"
      },
-     "turn": {
-      "mom": -50,
-      "me": 50
+     "pos": {
+      "mom": [
+       -0.95,
+       0
+      ],
+      "me": [
+       1.15,
+       0.2
+      ]
      },
+     "turn": {
+      "mom": 42,
+      "me": -48
+     },
+     "frame": 0.6,
+     "look": [
+      0,
+      0.2
+     ],
+     "push": 0.1,
      "extras": false
     }
    ]
